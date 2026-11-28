@@ -159,7 +159,7 @@ window.FLEXGO_SERVICIOS = [
     menu: { desc: 'Contenido para redes con IA y la voz de tu marca' },
     eco: { desc: 'Contenido con IA para tu marca' }, pie: true },
   // NormaGo (antes «Chat IA Legal»): isotipo oficial en todos los lugares, como Elio, Kivo y Logrin (pedido del usuario, 27-nov).
-  { id: 'normago', nombre: 'NormaGo', href: 'https://normago.flexgogroup.com/', logo: 'normago.webp', beta: true, tarjeta: true,
+  { id: 'normago', nombre: 'NormaGo', href: 'https://normago.flexgogroup.com/', logo: 'normago.webp', tarjeta: true, // sin «Beta» desde el 28-nov: ahora es «Plan Free» (pedido del usuario)
     acceso: { url: 'https://normago.flexgogroup.com/chat.html' },
     resenas: { proyecto: 'normago', rpc: 'normago_resenas_publicas', dejar: 'https://normago.flexgogroup.com/chat.html?resena=1' },
     menu: { desc: 'Inteligencia artificial jurídica: investiga y analiza el derecho peruano con fuentes oficiales' },
