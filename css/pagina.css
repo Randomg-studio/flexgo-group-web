@@ -58,6 +58,11 @@
 .legal-main .fecha { margin-top: 12px; font-size: 14px; }
 .legal-datos { margin-top: 12px; padding: 18px 20px; border: 1px solid var(--line); border-radius: 16px; background: #0a1f3a; }
 .legal-datos p { margin: 4px 0; }
+.legal-tabla { margin-top: 14px; overflow-x: auto; border: 1px solid var(--line); border-radius: 16px; background: #0a1f3a; }
+.legal-tabla table { width: 100%; border-collapse: collapse; }
+.legal-tabla th, .legal-tabla td { padding: 12px 16px; text-align: left; vertical-align: top; border-bottom: 1px solid var(--line); }
+.legal-tabla tr:last-child td { border-bottom: 0; }
+.legal-tabla th { font-weight: 700; }
 /* Kivo Agentes */
 .kv-arte { margin: 0; }
 .kv-arte img { display: block; width: 100%; height: auto; border-radius: 26px; }
