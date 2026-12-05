@@ -164,10 +164,10 @@ window.FLEXGO_SERVICIOS = [
     resenas: { proyecto: 'normago', rpc: 'normago_resenas_publicas', dejar: 'https://normago.flexgogroup.com/chat.html?resena=1' },
     menu: { desc: 'Inteligencia artificial jurídica: investiga y analiza el derecho peruano con fuentes oficiales' },
     eco: { desc: 'Inteligencia artificial jurídica', aria: 'Conoce NormaGo, la inteligencia artificial jurídica de FlexGo Group' }, pie: true, pieNueva: true },
-  // KipuGo (27-nov, chat «Finanzas Chat IA»): simulador gratis de créditos; no tiene cuentas, por eso no lleva acceso.
-  { id: 'kipugo', nombre: 'KipuGo', href: 'https://kipugo.flexgogroup.com/', logo: 'kipugo.svg', beta: true, tarjeta: true,
-    menu: { desc: 'Finanzas claras: simula tu crédito con la TCEA real antes de firmar' },
-    eco: { desc: 'Simula tu crédito con la TCEA real', aria: 'Conoce KipuGo, finanzas claras de FlexGo Group' }, pie: true, pieNueva: true },
+  // Kipu by FlexGo (antes KipuGo; nombre nuevo del dueño el 5-dic): chat de finanzas gratis; no tiene cuentas, por eso no lleva acceso. El id sigue siendo «kipugo».
+  { id: 'kipugo', nombre: 'Kipu', href: 'https://kipugo.flexgogroup.com/', logo: 'kipugo.svg', beta: true, tarjeta: true,
+    menu: { desc: 'Tus números, más claros: tu crédito, tus impuestos y tu negocio' },
+    eco: { desc: 'Tus números, más claros', aria: 'Conoce Kipu, el chat de finanzas de FlexGo Group' }, pie: true, pieNueva: true },
   { id: 'mercadito', nombre: 'Mi Mercadito', href: 'https://logrin.flexgogroup.com/?mercadito', tarjeta: true,
     resenas: { proyecto: 'kivo', rpc: 'mercadito_resenas_publicas', dejar: 'https://logrin.flexgogroup.com/#resena=mercadito' }, // función de Logrin (R-178); opinar con código al correo (R-180)
     acceso: { url: 'https://logrin.flexgogroup.com/', nota: 'Toca «Soy cliente»' },
