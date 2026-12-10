@@ -1,0 +1,11 @@
+/* Franja de portada: Kivo para hoteles y restaurantes de San Martín · R-267 */
+.franja-rubro{position:relative;z-index:2;border-bottom:1px solid #3fc8f433;background:linear-gradient(90deg,#0a2a4f 0%,#0b3a63 50%,#0a2a4f 100%);color:#f5f9ff;font-family:"Space Grotesk",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+.franja-in{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:10px 22px;width:min(1200px,100% - 32px);margin-inline:auto;padding:12px 0}
+.franja-rubro p{margin:0;font-size:15px;line-height:1.45;text-align:center}
+.franja-rubro p strong{font-weight:600}
+.franja-rubro p span{display:block;color:#b6c9dd;font-size:13px}
+.franja-links{display:flex;flex-wrap:wrap;justify-content:center;gap:10px}
+.franja-links a{display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:0 16px;border:1px solid #23dffa80;border-radius:999px;background:#23dffa1a;color:#fff;font-size:14px;font-weight:600;text-decoration:none;white-space:nowrap;transition:background-color .2s,border-color .2s}
+.franja-links a:hover{border-color:#23dffa;background:#23dffa33}
+.franja-links a:focus-visible{outline:2px solid #23dffa;outline-offset:3px}
+@media(max-width:600px){.franja-rubro p{font-size:14px}.franja-links a{font-size:13.5px;padding:0 14px}}
