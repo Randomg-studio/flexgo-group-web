@@ -84,7 +84,10 @@ main{position:relative;isolation:isolate;background:var(--fondo) url("../assets/
 .pricing>*{width:min(var(--ancho),100% - 48px);margin-inline:auto}
 .offer{display:flex;align-items:center;justify-content:center;gap:16px;max-width:880px;margin:0 auto 40px;padding:18px 28px;border:1px solid #5fd8ff55;border-radius:18px;background:linear-gradient(110deg,#1d2c5ccc,#0f1733e6);color:var(--suave);font-size:15.5px;line-height:1.55;text-align:left}
 .offer strong{color:#fff;font-weight:600}
-.offer svg{width:28px;height:28px;color:var(--cian)}
+.offer svg{width:28px;height:28px;color:var(--cian);flex:none}
+.offer .promo-kivo-lista{margin:8px 0 6px;padding-left:18px}
+.offer .promo-kivo-lista li{margin:3px 0}
+.offer .promo-kivo-salida{margin:6px 0 0;color:#fff}
 .plans{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:20px;max-width:1080px}
 .plan{position:relative;grid-column:span 2;display:flex;flex-direction:column;padding:28px 28px 30px}
 .plan:nth-child(4){grid-column:2/span 2}
