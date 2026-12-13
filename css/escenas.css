@@ -254,6 +254,14 @@ main > section { position: relative; }
   .motion-on .process-description { position: absolute; left: var(--pl, 0px); width: var(--pw, 100%); top: calc(var(--pt, 0px) + var(--ph, 0px) * .72); margin: 0; padding: 0 5%; text-align: center; transform: none; }
 }
 
+/* Secciones ocultas desde la consola (R-279): la escena que sigue no se monta sobre la anterior */
+@media (prefers-reduced-motion: no-preference) {
+  .motion-on .eco[hidden] + .mision, .motion-on .mision[hidden] + .astro, .motion-on .astro[hidden] + .faq,
+  .motion-on .faq[hidden] + .reloj, .motion-on .reloj[hidden] + .proceso { margin-top: 0; }
+  .motion-on .reloj:has(+ .proceso[hidden]) { height: 300vh; }
+  .motion-on .faq[hidden] + .reloj:has(+ .proceso[hidden]) { height: 220vh; }
+}
+
 /* Pantallas amplias: ecosistema en tarjetas y textos al costado de la imagen */
 @media (min-width: 851px) and (prefers-reduced-motion: no-preference) {
   .motion-on .eco { height: 560vh; padding: 0; }

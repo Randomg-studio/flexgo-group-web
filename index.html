@@ -355,11 +355,12 @@
 <link rel="preload" href="assets/fuentes/SpaceGrotesk-var.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" as="image" href="assets/imagenes/kivo-portada.webp" imagesrcset="assets/imagenes/kivo-portada-700.webp 700w, assets/imagenes/kivo-portada.webp 1200w" imagesizes="(max-width: 850px) 100vw, 50vw" fetchpriority="high">
 <link rel="stylesheet" href="css/base.css">
-<link rel="stylesheet" href="css/escenas.css?v=5">
+<link rel="stylesheet" href="css/escenas.css?v=6">
 <link rel="stylesheet" href="css/inicio.css?v=6">
 <link rel="stylesheet" href="css/menu-servicios.css?v=3">
 <link rel="stylesheet" href="css/barra.css?v=4">
 <script src="js/visibles.js?v=2"></script>
+<script src="js/secciones.js?v=1" data-portada></script>
 <link rel="stylesheet" href="css/pie.css?v=2">
 <link rel="stylesheet" href="css/chat.css?v=1">
 <script src="js/promo-kivo.js?v=2"></script><script src="js/inicio.js"></script>
@@ -569,7 +570,7 @@
     <div class="rs-lista"></div>
   </div>
 </section>
-<section class="eco" id="ecosistema" aria-labelledby="eco-title" data-escena="eco">
+<section class="eco" id="ecosistema" aria-labelledby="eco-title" data-escena="eco" hidden>
     <div class="eco-pin">
       <h2 class="eco-titulo" id="eco-title"><span>El ecosistema FlexGo</span> <small>Empieza con la solución que necesita tu negocio hoy.</small></h2>
       <div class="eco-pista">
@@ -651,7 +652,7 @@
   </section>
 
   <!-- 03 · Misión -->
-  <section class="mision" id="nosotros" aria-labelledby="mision-title" data-escena="mision">
+  <section class="mision" id="nosotros" aria-labelledby="mision-title" data-escena="mision" hidden>
     <div class="mision-pin">
       <div class="mision-foto" aria-hidden="true">
         <img src="assets/imagenes/mision-cohete.webp" width="1672" height="941" alt="" loading="lazy" decoding="async">
@@ -664,7 +665,7 @@
   </section>
 
   <!-- 04 y 05 · Astronauta: casco, laptop y, dentro de su pantalla, los cuatro servicios -->
-  <section class="astro" id="soluciones" aria-labelledby="astro-title" data-escena="astro">
+  <section class="astro" id="soluciones" aria-labelledby="astro-title" data-escena="astro" hidden>
     <div class="astro-pin">
       <canvas class="peli" aria-hidden="true"></canvas>
       <div class="astro-figura" aria-hidden="true">
@@ -749,7 +750,7 @@
   </section>
 
   <!-- 08 · Cómo trabajamos -->
-  <section class="proceso" id="proceso" aria-labelledby="proceso-title">
+  <section class="proceso" id="proceso" aria-labelledby="proceso-title" hidden>
     <div class="shell proceso-pin">
       <picture class="proceso-fondo" aria-hidden="true">
         <source media="(max-aspect-ratio: 1/1)" srcset="assets/peli/fijos/V6-V-fin.webp">
@@ -816,7 +817,7 @@
 </section>
 
 <script src="js/datos.js?v=27"></script>
-<script src="js/escenas.js?v=6"></script>
+<script src="js/escenas.js?v=7"></script>
 <script src="js/chat.js?v=6"></script>
 <script src="js/menu-servicios.js"></script>
 <script src="js/barra.js?v=2"></script>

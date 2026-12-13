@@ -229,6 +229,7 @@
   const rejilla = $('.reloj-grid');
   const pasosReloj = [2, 3, 4].map((n) => $$(`.r-${n}`));
   const proceso = $('.proceso');
+  const preguntas = $('.faq');
   const pinProceso = $('.proceso-pin');
   const pantallaProceso = $('.proceso-pantalla');
   const detalleProceso = $('#proceso-detalle');
@@ -339,9 +340,13 @@
     return r.bottom > 0 && r.top < alto;
   };
 
+  // Secciones ocultas desde la consola (js/secciones.js): no se miden ni bajan sus videos.
+  const hay = (el) => el.getClientRects().length > 0;
+  const encima = (el) => hay(el) && parseFloat(getComputedStyle(el).marginTop) < 0; // montada sobre la anterior
+
   // Una escena que se superpone a la anterior se muestra recién cuando se fija, para que no se vea subir.
   const fijada = (sec, pin, cab) => {
-    const si = sec.getBoundingClientRect().top <= cab + 1;
+    const si = !encima(sec) || sec.getBoundingClientRect().top <= cab + 1;
     pin.style.setProperty('--visible', si ? '1' : '0');
     return si;
   };
@@ -367,6 +372,7 @@
     let actual = enlaces[0].link;
     let cercaTop = -Infinity;
     enlaces.forEach(({ link, destino }) => {
+      if (!hay(destino)) return;
       const top = destino.getBoundingClientRect().top;
       if (top <= cab + 120 && top >= cercaTop) { cercaTop = top; actual = link; }
     });
@@ -375,12 +381,13 @@
     if (!peli.matches) return;
 
     // Precarga: los videos de una escena empiezan a bajar cuando la escena se acerca
-    if (cerca(eco, alto)) cargar('V1');
-    if (cerca(mision, alto)) cargar('V1', 'V2');
-    if (cerca(astro, alto)) cargar('V3', 'V4');
-    if (cerca(reloj, alto, 2.5)) cargar('V5', 'V6');
+    const conProceso = hay(proceso);
+    if (hay(eco) && cerca(eco, alto)) cargar('V1');
+    if (hay(mision) && cerca(mision, alto)) cargar('V1', 'V2');
+    if (hay(astro) && cerca(astro, alto)) cargar('V3', 'V4');
+    if (hay(reloj) && cerca(reloj, alto, 2.5)) cargar(...(conProceso ? ['V5', 'V6'] : ['V5']));
 
-    if (ancha) { // Ecosistema: el producto se encoge a tarjeta y pasa al siguiente; al final, el video 1 lleva al cohete
+    if (ancha && hay(eco)) { // Ecosistema: el producto se encoge a tarjeta y pasa al siguiente; al final, el video 1 lleva al cohete
       const p = avance(eco, alto, cab);
       const { pos, cambio } = paradas(tramo(p, 0, 0.72), slides.length);
       const ancho = pista.clientWidth;
@@ -400,10 +407,10 @@
       if (enVista(eco, alto) && p > 0.7) dibujar(lienzo.eco, 'V1', tramo(p, 0.8, 1));
     }
 
-    { // Misión: la frase junto al astronauta y, al final, el video 2 entra a su casco
+    if (hay(mision)) { // Misión: la frase junto al astronauta y, al final, el video 2 entra a su casco
       const visible = ancha ? fijada(mision, velo, cab) : true;
       if (!ancha) velo.style.setProperty('--visible', '1');
-      const bruto = ancha ? avance(mision, alto, cab, alto - cab) : avance(mision, alto, cab, alto - cab);
+      const bruto = avance(mision, alto, cab, encima(astro) ? alto - cab : 0);
       // En celular el video 1 ocurre aquí mismo, antes de la frase
       const inicio = ancha ? 0 : 0.26;
       const p = tramo(bruto, inicio, 1);
@@ -421,9 +428,9 @@
       });
     }
 
-    { // Astronauta: el video 3 sale de su casco, aparece el texto y el video 4 entra a la pantalla de la laptop
+    if (hay(astro)) { // Astronauta: el video 3 sale de su casco, aparece el texto y el video 4 entra a la pantalla de la laptop
       const visible = fijada(astro, pinAstro, cab);
-      const p = avance(astro, alto, cab, alto - cab);
+      const p = avance(astro, alto, cab, encima(preguntas) ? alto - cab : 0);
       const a = clamp(p / 0.46);
       if (visible && cerca(astro, alto, 0.2)) {
         if (a < 0.5) dibujar(lienzo.astro, 'V3', tramo(a, 0, 0.36));
@@ -461,21 +468,22 @@
       });
     }
 
-    { // Reloj: aparece al irse las preguntas (video 5), muestra el mensaje y el video 6 lleva a "Cómo trabajamos"
+    if (hay(reloj)) { // Reloj: aparece al irse las preguntas (video 5), muestra el mensaje y el video 6 lleva a "Cómo trabajamos"
       const visible = fijada(reloj, pinReloj, cab);
       const p = avance(reloj, alto, cab);
       // Mientras se van las preguntas se ve la misma pantalla que taparon; luego corre el video 5
-      const ida = Math.min(0.35, (alto - cab) / Math.max(1, reloj.offsetHeight - (alto - cab)));
+      const ida = encima(reloj) ? Math.min(0.35, (alto - cab) / Math.max(1, reloj.offsetHeight - (alto - cab))) : 0;
       if (visible && cerca(reloj, alto, 0.2)) {
-        if (p < 0.6) dibujar(lienzo.reloj, 'V5', tramo(p, ida, ida + 0.24));
+        if (p < 0.6 || !conProceso) dibujar(lienzo.reloj, 'V5', tramo(p, ida, ida + 0.24));
         else dibujar(lienzo.reloj, 'V6', tramo(p, 0.76, 1));
       }
       pasosReloj.forEach((grupo, i) => grupo.forEach((el) => el.style.setProperty('--o', suave(tramo(p, ida + 0.25 + i * 0.05, ida + 0.32 + i * 0.05)).toFixed(3))));
-      rejilla.style.setProperty('--eo', (1 - suave(tramo(p, 0.7, 0.76))).toFixed(3));
-      rejilla.inert = p > 0.73;
+      // Sin «Cómo trabajamos» después, el mensaje se queda a la vista
+      rejilla.style.setProperty('--eo', conProceso ? (1 - suave(tramo(p, 0.7, 0.76))).toFixed(3) : '1');
+      rejilla.inert = conProceso && p > 0.73;
     }
 
-    { // Cómo trabajamos: la misma imagen con la que termina el video 6, con los botones sobre la pantalla
+    if (conProceso) { // Cómo trabajamos: la misma imagen con la que termina el video 6, con los botones sobre la pantalla
       if (fijada(proceso, pinProceso, cab)) proceso.classList.add('visto');
       const W = pinProceso.clientWidth;
       const H = pinProceso.clientHeight;
