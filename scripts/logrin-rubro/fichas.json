@@ -1,288 +1,293 @@
 [
- {
-  "archivo": "logrin-restaurantes.html",
-  "palabra": "tu restaurante",
-  "wa_soy": "tengo un restaurante",
-  "ld_nombre": "Logrin para restaurantes",
-  "titulo": "Logrin para restaurantes: pedidos, cocina y caja | FlexGo",
-  "descripcion": "Logrin, el sistema de ventas de FlexGo para restaurantes: pedido por QR en la mesa, pantalla de cocina, caja por turnos y Kivo, la IA con tecnología neuronal de FlexGo, atiende tu WhatsApp 24/7. Prueba 7 días gratis.",
-  "og_titulo": "Logrin para restaurantes · Cada pedido, de la mesa a la cocina",
-  "ceja": "PARA RESTAURANTES",
-  "h1": "Cada pedido,<br>de la mesa a la cocina,<br><span class=\"cyan\">sin papelitos.</span>",
-  "hero_p": "El cliente pide por QR desde su mesa, el pedido llega a la pantalla de cocina y la caja se cuadra al cerrar el turno. Y Kivo, la IA con tecnología neuronal de FlexGo, atiende tu WhatsApp 24/7.",
-  "tarjeta_t": "Lo que se enciende para tu restaurante",
-  "tarjeta_si": [
-   "Pedido por QR en la mesa",
-   "Pantalla de cocina y barra",
-   "Caja por turnos con cuadre",
-   "Cada moza y cajera con su usuario"
-  ],
-  "tarjeta_pronto": [
-   "Pantalla del mozo en el celular",
-   "Comanda impresa en la ticketera",
-   "Pedidos de Kivo que entran solos a Logrin"
-  ],
-  "dolor_t": "Lo que pasa en tu restaurante en la hora punta",
-  "dolor": [
-   [
-    "1 p. m.",
-    "Pedidos en papelitos",
-    "Se pierden, no se entienden o llegan tarde a la cocina."
-   ],
-   [
-    "Al cerrar",
-    "La caja no cuadra",
-    "Nadie sabe bien quién cobró qué ni cuánto entró en el turno."
-   ],
-   [
-    "WhatsApp",
-    "Mensajes sin responder",
-    "Mientras cocinas, te escriben varios a la vez y el cliente pide en otro lado."
-   ]
-  ],
-  "func_t": "Qué hace <span class=\"cyan\">Logrin</span> por tu restaurante",
-  "funciones": [
-   [
-    "<svg aria-hidden=\"true\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"3\" y=\"3\" width=\"7\" height=\"7\" rx=\"1\"/><rect x=\"14\" y=\"3\" width=\"7\" height=\"7\" rx=\"1\"/><rect x=\"3\" y=\"14\" width=\"7\" height=\"7\" rx=\"1\"/><path d=\"M14 14h3v3h-3zM20 14v.01M14 20h.01M17 20h4v-3\"/></svg>",
-    "Pedido por QR en la mesa",
-    "El cliente busca platos, pide, repite su pedido, llama al mozo y pide la cuenta desde su celular."
-   ],
-   [
-    "<svg aria-hidden=\"true\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M6 13.9A4 4 0 0 1 7 6a5 5 0 0 1 10 0 4 4 0 0 1 1 7.9V20H6Z\"/><path d=\"M6 17h12\"/></svg>",
-    "Cocina y barra en pantalla",
-    "Cada pedido llega a la pantalla de cocina o de barra. En mostrador, el cliente recibe su número de turno y su celular le avisa cuando está listo."
-   ],
-   [
-    "<svg aria-hidden=\"true\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"2\" y=\"6\" width=\"20\" height=\"13\" rx=\"2\"/><circle cx=\"12\" cy=\"12.5\" r=\"2.5\"/><path d=\"M6 10h.01M18 15h.01\"/></svg>",
-    "Caja por turnos y por persona",
-    "Cada moza y cajera entra con su usuario. La caja se cuadra por turno y ves «Cómo le fue a cada persona»."
-   ],
-   [
-    "<svg aria-hidden=\"true\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"6\" cy=\"17\" r=\"3\"/><circle cx=\"18\" cy=\"17\" r=\"3\"/><path d=\"M9 17h6l-3-7h3l3 7M5 10h4\"/></svg>",
-    "Delivery con seguimiento",
-    "Envío por zona. El repartidor recibe su enlace por WhatsApp o correo y marca En camino y Entregado. <span class=\"lr-desde\">Desde Intermedio</span>"
-   ]
-  ],
-  "ya": [
-   "Cuenta por platos y propinas",
-   "Combos, agotados y «Arma tu helado» por pasos",
-   "Reservas de mesa por enlace <span class=\"lr-desde\">Desde Intermedio</span>",
-   "Carta desde Excel o CSV",
-   "Los pedidos de tu tienda y de Mi Mercadito entran solos, con aviso con sonido en caja",
-   "Se instala como app en el celular"
-  ],
-  "pronto": [
-   "Pantalla propia del mozo en el celular",
-   "La comanda se imprime sola en la ticketera",
-   "Seguir tomando pedidos sin internet",
-   "Que los pedidos que toma Kivo entren solos a Logrin",
-   "Reservas por Kivo en WhatsApp",
-   "Varios locales con un solo sistema",
-   "Boletas y facturas electrónicas"
-  ],
-  "cierre_t": "Prueba Logrin en tu restaurante",
-  "cierre_p": "7 días gratis, sin tarjeta. Sube tu carta desde Excel, arma tus mesas y prueba un pedido de la mesa a la cocina.",
-  "otros": [
-   [
-    "logrin-hoteles.html",
-    "¿Tienes un hotel? Logrin para hoteles"
-   ],
-   [
-    "logrin-consultorios.html",
-    "Logrin para consultorios"
-   ],
-   [
-    "kivo-restaurantes.html",
-    "¿Solo quieres que atiendan tu WhatsApp? Kivo para restaurantes"
-   ]
-  ]
- },
- {
-  "archivo": "logrin-hoteles.html",
-  "palabra": "tu hotel",
-  "wa_soy": "tengo un hotel u hospedaje",
-  "ld_nombre": "Logrin para hoteles y hospedajes",
-  "titulo": "Logrin para hoteles y hospedajes: caja, equipo y reservas | FlexGo",
-  "descripcion": "Logrin, el sistema de ventas de FlexGo para hoteles y hospedajes: caja y ventas del día, tu equipo con su propio usuario, inventario de insumos y Kivo, la IA con tecnología neuronal de FlexGo, atiende a tus huéspedes por WhatsApp 24/7. Prueba 7 días gratis.",
-  "og_titulo": "Logrin para hoteles · Tu hotel ordenado y tus huéspedes atendidos",
-  "ceja": "PARA HOTELES Y HOSPEDAJES",
-  "h1": "Tu hotel ordenado<br>y tus huéspedes<br><span class=\"cyan\">bien atendidos.</span>",
-  "hero_p": "Logrin lleva la caja, las ventas y los gastos de tu hotel u hospedaje, con cada persona de tu equipo en su propio usuario. Kivo, la IA con tecnología neuronal de FlexGo, atiende a tus huéspedes por WhatsApp 24/7. El calendario de reservas por habitación llega muy pronto.",
-  "tarjeta_t": "Lo que se enciende para tu hotel",
-  "tarjeta_si": [
-   "Caja y ventas del día",
-   "Tu equipo con su propio usuario",
-   "Inventario de insumos con aviso",
-   "Kivo responde a tus huéspedes por WhatsApp"
-  ],
-  "tarjeta_pronto": [
-   "Calendario de reservas por habitación",
-   "Check-in y check-out"
-  ],
-  "dolor_t": "Lo que le pasa a tu hotel sin un sistema",
-  "dolor": [
-   [
-    "Medianoche",
-    "Te escriben para reservar",
-    "Si nadie responde, el viajero reserva en otro lado."
-   ],
-   [
-    "Recepción",
-    "Cuadernos y hojas sueltas",
-    "Las ventas y los gastos quedan en papeles que nadie suma."
-   ],
-   [
-    "Fin de mes",
-    "¿Cuánto ganó el hotel?",
-    "Sin números claros no sabes qué te deja cada mes."
-   ]
-  ],
-  "func_t": "Qué hace <span class=\"cyan\">Logrin</span> por tu hotel",
-  "funciones": [
-   [
-    "<svg aria-hidden=\"true\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"2\" y=\"6\" width=\"20\" height=\"13\" rx=\"2\"/><circle cx=\"12\" cy=\"12.5\" r=\"2.5\"/><path d=\"M6 10h.01M18 15h.01\"/></svg>",
-    "Caja y ventas del día",
-    "Registra cada estadía, desayuno o servicio extra y mira cuánto vendiste en el día."
-   ],
-   [
-    "<svg aria-hidden=\"true\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"9\" cy=\"7\" r=\"3\"/><path d=\"M2 21v-3a5 5 0 0 1 5-5h4a5 5 0 0 1 5 5v3H2Zm15-17a3 3 0 0 1 0 6m1 3a5 5 0 0 1 4 5v3\"/></svg>",
-    "Tu equipo, cada uno con su usuario",
-    "Invitas a recepción por correo: cada persona crea su propia contraseña y nadie comparte claves."
-   ],
-   [
-    "<svg aria-hidden=\"true\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M21 8 12 3 3 8v8l9 5 9-5Z\"/><path d=\"m3 8 9 5 9-5M12 13v8\"/></svg>",
-    "Insumos bajo control",
-    "Inventario por unidad, caja o litro, con aviso por correo cuando algo llega al mínimo."
-   ],
-   [
-    "<svg aria-hidden=\"true\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M21 12a8 8 0 0 1-11.6 7.1L4 20.5l1.4-4.6A8 8 0 1 1 21 12Z\"/><path d=\"M8.5 11h7M8.5 14h4\"/></svg>",
-    "Kivo responde a tus huéspedes",
-    "Contesta precios, horarios y ubicación por WhatsApp, también de noche, y te pasa con una persona cuando hace falta."
-   ]
-  ],
-  "ya": [
-   "Ventas, clientes y gastos en la nube, desde el celular o la computadora",
-   "Los pedidos de tu tienda online entran solos a Logrin",
-   "Agenda y citas para servicios con hora, como masajes o tours <span class=\"lr-desde\">Desde Intermedio</span>",
-   "Metas y finanzas desde el plan Pro",
-   "Se instala como app en el celular"
-  ],
-  "pronto": [
-   "Calendario de reservas por habitación y por fechas",
-   "Check-in y check-out de huéspedes",
-   "Reservas por Kivo en WhatsApp",
-   "Varios locales con un solo sistema",
-   "Boletas y facturas electrónicas"
-  ],
-  "cierre_t": "Prueba Logrin en tu hotel",
-  "cierre_p": "7 días gratis, sin tarjeta. Carga tus servicios, invita a tu equipo y registra tus primeras ventas.",
-  "otros": [
-   [
-    "logrin-restaurantes.html",
-    "Logrin para restaurantes"
-   ],
-   [
-    "logrin-consultorios.html",
-    "Logrin para consultorios"
-   ],
-   [
-    "kivo-hoteles.html",
-    "¿Solo quieres que atiendan tu WhatsApp? Kivo para hoteles"
-   ]
-  ]
- },
- {
-  "archivo": "logrin-consultorios.html",
-  "palabra": "tu consultorio",
-  "wa_soy": "tengo un consultorio",
-  "ld_nombre": "Logrin para consultorios",
-  "titulo": "Logrin para consultorios: agenda de citas y caja | FlexGo",
-  "descripcion": "Logrin, el sistema de FlexGo para consultorios: agenda de citas por profesional sin cruces de horario, caja, clientes y gastos, y Kivo, la IA con tecnología neuronal de FlexGo, atiende tu WhatsApp 24/7. Prueba 7 días gratis.",
-  "og_titulo": "Logrin para consultorios · Tu agenda de citas, sin cruces de horario",
-  "ceja": "PARA CONSULTORIOS",
-  "h1": "Tu agenda de citas<br>ordenada,<br><span class=\"cyan\">sin cruces de horario.</span>",
-  "hero_p": "Logrin arma la agenda de tu consultorio con tus servicios, su duración y el horario de cada profesional, y no deja dar dos citas a la misma hora. Además lleva la caja, tus clientes y tus gastos. Y Kivo, la IA con tecnología neuronal de FlexGo, atiende tu WhatsApp 24/7.",
-  "tarjeta_t": "Lo que se enciende para tu consultorio",
-  "tarjeta_si": [
-   "Agenda por profesional (desde Intermedio)",
-   "Servicios con su duración",
-   "Bloqueos y feriados del Perú",
-   "Sin dos citas a la misma hora",
-   "Caja, clientes y gastos"
-  ],
-  "tarjeta_pronto": [
-   "Recordatorios de citas por WhatsApp",
-   "Historia clínica"
-  ],
-  "dolor_t": "Lo que le pasa a tu consultorio con la agenda en papel",
-  "dolor": [
-   [
-    "8 a. m.",
-    "El celular no para",
-    "Te piden cita por WhatsApp mientras atiendes y se quedan sin respuesta."
-   ],
-   [
-    "Cuaderno",
-    "Dos citas a la misma hora",
-    "Con la agenda en papel, los cruces y los olvidos pasan."
-   ],
-   [
-    "Fin de mes",
-    "¿Cuánto entró?",
-    "Las atenciones y los gastos no se suman solos."
-   ]
-  ],
-  "func_t": "Qué hace <span class=\"cyan\">Logrin</span> por tu consultorio",
-  "funciones": [
-   [
-    "<svg aria-hidden=\"true\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"3\" y=\"4\" width=\"18\" height=\"17\" rx=\"2\"/><path d=\"M8 2v4m8-4v4M3 10h18M8 14h3m-3 3h6\"/></svg>",
-    "Agenda por semana y por profesional",
-    "Cada profesional con su horario. Ves la semana o la lista de citas, cada una Por confirmar o Confirmada. <span class=\"lr-desde\">Desde Intermedio</span>"
-   ],
-   [
-    "<svg aria-hidden=\"true\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M12 7v5l3 2\"/></svg>",
-    "Servicios con su duración",
-    "Consulta, control o terapia: cada servicio con su tiempo, para que cada cita ocupe lo justo."
-   ],
-   [
-    "<svg aria-hidden=\"true\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"m5.6 5.6 12.8 12.8\"/></svg>",
-    "Bloqueos y feriados",
-    "Marca horas bloqueadas y los feriados del Perú. La agenda no deja guardar dos citas del mismo profesional a la misma hora."
-   ],
-   [
-    "<svg aria-hidden=\"true\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"2\" y=\"6\" width=\"20\" height=\"13\" rx=\"2\"/><circle cx=\"12\" cy=\"12.5\" r=\"2.5\"/><path d=\"M6 10h.01M18 15h.01\"/></svg>",
-    "Caja y atenciones",
-    "Registra cada atención y lo que cobras, con tus clientes, compras y gastos. Sin inventario si no lo necesitas."
-   ]
-  ],
-  "ya": [
-   "Agenda y citas, desde el plan Intermedio",
-   "Tu equipo con su propio usuario, invitado por correo",
-   "Ventas, clientes y gastos en la nube, desde el celular o la computadora",
-   "Metas y finanzas desde el plan Pro",
-   "Se instala como app en el celular"
-  ],
-  "pronto": [
-   "Recordatorios automáticos de citas por WhatsApp desde la Agenda",
-   "Citas agendadas por Kivo en WhatsApp",
-   "Historia clínica y ficha del paciente",
-   "Boletas y facturas electrónicas"
-  ],
-  "cierre_t": "Prueba Logrin en tu consultorio",
-  "cierre_p": "7 días gratis, sin tarjeta. Elige el plan Intermedio en la prueba para usar la Agenda: carga tus servicios, agrega a tus profesionales y da tu primera cita.",
-  "otros": [
-   [
-    "logrin-restaurantes.html",
-    "Logrin para restaurantes"
-   ],
-   [
-    "logrin-hoteles.html",
-    "Logrin para hoteles"
-   ],
-   [
-    "kivo.html",
-    "¿Solo quieres que atiendan tu WhatsApp? Kivo Agentes"
-   ]
-  ]
- }
+  {
+    "archivo": "logrin-restaurantes.html",
+    "palabra": "tu restaurante",
+    "wa_soy": "tengo un restaurante",
+    "ld_nombre": "Logrin para restaurantes",
+    "titulo": "Logrin para restaurantes: pedidos, cocina y caja | FlexGo",
+    "descripcion": "Logrin, el sistema de ventas de FlexGo para restaurantes: pedidos desde el celular, cocina, porciones del día, caja por turnos, carta QR opcional y Kivo, la IA con tecnología neuronal de FlexGo, atiende tu WhatsApp 24/7. Prueba 7 días gratis.",
+    "og_titulo": "Logrin para restaurantes · Cada pedido, de la mesa a la cocina",
+    "ceja": "PARA RESTAURANTES",
+    "h1": "Cada pedido,<br>de la mesa a la cocina,<br><span class=\"cyan\">sin papelitos.</span>",
+    "hero_p": "La moza toma el pedido desde su celular, cocina lo recibe y la caja se cuadra al cerrar el turno. Si quieres, tus clientes también pueden pedir por QR desde su mesa. Y Kivo, la IA con tecnología neuronal de FlexGo, atiende tu WhatsApp 24/7.",
+    "tarjeta_t": "Lo que se enciende para tu restaurante",
+    "tarjeta_si": [
+      "La moza pide desde su celular",
+      "Porciones del día: sin vender lo que ya no hay",
+      "Caja por turnos con cuadre",
+      "Pedido por QR en la mesa, si lo quieres"
+    ],
+    "tarjeta_pronto": [
+      "La comanda sale impresa en tu ticketera",
+      "Pedidos de Kivo que entran solos a Logrin"
+    ],
+    "dolor_t": "Lo que pasa en tu restaurante en la hora punta",
+    "dolor": [
+      [
+        "1 p. m.",
+        "Pedidos en papelitos",
+        "Se pierden, no se entienden o llegan tarde a la cocina."
+      ],
+      [
+        "Al cerrar",
+        "La caja no cuadra",
+        "Nadie sabe bien quién cobró qué ni cuánto entró en el turno."
+      ],
+      [
+        "WhatsApp",
+        "Mensajes sin responder",
+        "Mientras cocinas, te escriben varios a la vez y el cliente pide en otro lado."
+      ]
+    ],
+    "func_t": "Qué hace <span class=\"cyan\">Logrin</span> por tu restaurante",
+    "funciones": [
+      [
+        "<svg aria-hidden=\"true\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M6 13.9A4 4 0 0 1 7 6a5 5 0 0 1 10 0 4 4 0 0 1 1 7.9V20H6Z\"/><path d=\"M6 17h12\"/></svg>",
+        "Del mozo a la cocina",
+        "La moza envía el pedido desde su celular y cocina o barra lo ven en un celular, tablet o pantalla. La impresión en tu ticketera llega muy pronto."
+      ],
+      [
+        "<svg aria-hidden=\"true\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M6 13.9A4 4 0 0 1 7 6a5 5 0 0 1 10 0 4 4 0 0 1 1 7.9V20H6Z\"/><path d=\"M6 17h12\"/></svg>",
+        "Porciones del día",
+        "Cargas cuántos platos hay hoy, se descuentan con los pedidos y, al llegar a cero, el plato sale como Agotado."
+      ],
+      [
+        "<svg aria-hidden=\"true\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"2\" y=\"6\" width=\"20\" height=\"13\" rx=\"2\"/><circle cx=\"12\" cy=\"12.5\" r=\"2.5\"/><path d=\"M6 10h.01M18 15h.01\"/></svg>",
+        "Caja por turnos y por persona",
+        "Cada moza y cajera entra con su usuario. La caja se cuadra por turno y ves «Cómo le fue a cada persona»."
+      ],
+      [
+        "<svg aria-hidden=\"true\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"3\" y=\"3\" width=\"7\" height=\"7\" rx=\"1\"/><rect x=\"14\" y=\"3\" width=\"7\" height=\"7\" rx=\"1\"/><rect x=\"3\" y=\"14\" width=\"7\" height=\"7\" rx=\"1\"/><path d=\"M14 14h3v3h-3zM20 14v.01M14 20h.01M17 20h4v-3\"/></svg>",
+        "Pedido por QR (opcional)",
+        "Si tu restaurante lo quiere, el cliente mira la carta y pide desde su mesa. Si no, trabajas solo con tus mozos."
+      ],
+      [
+        "<svg aria-hidden=\"true\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"6\" cy=\"17\" r=\"3\"/><circle cx=\"18\" cy=\"17\" r=\"3\"/><path d=\"M9 17h6l-3-7h3l3 7M5 10h4\"/></svg>",
+        "Delivery con seguimiento",
+        "Envío por zona. El repartidor recibe su enlace por WhatsApp o correo y marca En camino y Entregado. <span class=\"lr-desde\">Desde Intermedio</span>"
+      ]
+    ],
+    "ya": [
+      "La moza toma el pedido desde su celular",
+      "Porciones del día y platos agotados",
+      "Cuenta por platos y propinas",
+      "Combos, agotados y «Arma tu helado» por pasos",
+      "Reservas de mesa por enlace <span class=\"lr-desde\">Desde Intermedio</span>",
+      "Carta desde Excel o CSV",
+      "Los pedidos de tu tienda y de Mi Mercadito entran solos, con aviso con sonido en caja",
+      "Se instala como app en el celular"
+    ],
+    "pronto": [
+      "La comanda se imprime sola en tu ticketera",
+      "Seguir tomando pedidos sin internet",
+      "Que los pedidos que toma Kivo entren solos a Logrin",
+      "Reservas por Kivo en WhatsApp",
+      "Varios locales con un solo sistema",
+      "Boletas y facturas electrónicas"
+    ],
+    "cierre_t": "Prueba Logrin en tu restaurante",
+    "cierre_p": "7 días gratis, sin tarjeta. Sube tu carta desde Excel, arma tus mesas y prueba un pedido de la mesa a la cocina.",
+    "otros": [
+      [
+        "logrin-hoteles.html",
+        "¿Tienes un hotel? Logrin para hoteles"
+      ],
+      [
+        "logrin-consultorios.html",
+        "Logrin para consultorios"
+      ],
+      [
+        "kivo-restaurantes.html",
+        "¿Solo quieres que atiendan tu WhatsApp? Kivo para restaurantes"
+      ]
+    ]
+  },
+  {
+    "archivo": "logrin-hoteles.html",
+    "palabra": "tu hotel",
+    "wa_soy": "tengo un hotel u hospedaje",
+    "ld_nombre": "Logrin para hoteles y hospedajes",
+    "titulo": "Logrin para hoteles y hospedajes: caja, equipo y reservas | FlexGo",
+    "descripcion": "Logrin, el sistema de ventas de FlexGo para hoteles y hospedajes: caja y ventas del día, tu equipo con su propio usuario, inventario de insumos y Kivo, la IA con tecnología neuronal de FlexGo, atiende a tus huéspedes por WhatsApp 24/7. Prueba 7 días gratis.",
+    "og_titulo": "Logrin para hoteles · Tu hotel ordenado y tus huéspedes atendidos",
+    "ceja": "PARA HOTELES Y HOSPEDAJES",
+    "h1": "Tu hotel ordenado<br>y tus huéspedes<br><span class=\"cyan\">bien atendidos.</span>",
+    "hero_p": "Logrin lleva la caja, las ventas y los gastos de tu hotel u hospedaje, con cada persona de tu equipo en su propio usuario. Kivo, la IA con tecnología neuronal de FlexGo, atiende a tus huéspedes por WhatsApp 24/7. El calendario de reservas por habitación llega muy pronto.",
+    "tarjeta_t": "Lo que se enciende para tu hotel",
+    "tarjeta_si": [
+      "Caja y ventas del día",
+      "Tu equipo con su propio usuario",
+      "Inventario de insumos con aviso",
+      "Kivo responde a tus huéspedes por WhatsApp"
+    ],
+    "tarjeta_pronto": [
+      "Calendario de reservas por habitación",
+      "Check-in y check-out"
+    ],
+    "dolor_t": "Lo que le pasa a tu hotel sin un sistema",
+    "dolor": [
+      [
+        "Medianoche",
+        "Te escriben para reservar",
+        "Si nadie responde, el viajero reserva en otro lado."
+      ],
+      [
+        "Recepción",
+        "Cuadernos y hojas sueltas",
+        "Las ventas y los gastos quedan en papeles que nadie suma."
+      ],
+      [
+        "Fin de mes",
+        "¿Cuánto ganó el hotel?",
+        "Sin números claros no sabes qué te deja cada mes."
+      ]
+    ],
+    "func_t": "Qué hace <span class=\"cyan\">Logrin</span> por tu hotel",
+    "funciones": [
+      [
+        "<svg aria-hidden=\"true\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"2\" y=\"6\" width=\"20\" height=\"13\" rx=\"2\"/><circle cx=\"12\" cy=\"12.5\" r=\"2.5\"/><path d=\"M6 10h.01M18 15h.01\"/></svg>",
+        "Caja y ventas del día",
+        "Registra cada estadía, desayuno o servicio extra y mira cuánto vendiste en el día."
+      ],
+      [
+        "<svg aria-hidden=\"true\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"9\" cy=\"7\" r=\"3\"/><path d=\"M2 21v-3a5 5 0 0 1 5-5h4a5 5 0 0 1 5 5v3H2Zm15-17a3 3 0 0 1 0 6m1 3a5 5 0 0 1 4 5v3\"/></svg>",
+        "Tu equipo, cada uno con su usuario",
+        "Invitas a recepción por correo: cada persona crea su propia contraseña y nadie comparte claves."
+      ],
+      [
+        "<svg aria-hidden=\"true\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M21 8 12 3 3 8v8l9 5 9-5Z\"/><path d=\"m3 8 9 5 9-5M12 13v8\"/></svg>",
+        "Insumos bajo control",
+        "Inventario por unidad, caja o litro, con aviso por correo cuando algo llega al mínimo."
+      ],
+      [
+        "<svg aria-hidden=\"true\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M21 12a8 8 0 0 1-11.6 7.1L4 20.5l1.4-4.6A8 8 0 1 1 21 12Z\"/><path d=\"M8.5 11h7M8.5 14h4\"/></svg>",
+        "Kivo responde a tus huéspedes",
+        "Contesta precios, horarios y ubicación por WhatsApp, también de noche, y te pasa con una persona cuando hace falta."
+      ]
+    ],
+    "ya": [
+      "Ventas, clientes y gastos en la nube, desde el celular o la computadora",
+      "Los pedidos de tu tienda online entran solos a Logrin",
+      "Agenda y citas para servicios con hora, como masajes o tours <span class=\"lr-desde\">Desde Intermedio</span>",
+      "Metas y finanzas desde el plan Pro",
+      "Se instala como app en el celular"
+    ],
+    "pronto": [
+      "Calendario de reservas por habitación y por fechas",
+      "Check-in y check-out de huéspedes",
+      "Reservas por Kivo en WhatsApp",
+      "Varios locales con un solo sistema",
+      "Boletas y facturas electrónicas"
+    ],
+    "cierre_t": "Prueba Logrin en tu hotel",
+    "cierre_p": "7 días gratis, sin tarjeta. Carga tus servicios, invita a tu equipo y registra tus primeras ventas.",
+    "otros": [
+      [
+        "logrin-restaurantes.html",
+        "Logrin para restaurantes"
+      ],
+      [
+        "logrin-consultorios.html",
+        "Logrin para consultorios"
+      ],
+      [
+        "kivo-hoteles.html",
+        "¿Solo quieres que atiendan tu WhatsApp? Kivo para hoteles"
+      ]
+    ]
+  },
+  {
+    "archivo": "logrin-consultorios.html",
+    "palabra": "tu consultorio",
+    "wa_soy": "tengo un consultorio",
+    "ld_nombre": "Logrin para consultorios",
+    "titulo": "Logrin para consultorios: agenda de citas y caja | FlexGo",
+    "descripcion": "Logrin, el sistema de FlexGo para consultorios: agenda de citas por profesional sin cruces de horario, caja, clientes y gastos, y Kivo, la IA con tecnología neuronal de FlexGo, atiende tu WhatsApp 24/7. Prueba 7 días gratis.",
+    "og_titulo": "Logrin para consultorios · Tu agenda de citas, sin cruces de horario",
+    "ceja": "PARA CONSULTORIOS",
+    "h1": "Tu agenda de citas<br>ordenada,<br><span class=\"cyan\">sin cruces de horario.</span>",
+    "hero_p": "Logrin arma la agenda de tu consultorio con tus servicios, su duración y el horario de cada profesional, y no deja dar dos citas a la misma hora. Además lleva la caja, tus clientes y tus gastos. Y Kivo, la IA con tecnología neuronal de FlexGo, atiende tu WhatsApp 24/7.",
+    "tarjeta_t": "Lo que se enciende para tu consultorio",
+    "tarjeta_si": [
+      "Agenda por profesional (desde Intermedio)",
+      "Servicios con su duración",
+      "Bloqueos y feriados del Perú",
+      "Sin dos citas a la misma hora",
+      "Caja, clientes y gastos"
+    ],
+    "tarjeta_pronto": [
+      "Recordatorios de citas por WhatsApp",
+      "Historia clínica"
+    ],
+    "dolor_t": "Lo que le pasa a tu consultorio con la agenda en papel",
+    "dolor": [
+      [
+        "8 a. m.",
+        "El celular no para",
+        "Te piden cita por WhatsApp mientras atiendes y se quedan sin respuesta."
+      ],
+      [
+        "Cuaderno",
+        "Dos citas a la misma hora",
+        "Con la agenda en papel, los cruces y los olvidos pasan."
+      ],
+      [
+        "Fin de mes",
+        "¿Cuánto entró?",
+        "Las atenciones y los gastos no se suman solos."
+      ]
+    ],
+    "func_t": "Qué hace <span class=\"cyan\">Logrin</span> por tu consultorio",
+    "funciones": [
+      [
+        "<svg aria-hidden=\"true\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"3\" y=\"4\" width=\"18\" height=\"17\" rx=\"2\"/><path d=\"M8 2v4m8-4v4M3 10h18M8 14h3m-3 3h6\"/></svg>",
+        "Agenda por semana y por profesional",
+        "Cada profesional con su horario. Ves la semana o la lista de citas, cada una Por confirmar o Confirmada. <span class=\"lr-desde\">Desde Intermedio</span>"
+      ],
+      [
+        "<svg aria-hidden=\"true\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M12 7v5l3 2\"/></svg>",
+        "Servicios con su duración",
+        "Consulta, control o terapia: cada servicio con su tiempo, para que cada cita ocupe lo justo."
+      ],
+      [
+        "<svg aria-hidden=\"true\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"m5.6 5.6 12.8 12.8\"/></svg>",
+        "Bloqueos y feriados",
+        "Marca horas bloqueadas y los feriados del Perú. La agenda no deja guardar dos citas del mismo profesional a la misma hora."
+      ],
+      [
+        "<svg aria-hidden=\"true\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"2\" y=\"6\" width=\"20\" height=\"13\" rx=\"2\"/><circle cx=\"12\" cy=\"12.5\" r=\"2.5\"/><path d=\"M6 10h.01M18 15h.01\"/></svg>",
+        "Caja y atenciones",
+        "Registra cada atención y lo que cobras, con tus clientes, compras y gastos. Sin inventario si no lo necesitas."
+      ]
+    ],
+    "ya": [
+      "Agenda y citas, desde el plan Intermedio",
+      "Tu equipo con su propio usuario, invitado por correo",
+      "Ventas, clientes y gastos en la nube, desde el celular o la computadora",
+      "Metas y finanzas desde el plan Pro",
+      "Se instala como app en el celular"
+    ],
+    "pronto": [
+      "Recordatorios automáticos de citas por WhatsApp desde la Agenda",
+      "Citas agendadas por Kivo en WhatsApp",
+      "Historia clínica y ficha del paciente",
+      "Boletas y facturas electrónicas"
+    ],
+    "cierre_t": "Prueba Logrin en tu consultorio",
+    "cierre_p": "7 días gratis, sin tarjeta. Elige el plan Intermedio en la prueba para usar la Agenda: carga tus servicios, agrega a tus profesionales y da tu primera cita.",
+    "otros": [
+      [
+        "logrin-restaurantes.html",
+        "Logrin para restaurantes"
+      ],
+      [
+        "logrin-hoteles.html",
+        "Logrin para hoteles"
+      ],
+      [
+        "kivo.html",
+        "¿Solo quieres que atiendan tu WhatsApp? Kivo Agentes"
+      ]
+    ]
+  }
 ]
