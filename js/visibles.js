@@ -70,6 +70,12 @@
       li.classList.toggle('es-pronto', x.etiqueta === 'muy_pronto');
       if (t) li.querySelector('.eco-txt')?.append(Object.assign(document.createElement('em'), { className: `eco-pronto${x.etiqueta === 'beta' ? ' eco-beta' : ''}`, textContent: t }));
     });
+    // Catálogo de la portada (diseño V2, 13-dic)
+    document.querySelectorAll(`.v2-card[data-sv="${x.id}"] .v2-cat`).forEach((c) => {
+      if (c.closest('.v2-card--pronto')) return; // Eleva lleva su «Próximamente» fijo
+      c.querySelector('.v2-estado')?.remove();
+      if (t) c.append(' ', Object.assign(document.createElement('em'), { className: 'v2-estado', textContent: t }));
+    });
     document.querySelectorAll(`[data-servicio="${x.id}"] .sv-tag`).forEach((p) => {
       const base = p.textContent.replace(/\s*·\s*(Beta|Próximamente|Muy pronto)\s*$/i, '');
       p.textContent = t ? `${base} · ${t}` : base;

@@ -1,0 +1,168 @@
+/* Portada · diseño Premium V2 (13-dic). Todo va con prefijo v2- para no chocar con el resto de la web.
+   Secciones: Soluciones insignia (Kivo y Logrin), Soluciones por rubro y el catálogo «Todas nuestras soluciones». */
+.v2-sec{--v2-glass:linear-gradient(152deg,#b9dcff10,#101e30af 52%,#8babc00a);--v2-line:#a9cde527;--v2-muted:#b2c0d1;--v2-cyan:#59d5e5;--v2-green:#67d8b5;
+  position:relative;padding:clamp(52px,7vw,82px) 0;color:#f4f7fb;background:#070f1b}
+.v2-wrap{width:min(1240px,100% - 48px);margin-inline:auto}
+.v2-eyebrow{display:flex;align-items:center;gap:10px;margin:0;font-size:11px;font-weight:700;letter-spacing:.19em;text-transform:uppercase;color:#8cd9e9}
+.v2-eyebrow::before{content:"";width:22px;height:1px;background:var(--v2-cyan)}
+.v2-h2{margin:10px 0;font-size:clamp(30px,3.4vw,48px);font-weight:650;line-height:1.12;letter-spacing:-.04em}
+.v2-h2 em{font-style:normal;color:#7ee3ef}
+.v2-sub{max-width:650px;margin:0 0 28px;color:var(--v2-muted)}
+.v2-link{display:inline-flex;align-items:center;gap:7px;font-size:14px;font-weight:650;color:var(--v2-cyan)}
+.v2-dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:#71d6bc}
+@keyframes v2-flota{50%{transform:translateY(-6px)}}
+
+/* Portada: titular nuevo sobre el arte de siempre */
+.hero h1 em{color:#7ee3ef}
+
+/* ── Soluciones insignia ── */
+.v2-insignia{padding-top:clamp(28px,4vw,48px);background:linear-gradient(#071529,#070f1b 40%)}
+.v2-flaghead{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:20px}
+.v2-flaghead h2{margin:0;font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:#a5bacd}
+.v2-flaghead a{font-size:13px;color:#b9e7ee}
+.v2-flag-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.v2-flag{display:flex;flex-direction:column;overflow:hidden;border:1px solid var(--v2-line);border-radius:30px;background:linear-gradient(145deg,#172b41,#0c1b2d 64%,#0d1929);box-shadow:0 25px 60px #0003,inset 0 1px 0 #c2e4ff26}
+.v2-flag--logrin{background:linear-gradient(145deg,#162f35,#0c1d28 65%,#0d1929)}
+.v2-flag--logrin .v2-eyebrow,.v2-flag--logrin .v2-accion{color:var(--v2-green)}
+.v2-flag--logrin .v2-eyebrow::before{background:var(--v2-green)}
+.v2-copy{position:relative;z-index:2;padding:30px 32px 8px}
+.v2-copy h3{max-width:450px;margin:12px 0;font-size:clamp(26px,2.5vw,36px);font-weight:650;line-height:1.1;letter-spacing:-.04em}
+.v2-copy p{max-width:460px;margin:0;font-size:15px;line-height:1.6;color:var(--v2-muted)}
+.v2-copy .v2-precio{margin-top:10px;font-size:13px;color:#d6e6f2}
+.v2-precio a{color:var(--v2-cyan);text-decoration:underline;text-underline-offset:3px}
+.v2-accion{display:inline-flex;align-items:center;gap:8px;margin-top:16px;padding:9px 16px;border:1px solid #9bdbe348;border-radius:100px;background:#a4d5ee0b;font-size:14px;font-weight:650;color:var(--v2-cyan);transition:background .2s,transform .2s}
+.v2-accion:hover{background:#a4d5ee1f;transform:translateY(-2px)}
+.v2-sublinks{display:flex;flex-wrap:wrap;gap:14px;margin-top:11px;font-size:12px;color:#b8c9d9}
+.v2-sublinks a:hover{text-decoration:underline}
+.v2-stage{position:relative;isolation:isolate;display:flex;align-items:center;justify-content:center;min-height:350px;margin-top:auto;padding:20px 12px 34px;overflow:hidden;background:radial-gradient(ellipse at 48% 60%,#5182ad30,transparent 67%)}
+.v2-stage--logrin{background:radial-gradient(ellipse at 50% 65%,#39877825,transparent 69%)}
+.v2-orbit{position:absolute;z-index:-1;width:80%;height:70%;border:1px solid #9fcce51c;border-radius:50%;transform:rotate(-17deg)}
+.v2-stage-note{position:absolute;left:0;right:0;bottom:12px;text-align:center;font-size:10px;color:#9bafc3}
+.v2-pop{position:absolute;display:flex;align-items:center;gap:9px;padding:10px 12px;border:1px solid #a1cde44d;border-radius:13px;background:linear-gradient(135deg,#253d51ec,#122536f5);box-shadow:0 12px 24px #0005;font-size:12px;line-height:1.3}
+.v2-pop small{display:block;margin-top:3px;font-size:10px;color:#b6cbd8}
+.v2-signal{display:grid;place-items:center;width:25px;height:25px;border-radius:8px;background:#43b99c24;color:#92ecd4;font-weight:700}
+.v2-pop-a{right:6%;bottom:24%;animation:v2-flota 6s ease-in-out infinite}
+.v2-pop-b{left:6%;top:16%;font-size:11px;animation:v2-flota 7s ease-in-out infinite reverse}
+.v2-pop-c{right:4%;bottom:12%;animation:v2-flota 7s ease-in-out infinite}
+/* Celular de Kivo */
+.v2-phone{position:relative;width:172px;height:324px;padding:3px;border-radius:32px;background:linear-gradient(120deg,#b7c9d5,#222e3c 14%,#8194a3 47%,#111b28 72%,#90a3b2);transform:rotate(-7deg);box-shadow:0 20px 30px #0007}
+.v2-phone-screen{position:relative;display:flex;flex-direction:column;height:100%;overflow:hidden;border:5px solid #0c131b;border-radius:29px;background:#e9eee9;color:#263540}
+.v2-phone-status{display:flex;justify-content:space-between;padding:7px 11px 4px;background:#dcece6;color:#17372e;font-size:8px}
+.v2-island{position:absolute;top:4px;left:50%;width:48px;height:11px;border-radius:20px;background:#11151b;transform:translateX(-50%)}
+.v2-phone-header{display:flex;align-items:center;gap:6px;padding:8px;background:#125c50;color:#fff;font-size:9px;line-height:1.1}
+.v2-phone-header div{flex:1}
+.v2-phone-header small{display:block;margin-top:3px;font-size:7px;color:#c8e8db}
+.v2-phone-avatar{display:block;width:25px;height:25px;overflow:hidden;border-radius:50%;background:#12283e}
+.v2-phone-avatar img{width:100%;height:100%;object-fit:cover}
+.v2-phone-chat{flex:1;display:flex;flex-direction:column;gap:7px;padding:7px;background:#e8e8e0}
+.v2-chat-day{align-self:center;padding:2px 8px;border-radius:7px;background:#fff9;font-size:7px}
+.v2-msg{max-width:95%;padding:5px 6px;border-radius:7px;font-size:8.4px;line-height:1.35;box-shadow:0 1px 2px #0001}
+.v2-in{align-self:start;background:#fff}
+.v2-out{align-self:end;background:#d3eedc}
+.v2-phone-compose{display:flex;align-items:center;justify-content:space-between;gap:4px;margin:5px;padding:4px 6px;border-radius:18px;background:#fff;color:#72827c;font-size:7px}
+.v2-phone-compose b{width:16px;height:16px;border-radius:50%;background:#008e76;color:#fff;text-align:center;font-size:11px}
+.v2-homebar{width:45px;height:3px;margin:0 auto 4px;border-radius:9px;background:#14212a}
+/* Laptop de Logrin (dibujo, sin cifras) */
+.v2-laptop{width:92%;max-width:490px;transform:perspective(1000px) rotateY(-8deg) rotateX(3deg);filter:drop-shadow(0 20px 18px #0006)}
+.v2-laptop-screen{padding:7px;border-radius:12px 12px 5px 5px;background:linear-gradient(145deg,#9aabb9,#354454 28%,#17232f 65%,#8294a4)}
+.v2-dash{display:flex;min-height:210px;overflow:hidden;border:3px solid #101b28;border-radius:7px;background:#f4f7f8;color:#152939;font-size:8px;line-height:1.3}
+.v2-dash-side{display:flex;flex-direction:column;gap:9px;width:24%;padding:10px 6px;background:#14263c;color:#c7d6e2}
+.v2-dash-side img{width:20px;height:20px;border-radius:5px}
+.v2-dash-side b{font-size:11px;color:#fff}
+.v2-dash-side span{white-space:nowrap}
+.v2-sel{padding:4px;border-radius:4px;background:#b0dbed20;color:#fff}
+.v2-dash-main{flex:1;min-width:0;padding:10px}
+.v2-dash-top{display:flex;justify-content:space-between;align-items:center;gap:4px;margin-bottom:10px}
+.v2-dash-top b{font-size:12px}
+.v2-dash-top span{font-size:7px;color:#667888}
+.v2-dash-kpis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px}
+.v2-dash-kpis div,.v2-dash-chart,.v2-dash-stock{padding:6px;border:1px solid #e0e7eb;border-radius:5px;background:#fff}
+.v2-dash-kpis small{display:block;font-size:7px;color:#637581}
+.v2-dash-kpis i{display:block;height:6px;margin-top:6px;border-radius:4px;background:linear-gradient(90deg,#159e83 0 70%,#e3ecef 70%)}
+.v2-dash-kpis div:nth-child(2) i{background:linear-gradient(90deg,#159e83 0 84%,#e3ecef 84%)}
+.v2-dash-kpis div:nth-child(3) i{background:linear-gradient(90deg,#159e83 0 45%,#e3ecef 45%)}
+.v2-dash-chart{margin:7px 0}
+.v2-dash-chart>div:first-child{display:flex;justify-content:space-between;gap:4px}
+.v2-dash-chart small{font-size:7px;color:#687985}
+.v2-dash-chart svg{display:block;width:100%;height:60px;margin-top:4px}
+.v2-dash-days{display:flex;justify-content:space-between;font-size:7px;color:#70808a}
+.v2-dash-stock div{display:flex;justify-content:space-between;gap:4px;margin-top:4px;padding:3px 0;border-top:1px solid #edf1f3;font-size:7px;color:#40665e}
+.v2-dash-stock strong{color:#314351}
+.v2-laptop-base{position:relative;width:111%;height:11px;margin-left:-5.5%;border-radius:1px 1px 55% 55%;background:linear-gradient(#b4c4d0,#6e7f8e 44%,#25323f 52%,#718391)}
+.v2-laptop-base i{display:block;width:20%;height:3px;margin:auto;border-radius:0 0 10px 10px;background:#354352}
+
+/* ── Soluciones por rubro ── */
+.v2-sector-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.v2-sector{display:flex;flex-direction:column;overflow:hidden;border:1px solid var(--v2-line);border-radius:28px;background:var(--v2-glass);box-shadow:0 20px 45px #0003}
+.v2-cover{position:relative;height:250px;overflow:hidden}
+.v2-cover img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 47%;transition:transform .6s ease}
+.v2-sector:hover .v2-cover img{transform:scale(1.035)}
+.v2-cover::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#08132130,transparent 40%,#08132199)}
+.v2-tag{position:absolute;z-index:1;top:18px;left:18px;padding:7px 12px;border:1px solid #fff3;border-radius:100px;background:#071522d9;font-size:11px}
+.v2-sample{position:absolute;z-index:1;right:17px;bottom:18px;display:flex;align-items:center;gap:9px;padding:10px 13px;border:1px solid #c7e0f236;border-radius:12px;background:#0a1a2be6;font-size:12px;line-height:1.3}
+.v2-sample small{display:block;margin-top:3px;font-size:10px;color:#bed0de}
+.v2-sector-txt{flex:1;display:flex;flex-direction:column;padding:22px 27px 26px}
+.v2-sector-txt h3{margin:0 0 10px;font-size:26px;font-weight:650;letter-spacing:-.035em}
+.v2-sector-txt p{max-width:480px;margin:0 0 18px;color:var(--v2-muted)}
+.v2-sector-txt .v2-link{justify-content:space-between;width:100%;margin-top:auto;padding-top:15px;border-top:1px solid #b5d9ee23}
+.v2-rubro-logrin{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 24px;margin-top:18px;padding:18px 22px;border:1px solid #67d8b533;border-radius:18px;background:#67d8b50d}
+.v2-rubro-logrin p{margin:0;color:var(--v2-muted);font-size:15px}
+.v2-rubro-logrin strong{color:#f4f7fb}
+.v2-rubro-logrin div{display:flex;flex-wrap:wrap;gap:8px}
+.v2-rubro-logrin a{padding:7px 14px;border:1px solid #67d8b55c;border-radius:100px;color:var(--v2-green);font-size:14px;font-weight:600}
+.v2-rubro-logrin a:hover{background:#67d8b51a}
+
+/* ── Catálogo «Todas nuestras soluciones» ── */
+.v2-catalogo-sec{padding-top:clamp(36px,5vw,60px)}
+.v2-filtros{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}
+.v2-filtros button{padding:8px 15px;border:1px solid var(--v2-line);border-radius:100px;background:transparent;color:var(--v2-muted);font:inherit;font-size:13px;cursor:pointer}
+.v2-filtros button[aria-pressed="true"]{border-color:#92c8db66;background:#b9e8f21c;color:#e9faff}
+.v2-catalogo{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin:0;padding:0;list-style:none}
+.v2-card[hidden]{display:none}
+.v2-card a{position:relative;display:flex;flex-direction:column;height:100%;min-height:220px;padding:22px;overflow:hidden;border:1px solid var(--v2-line);border-radius:22px;background:linear-gradient(147deg,#162940b8,#0a1626 90%);transition:transform .2s,border-color .2s}
+.v2-card a:hover{transform:translateY(-3px);border-color:#9bd8e16b}
+.v2-ico{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;border:1px solid #bbdfff25;border-radius:12px;background:linear-gradient(135deg,#a8dfff20,#416d8814);color:#a9ddeb}
+.v2-ico img{width:28px;height:28px;border-radius:6px}
+.v2-ico svg{width:22px;height:22px}
+.v2-cat{margin-top:16px;font-size:11px;color:#8fb6c9}
+.v2-estado{margin-left:6px;padding:1px 7px;border:1px solid #f2c96a66;border-radius:100px;font-style:normal;font-size:10px;color:#f2d38c}
+.v2-card strong{margin:3px 0 6px;font-size:19px;font-weight:650;letter-spacing:-.03em}
+.v2-txt{margin-bottom:14px;font-size:14px;line-height:1.55;color:var(--v2-muted)}
+.v2-card .v2-link{margin-top:auto}
+.v2-card--pronto a{border-style:dashed}
+.v2-extra{margin-top:18px}
+.v2-extra a{display:block;padding:20px;border:1px solid var(--v2-line);border-radius:18px;background:#b7def008;font-size:14px;color:var(--v2-muted)}
+.v2-extra a:hover{border-color:#6eafc7}
+.v2-extra strong{display:block;color:#f4f7fb}
+
+@media (max-width:1050px){
+  .v2-catalogo{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .v2-copy{padding:26px 24px 8px}
+  .v2-cover{height:220px}
+}
+@media (max-width:800px){
+  .v2-flag-grid,.v2-sector-grid{grid-template-columns:1fr}
+  .v2-catalogo{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .v2-wrap{width:calc(100% - 36px)}
+}
+@media (max-width:480px){
+  .v2-wrap{width:calc(100% - 32px)}
+  .v2-copy{padding:22px 19px 4px}
+  .v2-stage{min-height:320px}
+  .v2-phone{width:151px;height:285px}
+  .v2-msg{font-size:7.8px}
+  .v2-pop{padding:8px;font-size:10px}
+  .v2-pop small{font-size:8px}
+  .v2-pop-a{right:2%}
+  .v2-pop-b{left:2%;top:12%}
+  .v2-dash{min-height:180px}
+  .v2-cover{height:205px}
+  .v2-sector-txt{padding:20px}
+  .v2-catalogo{gap:10px}
+  .v2-card a{min-height:0;padding:16px}
+  .v2-card strong{font-size:17px}
+}
+@media (max-width:360px){.v2-catalogo{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){.v2-pop{animation:none}.v2-sector:hover .v2-cover img,.v2-card a:hover,.v2-accion:hover{transform:none}}
+.v2-copy .v2-eyebrow{font-size:10px}
+.v2-filtros[hidden],.v2-filtros button[hidden]{display:none}
