@@ -72,7 +72,7 @@ def construir(f, plantilla, barra, pie):
         "{{TITULO}}": e(f["titulo"]), "{{DESCRIPCION}}": e(f["descripcion"]), "{{OG_TITULO}}": e(f["og_titulo"]),
         "{{URL}}": url, "{{LD}}": json.dumps(ld, ensure_ascii=False),
         "{{BARRA}}": barra, "{{PIE}}": pie,
-        "{{CEJA}}": e(f["ceja"]), "{{H1}}": f["h1"], "{{HERO_P}}": e(f["hero_p"]),
+        "{{CEJA}}": e(f["ceja"]), "{{RUTA}}": e(f["ld_nombre"]), "{{H1}}": f["h1"], "{{HERO_P}}": e(f["hero_p"]),
         "{{WA_HABLAR}}": e(wa(msg_wa)), "{{TARJETA_T}}": e(f["tarjeta_t"]), "{{TARJETA}}": tarjeta,
         "{{DOLOR_T}}": e(f["dolor_t"]), "{{DOLOR}}": dolor,
         "{{FUNC_T}}": f["func_t"], "{{FUNCIONES}}": funciones,

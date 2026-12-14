@@ -48,3 +48,54 @@
   .lr-tabla{font-size:13.5px}
   .lr-tabla th,.lr-tabla td{padding:10px 8px}
 }
+
+/* ── Diseño Premium V2 (igual que la nueva portada, 13-dic): fondo azul noche, cejas con línea, títulos a la izquierda,
+   botones de píldora y Logrin en verde. Solo afecta a las páginas logrin-*.html, que son las únicas que cargan este archivo. ── */
+:root{--fondo:#070f1b;--tinta:#f4f7fb;--suave:#b2c0d1;--tenue:#8a9bb0;--cian:#59d5e5;--verde:#67d8b5;--linea:#a9cde527;
+  --tarjeta:linear-gradient(152deg,#b9dcff10,#101e30af 52%,#8babc00a)}
+main{background:radial-gradient(ellipse at 78% 4%,#1e426650,transparent 42%),radial-gradient(ellipse at 10% 60%,#16303a40,transparent 45%),linear-gradient(180deg,#07111e,#0a1829 22%,#070f1b 48%)}
+.glass{border:1px solid var(--linea);border-radius:26px;background:var(--tarjeta);box-shadow:0 25px 60px #0003,inset 0 1px 0 #c2e4ff1f}
+.btn{border-radius:100px;font-weight:650}
+.btn.primary{background:#8ce5ef;color:#07232d;border:1px solid #b7f7ff;box-shadow:0 8px 25px #4fd7ea16,inset 0 1px 1px #fff7}
+.btn.primary:hover{background:#c0f5fa}
+.btn.secondary{border:1px solid #c1eaff36;background:#b5dfff0c;color:var(--tinta)}
+.btn.secondary:hover{background:#ffffff19}
+
+/* Ruta de regreso: de dónde viene el cliente */
+.lr-ruta{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0 0 22px;font-size:13px;color:var(--tenue)}
+.lr-ruta a{color:#b9e7ee;text-decoration:underline;text-decoration-color:#b9e7ee55;text-underline-offset:3px}
+.lr-ruta a:hover{color:#fff}
+.lr-ruta [aria-current]{color:var(--suave)}
+
+/* Cejas y títulos al estilo V2 */
+.lr-ceja{display:flex;align-items:center;gap:10px;margin:0 0 14px;font-size:11px;font-weight:700;letter-spacing:.19em;text-transform:uppercase;color:var(--verde)}
+.lr-ceja::before{content:"";flex:none;width:22px;height:1px;background:var(--verde)}
+.hero h1{font-weight:650;letter-spacing:-.05em;line-height:1.05}
+.hero h1 .cyan{color:#7ee3ef}
+.section-title{display:block;margin:0 0 30px;font-size:clamp(28px,3vw,44px);font-weight:650;line-height:1.12;letter-spacing:-.04em;text-align:left}
+.section-title::before,.section-title::after{display:none}
+.section-title .cyan{color:#7ee3ef}
+.rb-lead{margin:-14px 0 30px;text-align:left}
+.rb-nota{margin-left:0;text-align:left}
+.features,.rb-sec{width:min(1240px,100% - 48px)}
+.rb-sec>.rb-claro,.lr-planes,.lr-tabla-w{max-width:none}
+
+/* Tarjetas e íconos en verde Logrin */
+.feature-icon{border-color:#67d8b547;background:radial-gradient(circle at 30% 25%,#1d4f4a,#0c2a2c);color:var(--verde)}
+.lr-card li svg{color:var(--verde)}
+.rb-claro li::before{background:var(--verde)}
+.lr-plan li::before{background:var(--verde)}
+.lr-plan.lr-dest{border-color:#67d8b5aa;box-shadow:0 0 0 1px #67d8b555,0 20px 50px #67d8b51a}
+.lr-plan .lr-tag{background:var(--verde);color:#062019}
+.lr-plan .lr-oferta{background:#67d8b514;color:#c9f5e6}
+.lr-desde{background:#67d8b51f;color:#b5f0dc}
+.lr-tabla .si{color:var(--verde)}
+.lr-tabla .lr-dcol{background:#67d8b50d}
+.rb-dolor .rb-hora{background:#a9cde514;color:#c7d6e4}
+.rb-cierre{text-align:left}
+.rb-cierre>p{margin-left:0}
+.rb-cierre .actions{justify-content:flex-start}
+.rb-otro{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 22px}
+.rb-otro a{color:#b9e7ee}
+@media(max-width:760px){.section-title{font-size:clamp(25px,7vw,32px)}.lr-ruta{font-size:12.5px}}
+.hero p.lr-ceja{max-width:none;margin:0 0 16px;color:var(--verde);font-size:11px;line-height:1.5}
