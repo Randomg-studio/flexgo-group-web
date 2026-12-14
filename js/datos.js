@@ -146,7 +146,7 @@ window.FLEXGO_SERVICIOS = [
   { id: 'kivo', nombre: 'Kivo Agentes', href: 'kivo.html', logo: 'kivo.webp', tarjeta: true,
     resenas: { proyecto: 'kivo', rpc: 'kivo_resenas_publicas', dejar: 'https://logrin.flexgogroup.com/#resena=kivo' }, // función de Logrin (R-178); opinar con código al correo (R-180)
     acceso: { url: 'https://logrin.flexgogroup.com/', nota: 'Toca «Soy cliente»' },
-    menu: { desc: 'Agentes con tecnología neuronal que atienden a tus clientes a toda hora' },
+    menu: { desc: 'La IA con tecnología neuronal de FlexGo que atiende 24/7' },
     eco: { desc: 'Tecnología neuronal que atiende por ti' }, pie: true },
   { id: 'logrin', nombre: 'Logrin Negocio', href: 'https://logrin.flexgogroup.com/', logo: 'logrin.webp', tarjeta: true,
     resenas: { proyecto: 'kivo', rpc: 'logrin_resenas_publicas', dejar: 'https://logrin.flexgogroup.com/#resena=logrin' }, // función de Logrin (R-178); opinar con código al correo (R-180)
