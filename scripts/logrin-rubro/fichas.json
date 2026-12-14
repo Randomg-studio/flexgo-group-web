@@ -9,18 +9,18 @@
   "og_titulo": "Logrin para restaurantes · Cada pedido, de la mesa a la cocina",
   "ceja": "PARA RESTAURANTES",
   "h1": "Cada pedido,<br>de la mesa a la cocina,<br><span class=\"cyan\">sin papelitos.</span>",
-  "hero_p": "El cliente pide por QR desde su mesa, el pedido llega a la pantalla de cocina y la caja se cuadra al cerrar el turno. Y Kivo, la IA de FlexGo, atiende tu WhatsApp y registra los pedidos en Logrin.",
+  "hero_p": "El cliente pide por QR desde su mesa, el pedido llega a la pantalla de cocina y la caja se cuadra al cerrar el turno. Y Kivo, la IA de FlexGo, responde tu WhatsApp a cualquier hora.",
   "tarjeta_t": "Lo que se enciende para tu restaurante",
   "tarjeta_si": [
    "Pedido por QR en la mesa",
    "Pantalla de cocina y barra",
    "Caja por turnos con cuadre",
-   "Cada moza y cajera con su usuario",
-   "Los pedidos de Kivo entran solos"
+   "Cada moza y cajera con su usuario"
   ],
   "tarjeta_pronto": [
    "Pantalla del mozo en el celular",
-   "Comanda impresa en la ticketera"
+   "Comanda impresa en la ticketera",
+   "Pedidos de Kivo que entran solos a Logrin"
   ],
   "dolor_t": "Lo que pasa en tu restaurante en la hora punta",
   "dolor": [
@@ -68,13 +68,14 @@
    "Combos, agotados y «Arma tu helado» por pasos",
    "Reservas de mesa por enlace <span class=\"lr-desde\">Desde Intermedio</span>",
    "Carta desde Excel o CSV",
-   "Los pedidos de tu tienda, de Mi Mercadito y de Kivo entran solos, con aviso con sonido en caja",
+   "Los pedidos de tu tienda y de Mi Mercadito entran solos, con aviso con sonido en caja",
    "Se instala como app en el celular"
   ],
   "pronto": [
    "Pantalla propia del mozo en el celular",
    "La comanda se imprime sola en la ticketera",
    "Seguir tomando pedidos sin internet",
+   "Que los pedidos que toma Kivo entren solos a Logrin",
    "Reservas por Kivo en WhatsApp",
    "Varios locales con un solo sistema",
    "Boletas y facturas electrónicas"
@@ -161,7 +162,7 @@
   ],
   "ya": [
    "Ventas, clientes y gastos en la nube, desde el celular o la computadora",
-   "Los pedidos de tu tienda online y de Kivo entran solos a Logrin",
+   "Los pedidos de tu tienda online entran solos a Logrin",
    "Agenda y citas para servicios con hora, como masajes o tours <span class=\"lr-desde\">Desde Intermedio</span>",
    "Metas y finanzas desde el plan Pro",
    "Se instala como app en el celular"
