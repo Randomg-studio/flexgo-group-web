@@ -102,3 +102,5 @@
 .ms-ico--logo { background: none; }
 .ms-ico--logo img { width: 32px; height: 32px; object-fit: contain; border-radius: 8px; }
 .ms-beta { display: inline-block; margin-left: 6px; padding: 1px 7px; border: 1px solid currentColor; border-radius: 999px; font-size: 10.5px; font-style: normal; font-weight: 600; vertical-align: 1px; opacity: .8; }
+/* Grupo «Por tipo de negocio» (14-dic): lo agrega js/menu-servicios.js */
+.ms .ms-panel .ms-grupo { grid-column: 1 / -1; margin: 8px 0 2px; padding: 10px 12px 2px; border-top: 1px solid var(--ms-borde); color: var(--ms-suave); font-size: 11px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }

@@ -166,3 +166,36 @@
 @media (prefers-reduced-motion:reduce){.v2-pop{animation:none}.v2-sector:hover .v2-cover img,.v2-card a:hover,.v2-accion:hover{transform:none}}
 .v2-copy .v2-eyebrow{font-size:10px}
 .v2-filtros[hidden],.v2-filtros button[hidden]{display:none}
+
+/* 14-dic · chips por rubro en las tarjetas insignia y sección por rubro de 3 tarjetas */
+.v2-chips{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:14px}
+.v2-chips span{margin-right:2px;font-size:11px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:#8fb6c9}
+.v2-chips a{padding:6px 13px;border:1px solid #9bdbe340;border-radius:100px;background:#a4d5ee0d;font-size:13px;font-weight:600;color:#dff6fa;transition:background .2s,border-color .2s}
+.v2-chips a:hover{border-color:var(--v2-cyan);background:#59d5e51f}
+.v2-flag--logrin .v2-chips a{border-color:#67d8b540;background:#67d8b50d;color:#ddf7ee}
+.v2-flag--logrin .v2-chips a:hover{border-color:var(--v2-green);background:#67d8b51f}
+.v2-sector-grid--3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.v2-sector-grid--3 .v2-cover{height:210px}
+.v2-sector-grid--3 .v2-sector-txt h3{font-size:23px}
+.v2-sector-grid--3 .v2-sector-txt p{margin-bottom:12px;font-size:15px}
+.v2-pronto{font-size:13px!important;color:#c9d6e2!important}
+.v2-pronto em{margin-right:6px;padding:1px 8px;border:1px solid #f2c96a66;border-radius:100px;font-style:normal;font-size:11px;font-weight:600;color:#f2d38c}
+.v2-botones{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;padding-top:14px;border-top:1px solid #b5d9ee23}
+.v2-btn{display:inline-flex;align-items:center;gap:7px;padding:9px 15px;border:1px solid #9bdbe348;border-radius:100px;background:#a4d5ee0b;font-size:14px;font-weight:650;color:var(--v2-cyan);transition:background .2s}
+.v2-btn:hover{background:#a4d5ee1f}
+.v2-btn--logrin{border-color:#67d8b566;background:#67d8b514;color:var(--v2-green)}
+.v2-btn--logrin:hover{background:#67d8b526}
+.v2-cover--agenda{display:flex;align-items:center;justify-content:center;background:radial-gradient(ellipse at 50% 60%,#39877833,transparent 70%),linear-gradient(150deg,#14303a,#0b1a28)}
+.v2-cover--agenda::after{display:none}
+.v2-agenda{width:min(270px,80%);padding:12px;border:3px solid #101b28;border-radius:12px;background:#f4f7f8;color:#152939;font-size:12px;box-shadow:0 18px 30px #0006;transform:rotate(-3deg)}
+.v2-agenda-top{display:flex;justify-content:space-between;margin-bottom:8px;font-size:13px}
+.v2-agenda-top span{color:#667888;font-size:11px}
+.v2-agenda-fila{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:6px 0;border-top:1px solid #e3eaee}
+.v2-agenda-fila span{font-weight:600;color:#314351}
+.v2-agenda-fila i{padding:2px 8px;border-radius:100px;background:#eef2f4;font-style:normal;font-size:10.5px;color:#637581}
+.v2-agenda-fila .v2-ok{background:#d5f2e8;color:#11795f}
+.v2-agenda-fila .v2-espera{background:#fdf0d2;color:#94680d}
+@media (max-width:1050px){.v2-sector-grid--3{grid-template-columns:1fr 1fr}}
+@media (max-width:800px){.v2-sector-grid--3{grid-template-columns:1fr}}
+.v2-cover--agenda .v2-tag{top:14px;bottom:auto}
+.v2-cover--agenda .v2-agenda{margin-top:34px}
