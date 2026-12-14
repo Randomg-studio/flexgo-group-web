@@ -40,6 +40,8 @@ def partes_comunes():
                     .replace("Iniciar sesión en Kivo Agentes", "Iniciar sesión en Logrin Negocio")
                     .replace("en Kivo Agentes</span>", "en Logrin Negocio</span>"))
     barra = barra.replace(acceso_viejo, acceso_nuevo)
+    # Frase de Kivo pedida por el dueño (13-dic), por si la barra de origen aún tiene la vieja
+    barra = barra.replace("Agentes con tecnología neuronal que atienden a tus clientes a toda hora", "La IA con tecnología neuronal de FlexGo, atiende 24/7")
     return barra, pie
 
 
