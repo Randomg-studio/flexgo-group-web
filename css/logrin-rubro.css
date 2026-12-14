@@ -1,0 +1,50 @@
+/* Páginas de Logrin por rubro (restaurantes, hoteles, consultorios) · R-293 · se suma a css/kivo.css y css/kivo-rubro.css */
+.lr-ojo{color:#8ff0c0}
+
+/* Tarjeta del hero: qué se enciende para tu rubro */
+.lr-card{position:relative;z-index:1;justify-self:center;width:min(440px,100%);padding:28px 28px 24px}
+.lr-card h2{margin-bottom:6px;font-size:19px;font-weight:600;line-height:1.3}
+.lr-card>p{margin-bottom:16px;color:var(--tenue);font-size:14px;line-height:1.5}
+.lr-card ul{display:grid;gap:11px;margin:0;padding:0;list-style:none}
+.lr-card li{display:flex;gap:10px;align-items:flex-start;color:var(--suave);font-size:15px;line-height:1.5}
+.lr-card li svg{flex:none;width:20px;height:20px;margin-top:2px;color:var(--cian)}
+.lr-card li.lr-p svg{color:#b9a4ff}
+
+/* Etiquetas */
+.lr-pronto{display:inline-block;padding:2px 9px;border-radius:999px;background:#7a5cff2e;color:#d3c6ff;font-size:12px;font-weight:600;letter-spacing:.02em;white-space:nowrap;vertical-align:middle}
+.lr-desde{display:inline-block;padding:2px 9px;border-radius:999px;background:#00e5f41f;color:#a9f5ff;font-size:12px;font-weight:600;white-space:nowrap;vertical-align:middle}
+
+/* Planes con detalle */
+.lr-planes{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;max-width:1120px;margin:0 auto}
+.lr-plan{position:relative;display:flex;flex-direction:column;padding:24px 22px 22px}
+.lr-plan.lr-dest{border-color:#00e5f4aa;box-shadow:0 0 0 1px #00e5f455,0 20px 50px #00e5f41a}
+.lr-plan .lr-tag{position:absolute;top:-12px;left:50%;transform:translateX(-50%);padding:4px 12px;border-radius:999px;background:var(--cian);color:#04122a;font-size:12px;font-weight:700;white-space:nowrap}
+.lr-plan h3{margin-bottom:4px;font-size:17px;font-weight:600}
+.lr-plan strong{display:block;font-size:32px;font-weight:700;line-height:1.15}
+.lr-plan .lr-mes{color:var(--tenue);font-size:13.5px}
+.lr-plan .lr-oferta{margin-top:8px;padding:8px 10px;border-radius:12px;background:#00e5f414;color:#bff8ff;font-size:13.5px;line-height:1.45}
+.lr-plan ul{display:grid;gap:8px;margin:16px 0 18px;padding:0;list-style:none}
+.lr-plan li{position:relative;padding-left:20px;color:var(--suave);font-size:14.5px;line-height:1.5}
+.lr-plan li::before{content:"";position:absolute;left:3px;top:.6em;width:7px;height:7px;border-radius:50%;background:var(--cian)}
+.lr-plan .btn{margin-top:auto;justify-content:center;width:100%}
+
+/* Tabla de Kivo dentro de Logrin */
+.lr-tabla-w{max-width:1040px;margin:0 auto;padding:22px 24px 10px;overflow-x:auto;-webkit-overflow-scrolling:touch}
+.lr-tabla{width:100%;min-width:640px;border-collapse:collapse;font-size:14.5px}
+.lr-tabla caption{padding:0 0 14px;color:var(--suave);font-size:15px;line-height:1.55;text-align:left}
+.lr-tabla th,.lr-tabla td{padding:12px 12px;border-bottom:1px solid var(--linea);text-align:center;line-height:1.4}
+.lr-tabla thead th{color:var(--tinta);font-size:14px;font-weight:600}
+.lr-tabla tbody th{color:var(--suave);font-weight:400;text-align:left}
+.lr-tabla td{color:var(--tinta)}
+.lr-tabla .si{color:var(--cian);font-weight:700}
+.lr-tabla .no{color:#6f7a99}
+.lr-tabla .lr-dcol{background:#00e5f40d}
+
+@media(max-width:1080px){.lr-planes{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:28px}}
+@media(max-width:760px){
+  .lr-card{padding:22px 20px 20px}
+  .lr-tabla-w{padding:16px 12px 6px}
+  .lr-planes{grid-template-columns:1fr}
+  .lr-tabla{font-size:13.5px}
+  .lr-tabla th,.lr-tabla td{padding:10px 8px}
+}
