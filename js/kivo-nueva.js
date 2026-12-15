@@ -32,3 +32,8 @@ $$('.kn-col a').forEach(function(a){
 prev($('.kn-fl a'));
 var fl=$('#kn-float'),hero=$('#inicio');if(fl&&hero&&'IntersectionObserver' in window){new IntersectionObserver(function(en){fl.classList.toggle('on',!en[0].isIntersecting)}).observe(hero)}
 })();
+
+(function(){var q=function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))};
+function eq(){q('.kn-panels').forEach(function(box){var ps=q('.kn-panel',box),cur=ps.filter(function(p){return !p.hidden})[0],max=0;box.style.minHeight='0px';ps.forEach(function(p){ps.forEach(function(x){x.hidden=x!==p});max=Math.max(max,p.offsetHeight)});ps.forEach(function(x){x.hidden=x!==cur});box.style.minHeight=max+'px'})}
+var rt;function eqs(){clearTimeout(rt);rt=setTimeout(eq,120)}
+eq();window.addEventListener('resize',eqs);window.addEventListener('load',eq);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(eq)})();
