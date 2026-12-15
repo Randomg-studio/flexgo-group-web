@@ -88,7 +88,7 @@ window.FLEXGO_FAQ = [
   },
   {
     p: '¿Qué son los Agentes de IA?',
-    r: 'Es Kivo Agentes. Kivo, la IA con tecnología neuronal de FlexGo, atiende 24/7 a tus clientes en tu web o con su propio enlace, toma pedidos y citas y califica a cada interesado, siempre con la opción de pasar con una persona. Planes desde S/ 129 al mes los primeros 3 meses para clientes nuevos (luego S/ 149). Cada plan incluye un canal de WhatsApp; Instagram o Facebook se suman con Red extra (S/ 69 al mes, Ultra incluye una) y puedes probarlo gratis con los datos de tu negocio. Mira los detalles en https://flexgogroup.com/kivo.html',
+    r: 'Es Kivo Agentes. Kivo, la IA con tecnología neuronal de FlexGo, atiende 24/7 a tus clientes en tu web o con su propio enlace, toma pedidos y citas y califica a cada interesado, siempre con la opción de pasar con una persona. Planes desde S/ 129 al mes los primeros 3 meses para clientes nuevos (luego S/ 149). Cada plan incluye un canal de WhatsApp; Instagram o Facebook se suman con Red extra (S/ 46 al mes los 3 primeros meses y luego S/ 69; Ultra incluye una) y puedes probarlo gratis con los datos de tu negocio. Mira los detalles en https://flexgogroup.com/kivo.html',
     c: ['agente', 'agentes', 'chatbot', 'chatbots', 'bot', 'inteligencia artificial', ' ia ', 'whatsapp automatico', 'automatizar'],
   },
   {
