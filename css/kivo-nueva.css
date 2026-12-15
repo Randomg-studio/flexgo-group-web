@@ -91,11 +91,8 @@
 @media(max-width:980px){.kn-mega-in{grid-template-columns:1fr}.kn-tabs-wrap{grid-template-columns:1fr}.kn-tabs:not(.kn-tabs-h){position:static;display:flex;overflow-x:auto;gap:8px;padding-bottom:6px}.kn-tabs:not(.kn-tabs-h) .kn-tab{white-space:nowrap;border-color:var(--linea);border-radius:999px;flex:none}.kn-panel-grid{grid-template-columns:1fr;padding:18px}.kn-prev{display:none}.kn-fl{grid-template-columns:1fr}.kn-col summary{cursor:pointer;padding:10px 0;font-size:13px}.kn-mega{max-height:70vh;overflow:auto}.kn-bar{top:70px}}
 @media(max-width:620px){.kn-anchors{display:none}.kn-bar-in{justify-content:space-between}}
 /* ===== v3: bandas claras ===== */
-.kn-band{position:relative;margin-top:calc(var(--seccion)*.7);padding:10px 0 calc(var(--seccion)*.7)}
+
 .kn-light{--tinta:#0b1030;--suave:#3d4766;--tenue:#5b6586;--cian:#0a4fd8;--linea:#cdd6ee;--tarjeta:#fff;background:#f3f6fd;color:var(--tinta)}
-.kn-light::before,.kn-light::after{content:"";position:absolute;left:0;right:0;height:90px;pointer-events:none}
-.kn-light::before{top:-89px;background:linear-gradient(180deg,#f3f6fd00,#f3f6fd)}
-.kn-light::after{bottom:-89px;background:linear-gradient(0deg,#f3f6fd00,#f3f6fd)}
 .kn-light .kn-sec{padding-top:calc(var(--seccion)*.5)}
 .kn-light .section-title::before,.kn-light .section-title::after{background:linear-gradient(90deg,transparent,#0a4fd8)}
 .kn-light .glass,.kn-light .kn-box,.kn-light .kn-card{background:#fff;box-shadow:0 10px 30px #1d2a5214;border-color:#d5ddf0}
@@ -141,6 +138,19 @@
 .kn-tabla tfoot td{padding:18px 10px;border-top:1px solid #d5ddf0}
 .kn-tabla .btn{padding:10px 16px;font-size:14px;white-space:nowrap}
 @media(max-width:980px){.kn-dos{grid-template-columns:1fr}.kn-dos-a{padding:0 0 30px;border-right:0;border-bottom:2px solid #cdd6ee}.kn-dos-b{padding:30px 0 0}}
-.kn-band{margin-top:100px;margin-bottom:100px}
+
 .kn-light .kn-wa{--tinta:#e9edef;--suave:#aebac1;color:#e9edef}
 .kn-light .kn-wa-top small{color:#8fa3ad}
+
+/* v4: limpio, secciones como tarjetas grandes; menú dentro del encabezado */
+.kn-band{margin:56px auto;width:min(1360px,100% - 24px);border-radius:44px;padding:8px 0 56px;position:relative}
+.kn-light{background:#f5f7fd;box-shadow:0 30px 80px #00000040}
+.barra .kn-mega-btn{display:inline-flex;align-items:center;gap:5px;min-height:44px;padding:0;border:0;border-radius:0;background:none;color:inherit;font:inherit;font-weight:400}
+.barra .kn-mega-btn:hover,.barra .kn-mega-btn[aria-expanded=true]{color:var(--b-acento,#00e5f4)}
+.barra .kn-mega-btn svg{width:14px;height:14px}
+.barra-nav{gap:20px!important;font-size:14.5px!important}
+.barra .kn-mega{pointer-events:auto;position:absolute;left:50%;transform:translateX(-50%);top:calc(100% + 6px);width:min(1180px,100% - 24px)}
+.kn-float{position:fixed;left:20px;bottom:20px;z-index:31;display:inline-flex;align-items:center;gap:8px;padding:14px 22px;border-radius:999px;background:#00e5f4;color:#031018;font-weight:700;font-size:15px;box-shadow:0 12px 34px #00e5f455;opacity:0;transform:translateY(16px);pointer-events:none;transition:.3s}
+.kn-float.on{opacity:1;transform:none;pointer-events:auto}.kn-float svg{width:18px;height:18px}
+@media(max-width:980px){.kn-band{border-radius:28px;margin:36px auto}.barra .kn-mega{top:calc(100% + 4px)}}
+@media(max-width:980px){.barra .kn-mega-btn{padding:0 8px}}
