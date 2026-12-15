@@ -267,7 +267,7 @@
     enviarAKivo(t);
   };
 
-  ['¿Qué servicios ofrecen?', '¿Puedo probar Logrin Negocio gratis?', '¿Cuánto cuestan sus servicios?', '¿Cómo los contacto y cuál es su horario?'].forEach((t) => {
+  ['¿Qué servicios ofrecen?', '¿Cómo empiezo con Logrin Negocio?', '¿Cuánto cuestan sus servicios?', '¿Cómo los contacto y cuál es su horario?'].forEach((t) => {
     const b = document.createElement('button');
     b.type = 'button';
     b.textContent = t.replace(/^¿|\?$/g, '');

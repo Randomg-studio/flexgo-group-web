@@ -5,7 +5,7 @@
     "wa_soy": "tengo un restaurante",
     "ld_nombre": "Logrin para restaurantes",
     "titulo": "Logrin para restaurantes: pedidos, cocina y caja | FlexGo",
-    "descripcion": "Logrin, el sistema de ventas de FlexGo para restaurantes: pedidos desde el celular, cocina, porciones del día, caja por turnos, carta QR opcional y Kivo, la IA con tecnología neuronal de FlexGo, atiende tu WhatsApp 24/7. Prueba 7 días gratis.",
+    "descripcion": "Logrin, el sistema de ventas de FlexGo para restaurantes: pedidos desde el celular, cocina, porciones del día, caja por turnos, carta QR opcional y Kivo, la IA con tecnología neuronal de FlexGo, atiende tu WhatsApp 24/7. Descubre tu sistema ideal.",
     "og_titulo": "Logrin para restaurantes · Cada pedido, de la mesa a la cocina",
     "ceja": "PARA RESTAURANTES",
     "h1": "Cada pedido,<br>de la mesa a la cocina,<br><span class=\"cyan\">sin papelitos.</span>",
@@ -85,8 +85,8 @@
       "Varios locales con un solo sistema",
       "Boletas y facturas electrónicas"
     ],
-    "cierre_t": "Prueba Logrin en tu restaurante",
-    "cierre_p": "7 días gratis, sin tarjeta. Sube tu carta desde Excel, arma tus mesas y prueba un pedido de la mesa a la cocina.",
+    "cierre_t": "Logrin para tu restaurante",
+    "cierre_p": "Sube tu carta desde Excel, arma tus mesas y lleva cada pedido de la mesa a la cocina. Cuéntanos de tu negocio y te recomendamos un plan.",
     "otros": [
       [
         "logrin-hoteles.html",
@@ -108,7 +108,7 @@
     "wa_soy": "tengo un hotel u hospedaje",
     "ld_nombre": "Logrin para hoteles y hospedajes",
     "titulo": "Logrin para hoteles y hospedajes: caja, equipo y reservas | FlexGo",
-    "descripcion": "Logrin, el sistema de ventas de FlexGo para hoteles y hospedajes: caja y ventas del día, tu equipo con su propio usuario, inventario de insumos y Kivo, la IA con tecnología neuronal de FlexGo, atiende a tus huéspedes por WhatsApp 24/7. Prueba 7 días gratis.",
+    "descripcion": "Logrin, el sistema de ventas de FlexGo para hoteles y hospedajes: caja y ventas del día, tu equipo con su propio usuario, inventario de insumos y Kivo, la IA con tecnología neuronal de FlexGo, atiende a tus huéspedes por WhatsApp 24/7. Descubre tu sistema ideal.",
     "og_titulo": "Logrin para hoteles · Tu hotel ordenado y tus huéspedes atendidos",
     "ceja": "PARA HOTELES Y HOSPEDAJES",
     "h1": "Tu hotel ordenado<br>y tus huéspedes<br><span class=\"cyan\">bien atendidos.</span>",
@@ -179,8 +179,8 @@
       "Varios locales con un solo sistema",
       "Boletas y facturas electrónicas"
     ],
-    "cierre_t": "Prueba Logrin en tu hotel",
-    "cierre_p": "7 días gratis, sin tarjeta. Carga tus servicios, invita a tu equipo y registra tus primeras ventas.",
+    "cierre_t": "Logrin para tu hotel",
+    "cierre_p": "Carga tus servicios, invita a tu equipo y registra tus ventas. Cuéntanos de tu negocio y te recomendamos un plan.",
     "otros": [
       [
         "logrin-restaurantes.html",
@@ -202,7 +202,7 @@
     "wa_soy": "tengo un consultorio",
     "ld_nombre": "Logrin para consultorios",
     "titulo": "Logrin para consultorios: agenda de citas y caja | FlexGo",
-    "descripcion": "Logrin, el sistema de FlexGo para consultorios: agenda de citas por profesional sin cruces de horario, caja, clientes y gastos, y Kivo, la IA con tecnología neuronal de FlexGo, atiende tu WhatsApp 24/7. Prueba 7 días gratis.",
+    "descripcion": "Logrin, el sistema de FlexGo para consultorios: agenda de citas por profesional sin cruces de horario, caja, clientes y gastos, y Kivo, la IA con tecnología neuronal de FlexGo, atiende tu WhatsApp 24/7. Descubre tu sistema ideal.",
     "og_titulo": "Logrin para consultorios · Tu agenda de citas, sin cruces de horario",
     "ceja": "PARA CONSULTORIOS",
     "h1": "Tu agenda de citas<br>ordenada,<br><span class=\"cyan\">sin cruces de horario.</span>",
@@ -273,8 +273,8 @@
       "Historia clínica y ficha del paciente",
       "Boletas y facturas electrónicas"
     ],
-    "cierre_t": "Prueba Logrin en tu consultorio",
-    "cierre_p": "7 días gratis, sin tarjeta. Elige el plan Intermedio en la prueba para usar la Agenda: carga tus servicios, agrega a tus profesionales y da tu primera cita.",
+    "cierre_t": "Logrin para tu consultorio",
+    "cierre_p": "La Agenda está en el plan Intermedio: carga tus servicios, agrega a tus profesionales y da tus citas. Cuéntanos de tu negocio y te recomendamos un plan.",
     "otros": [
       [
         "logrin-restaurantes.html",

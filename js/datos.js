@@ -62,13 +62,13 @@ window.FLEXGO_FAQ = [
     c: ['logrin', 'sistema de ventas', 'punto de venta', 'inventario', 'stock', 'caja', 'gestion'],
   },
   {
-    p: '¿Puedo probar Logrin Negocio gratis?',
-    r: 'Sí. Logrin Negocio tiene una prueba gratis de 7 días, sin tarjeta. Empieza aquí: https://logrin.flexgogroup.com/?prueba',
-    c: ['prueba', 'gratis', 'probar', 'demo', 'sin costo'],
+    p: '¿Cómo empiezo con Logrin Negocio?',
+    r: 'Cuéntanos de tu negocio y te recomendamos un plan. Empieza aquí: https://logrin.flexgogroup.com/#cuestionario',
+    c: ['empezar', 'prueba', 'probar', 'demo'],
   },
   {
     sv: 'mercadito', p: '¿Qué es Mi Mercadito?',
-    r: 'Es tu tienda en línea, con un enlace para compartir en tus redes y por WhatsApp, dentro de un mercado que reúne a los negocios que usan Logrin. Precio de lanzamiento: S/ 14.99 al mes (antes S/ 47), solo para las primeras 20 tiendas y durante 6 meses; después pasa a S/ 47 al mes (plan Solo tienda). Empieza aquí: https://logrin.flexgogroup.com/?prueba=tienda&lanzamiento=mm',
+    r: 'Es tu tienda en línea, con un enlace para compartir en tus redes y por WhatsApp, dentro de un mercado que reúne a los negocios que usan Logrin. Precio de lanzamiento: S/ 14.99 al mes (antes S/ 47), solo para las primeras 20 tiendas y durante 6 meses; después pasa a S/ 47 al mes (plan Solo tienda). Conócelo aquí: https://logrin.flexgogroup.com/?mercadito',
     c: ['mercadito', 'marketplace', 'tiendas', 'vender en linea', 'tienda online'],
   },
   {
@@ -103,7 +103,7 @@ window.FLEXGO_FAQ = [
   },
   {
     p: '¿Cuánto cuestan sus servicios?',
-    r: 'Elio: plan Libre gratis, Plus S/ 56.99 al mes, Pro S/ 99.99 al mes y Ultra S/ 159.99 al mes para 2 personas, con IGV incluido. Kivo Agentes: desde S/ 129 al mes los primeros 3 meses para clientes nuevos, luego desde S/ 149 (WhatsApp incluido). Mi Mercadito: S/ 14.99 al mes de lanzamiento (antes S/ 47). Páginas web: desde S/ 250, pago único. Logrin Negocio y CreaGo tienen sus planes en su página, y Logrin se prueba 7 días gratis. Las soluciones a medida se cotizan según lo que necesites. Puedes pagar en soles con Yape o Plin, o en dólares con PayPal (consúltanos por WhatsApp). Escríbenos y te orientamos sin compromiso.',
+    r: 'Elio: plan Libre gratis, Plus S/ 56.99 al mes, Pro S/ 99.99 al mes y Ultra S/ 159.99 al mes para 2 personas, con IGV incluido. Kivo Agentes: desde S/ 129 al mes los primeros 3 meses para clientes nuevos, luego desde S/ 149 (WhatsApp incluido). Mi Mercadito: S/ 14.99 al mes de lanzamiento (antes S/ 47). Páginas web: desde S/ 250, pago único. Logrin Negocio y CreaGo tienen sus planes en su página. Las soluciones a medida se cotizan según lo que necesites. Puedes pagar en soles con Yape o Plin, o en dólares con PayPal (consúltanos por WhatsApp). Escríbenos y te orientamos sin compromiso.',
     c: ['precio', 'precios', 'costo', 'cuesta', 'cuanto', 'planes', 'cotizar', 'cotizacion', 'tarifa'],
   },
   {
