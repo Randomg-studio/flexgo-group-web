@@ -215,7 +215,6 @@
 /* v7 */
 .kn-g-califica .kn-extra-row{grid-column:1/-1;margin-top:4px}
 .kn-g-integraciones .kn-panel-txt .kn-hoy{grid-template-columns:1fr 1fr;gap:12px}.kn-g-integraciones .kn-box{padding:14px}.kn-g-integraciones .kn-box h3{font-size:16px;margin-bottom:8px}.kn-g-integraciones .kn-lista li{font-size:13.5px}
-.kn-panel{max-height:640px;overflow-y:auto;scrollbar-width:thin}
 .kn-light #planes .kp-card.kp-pro{background:#fff;border:2px solid #2f6dff;box-shadow:0 14px 40px #2f6dff33,0 0 0 4px #2f6dff14}
 .kn-rgrid{display:grid;grid-template-columns:1.15fr .85fr;gap:26px;align-items:start}
 .kn-phone-wrap{display:flex;flex-direction:column;align-items:center;gap:10px}
@@ -234,3 +233,9 @@
 .kn-light .kn-box .btn.secondary{background:#fff;color:#0a4fd8;border:1.5px solid #0a4fd8;box-shadow:none}
 .kn-light .kn-box .btn{min-height:48px}
 .kn-g-integraciones{grid-template-columns:1.15fr 1fr}.kn-g-integraciones .kn-panel-ill{align-self:center}@media(max-width:980px){.kn-g-integraciones{grid-template-columns:1fr}.kn-panel{max-height:none}}
+
+.kn-g-integraciones{grid-template-columns:1fr;gap:14px}
+.kn-g-integraciones .kn-panel-ill{display:flex;justify-content:center;align-self:start}
+.kn-g-integraciones .kn-ill{width:100%;max-width:760px;height:auto;max-height:250px}
+.kn-g-integraciones .kn-panel-txt .kn-hoy{grid-template-columns:1fr 1fr}
+@media(max-width:980px){.kn-g-integraciones .kn-ill{max-height:none}}
