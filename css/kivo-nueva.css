@@ -154,3 +154,47 @@
 .kn-float.on{opacity:1;transform:none;pointer-events:auto}.kn-float svg{width:18px;height:18px}
 @media(max-width:980px){.kn-band{border-radius:28px;margin:36px auto}.barra .kn-mega{top:calc(100% + 4px)}}
 @media(max-width:980px){.barra .kn-mega-btn{padding:0 8px}}
+
+/* v5: planes en fondo claro */
+.kn-gris{background:#e9eef8}
+.kn-light #planes.kivo-plans{--kp-cyan:#0a4fd8;--kp-muted:#46506e;--kp-white:#0b1030;--kp-border:#d5ddf0;--kp-bg:#fff;--kp-ink:#fff;color:#0b1030;margin-top:0;padding-top:30px}
+.kn-light #planes .kp-eyebrow{color:#0a4fd8}
+.kn-light #planes .kp-head h2{color:#0b1030}
+.kn-light #planes .kp-offer{background:#eaf1ff;border-color:#bcd0f7}
+.kn-light #planes .kp-offer-icon{background:#fff;border-color:#bcd0f7;color:#0a4fd8}
+.kn-light #planes .kp-offer p{color:#46506e}
+.kn-light #planes .kp-switch,.kn-light #planes .kp-price-toggle{background:#fff;border-color:#bcd0f7;color:#46506e;box-shadow:none}
+.kn-light #planes .kp-track{background:#c6d0e8}.kn-light #planes .kp-thumb{background:#fff}
+.kn-light #planes .kp-price-toggle[aria-checked="true"] .kp-track{background:#0a4fd8}
+.kn-light #planes .kp-price-toggle[aria-checked="true"] .kp-thumb{background:#fff}
+.kn-light #planes .kp-price-toggle[aria-checked="true"] .kp-mode-promo,.kn-light #planes .kp-price-toggle[aria-checked="false"] .kp-mode-regular{color:#0b1030}
+.kn-light #planes .kp-switch-saving{color:#0a6b36;background:#e0f6e9;border-radius:99px;padding:2px 8px}
+.kn-light #planes .kp-card{background:#fff;border:1px solid #d5ddf0;box-shadow:0 12px 34px #1d2a5218}
+.kn-light #planes .kp-card.kp-pro{background:linear-gradient(180deg,#eef4ff,#fff 55%);border:2px solid #0a4fd8;box-shadow:0 18px 44px #0a4fd830}
+.kn-light #planes .kp-ribbon{background:#0a4fd8;color:#fff}
+.kn-light #planes .kp-icon{color:#0a4fd8}
+.kn-light #planes .kp-target,.kn-light #planes .kp-period,.kn-light #planes .kp-card-foot,.kn-light #planes .kp-plan-limit{color:#46506e}
+.kn-light #planes .kp-regular-line{color:#5b6586}.kn-light #planes .kp-regular-line s{color:#7b859f}
+.kn-light #planes .kp-save{color:#0a6b36;background:#e0f6e9;border-color:#a8dcbf;font-size:11px}
+.kn-light #planes .kp-price strong{color:#0a2a6b}.kn-light #planes .kp-price small{color:#5b6586}
+.kn-light #planes .kp-free-price{color:#0a6b36!important}
+.kn-light #planes .kp-benefit{color:#0b1030}
+.kn-light #planes .kp-whatsapp{color:#0a3a8a;background:#eaf1ff;border-color:#bcd0f7}.kn-light #planes .kp-whatsapp svg{stroke:#0a4fd8}
+.kn-light #planes .kp-list{border-top-color:#d5ddf0}.kn-light #planes .kp-list li{color:#3d4766}.kn-light #planes .kp-list li strong{color:#0b1030}.kn-light #planes .kp-list li:before{color:#0a7a3d}
+.kn-light #planes .kp-cta{background:#fff;color:#0a4fd8;border:1.5px solid #0a4fd8}
+.kn-light #planes .kp-cta:hover{background:#eaf1ff;border-color:#0a4fd8}
+.kn-light #planes .kp-pro .kp-cta,.kn-light #planes .kp-bottom .kp-free{background:#0a4fd8;color:#fff;border-color:#0a4fd8;box-shadow:0 8px 22px #0a4fd840}
+.kn-light #planes .kp-pro .kp-cta:hover,.kn-light #planes .kp-bottom .kp-free:hover{background:#083fb0}
+.kn-light #planes .kp-bottom .kp-cta{border-color:#0a4fd8}
+.kn-light #planes .kp-extras-heading{color:#0b1030}
+.kn-light #planes .kp-extra p,.kn-light #planes .kp-extra-note,.kn-light #planes .kp-reconfig>span{color:#46506e}
+.kn-light #planes .kp-extra-features{color:#3d4766}
+.kn-light #planes .kp-reconfig{border-top-color:#d5ddf0}
+.kn-light #planes .kp-install{color:#0a6b36}
+.kn-light #planes .kp-usage{background:#fff;border-color:#d5ddf0;color:#46506e}.kn-light #planes .kp-usage strong{color:#0b1030}
+.kn-light #planes .kp-note,.kn-light .kp-pago{color:#5b6586}
+.kn-light .kp-pago{margin-top:18px}
+.kn-light #planes .kp-cta:focus-visible{outline:3px solid #0a4fd8;outline-offset:2px}
+
+.kn-light .pp{--tinta:#f4f6ff;--suave:#bcc4dc;--tenue:#8f9bbb;--cian:#00e5f4;--linea:#7f8fc84a;color:#f4f6ff}
+.kn-light .pp .btn.primary{background:#00e5f4;color:#031018}
