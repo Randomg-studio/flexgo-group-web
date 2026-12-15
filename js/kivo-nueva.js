@@ -3,7 +3,7 @@ var $=function(s,r){return (r||document).querySelector(s)},$$=function(s,r){retu
 $$('[data-open-chat]').forEach(function(b){b.addEventListener('click',function(){var c=$('#chat-boton');if(c)c.click()})});
 function tabs(list){
   var bt=$$('[role=tab]',list);
-  function sel(b,focus){bt.forEach(function(x){var on=x===b;x.setAttribute('aria-selected',on);x.tabIndex=on?0:-1;var p=document.getElementById(x.getAttribute('aria-controls'));if(p)p.hidden=!on});if(focus)b.focus()}
+  function sel(b,focus){bt.forEach(function(x){var on=x===b;x.setAttribute('aria-selected',on);x.tabIndex=on?0:-1;var p=document.getElementById(x.getAttribute('aria-controls'));if(p)p.hidden=!on});if(focus)b.focus({preventScroll:true})}
   bt.forEach(function(b,i){b.addEventListener('click',function(){sel(b)});b.addEventListener('keydown',function(e){var n={ArrowDown:1,ArrowRight:1,ArrowUp:-1,ArrowLeft:-1}[e.key];if(n){e.preventDefault();sel(bt[(i+n+bt.length)%bt.length],true)}})});
   return sel;
 }
@@ -12,7 +12,7 @@ $$('.kn-tabs').forEach(function(l){var s=tabs(l);$$('[role=tab]',l).forEach(func
 var btn=$('.kn-mega-btn'),barra=$('.barra'),mega=$('#kn-mega');
 function open(v){mega.hidden=!v;btn.setAttribute('aria-expanded',v)}
 btn.addEventListener('click',function(){var o=mega.hidden;open(o);if(o&&barra.classList.contains('abierta')){var m=$('.barra-menu');if(m)m.click()}});
-document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!mega.hidden){open(false);btn.focus()}});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!mega.hidden){open(false);btn.focus({preventScroll:true})}});
 document.addEventListener('click',function(e){if(!mega.hidden&&!e.target.closest('.barra'))open(false)});
 var mq=window.matchMedia('(max-width:980px)');
 $$('.kn-col').forEach(function(d){d.querySelector('summary').addEventListener('click',function(e){if(!mq.matches)e.preventDefault()})});
