@@ -98,12 +98,12 @@ window.FLEXGO_FAQ = [
   },
   {
     p: '¿Hacen páginas web o soluciones a medida?',
-    r: 'Sí. Hacemos webs en tres planes: landing para negocio pequeño a S/ 250 (precio de lanzamiento, antes S/ 300), web Pro a S/ 850 y web Ultra para empresas desde S/ 1.500. El dominio y el hosting van aparte, y el mantenimiento opcional cuesta S/ 39 al mes. Mira los detalles en https://flexgogroup.com/paginas-web.html. También hacemos chatbots y automatizaciones a medida.',
+    r: 'Sí. Hacemos webs en tres planes: landing para negocio pequeño a S/ 350, web Pro a S/ 850 y web Ultra para empresas desde S/ 1.500. El dominio y el hosting van aparte, y el mantenimiento opcional cuesta S/ 39 al mes. Mira los detalles en https://flexgogroup.com/paginas-web.html. También hacemos chatbots y automatizaciones a medida.',
     c: ['pagina web', 'web', 'landing', 'a medida', 'desarrollo', 'personalizado', 'automatizacion', 'mantenimiento'],
   },
   {
     p: '¿Cuánto cuestan sus servicios?',
-    r: 'Elio: plan Libre gratis, Plus S/ 56.99 al mes, Pro S/ 99.99 al mes y Ultra S/ 159.99 al mes para 2 personas, con IGV incluido. Kivo Agentes: desde S/ 129 al mes los primeros 3 meses para clientes nuevos, luego desde S/ 149 (WhatsApp incluido). Mi Mercadito: S/ 14.99 al mes de lanzamiento (antes S/ 47). Páginas web: desde S/ 250, pago único. Logrin Negocio y CreaGo tienen sus planes en su página. Las soluciones a medida se cotizan según lo que necesites. Puedes pagar en soles con Yape o Plin, o en dólares con PayPal (consúltanos por WhatsApp). Escríbenos y te orientamos sin compromiso.',
+    r: 'Elio: plan Libre gratis, Plus S/ 56.99 al mes, Pro S/ 99.99 al mes y Ultra S/ 159.99 al mes para 2 personas, con IGV incluido. Kivo Agentes: desde S/ 129 al mes los primeros 3 meses para clientes nuevos, luego desde S/ 149 (WhatsApp incluido). Mi Mercadito: S/ 14.99 al mes de lanzamiento (antes S/ 47). Páginas web: desde S/ 350, pago único. Logrin Negocio y CreaGo tienen sus planes en su página. Las soluciones a medida se cotizan según lo que necesites. Puedes pagar en soles con Yape o Plin, o en dólares con PayPal (consúltanos por WhatsApp). Escríbenos y te orientamos sin compromiso.',
     c: ['precio', 'precios', 'costo', 'cuesta', 'cuanto', 'planes', 'cotizar', 'cotizacion', 'tarifa'],
   },
   {
