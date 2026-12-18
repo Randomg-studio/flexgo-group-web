@@ -14,7 +14,7 @@
 (() => {
   'use strict';
   // ÚNICO lugar del texto del aviso. Cada sitio lo cambia aquí, o con data-texto en la etiqueta del script.
-  const AVISO_TEXTO = 'Usamos solo el almacenamiento necesario para que esta página funcione (tu conversación con Kivo y tus preferencias). No usamos cookies de publicidad ni de analítica.';
+  const AVISO_TEXTO = 'Usamos solo el almacenamiento necesario para que esta página funcione (tus preferencias). No usamos cookies de publicidad ni de analítica.';
   const S = document.currentScript;
   const TEXTO = document.currentScript?.dataset.texto || AVISO_TEXTO;
   const POLITICA = S?.dataset.politica || 'legal/cookies.html';
