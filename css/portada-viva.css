@@ -56,3 +56,11 @@
 @keyframes voz-barra{0%,100%{transform:scaleY(.35)}50%{transform:scaleY(1)}}
 @media(max-width:850px){.voz-invita{bottom:2px}}
 @media(prefers-reduced-motion:reduce){.voz-invita i{animation:none}}
+
+/* Botón que aparece al terminar la voz */
+.voz-escribenos{position:absolute;left:50%;bottom:60px;transform:translateX(-50%);z-index:2;display:flex;align-items:center;gap:8px;white-space:nowrap;min-height:46px;padding:0 24px;border-radius:999px;background:#5fe3f5;color:#04101e;font-weight:700;font-size:14px;text-decoration:none;box-shadow:0 0 28px #2fd0ff66;animation:voz-entra .5s ease-out}
+.voz-escribenos[hidden]{display:none}
+.voz-escribenos:hover{background:#8aedfa}
+@keyframes voz-entra{from{opacity:0;transform:translate(-50%,10px)}to{opacity:1;transform:translate(-50%,0)}}
+@media(max-width:850px){.voz-escribenos{bottom:2px}}
+@media(prefers-reduced-motion:reduce){.voz-escribenos{animation:none}}

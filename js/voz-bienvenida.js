@@ -14,13 +14,16 @@
     const p = audio.currentTime * 20, i = Math.floor(p), a = onda[i] || 0, b = onda[i + 1] || 0;
     return (a + (b - a) * (p - i)) / 99;
   };
-  const CLAVE = 'flexgo-voz-bienvenida', VERSION = '2';
+  const CLAVE = 'flexgo-voz-bienvenida', VERSION = '5';
   const oida = () => { try { return localStorage.getItem(CLAVE) === VERSION; } catch { return false; } };
   const marcar = () => { try { localStorage.setItem(CLAVE, VERSION); } catch { /* navegación privada */ } };
   // 'wheel' y 'touchmove' son desplazamientos hechos por la persona; 'scroll' no sirve porque la página también se mueve sola.
   const gestos = ['pointerdown', 'pointerup', 'touchend', 'click', 'keydown', 'wheel', 'touchmove'];
   let armado = !oida(), intentando = false;
 
+  // Al terminar la voz aparece el botón de WhatsApp y se queda.
+  const escribenos = document.getElementById('voz-escribenos');
+  audio.addEventListener('ended', () => { if (escribenos) escribenos.hidden = false; });
   const invitar = (si) => { if (invita) invita.hidden = !si; };
   const desarmar = () => { armado = false; invitar(false); gestos.forEach((g) => removeEventListener(g, alPrimerGesto, true)); };
   const pintar = () => {
