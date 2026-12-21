@@ -132,49 +132,6 @@
   }));
   new IntersectionObserver(([e], o) => { if (e.isIntersecting) { e.target.classList.add('visto'); o.disconnect(); } }, { threshold: 0.2 }).observe($('.proceso'));
 
-  /* Kivo: mirada y parpadeo */
-  const hero = $('.hero');
-  const arte = $('.hero-art');
-  let heroVisible = true;
-  let cuadro = 0;
-  let px = 0, py = 0, gx = 0, gy = 0;
-  let siguiendo = false;
-  let parpadeo = 0;
-  const haciaPunto = (cx, cy) => {
-    const r = hero.getBoundingClientRect();
-    px = clamp(((cx - r.left) / r.width) * 2 - 1, -1, 1);
-    py = clamp(((cy - r.top) / r.height) * 2 - 1, -1, 1);
-  };
-  const animarKivo = (t) => {
-    cuadro = 0;
-    if (!heroVisible || sinMovimiento.matches || document.hidden) return;
-    const activo = siguiendo;
-    const tx = activo ? px : Math.sin(t / 2350) * 0.34;
-    const ty = activo ? py : Math.sin(t / 1800) * 0.2;
-    gx += (tx - gx) * 0.09;
-    gy += (ty - gy) * 0.09;
-    arte.style.setProperty('--robot-x', `${(gx * 12).toFixed(2)}px`);
-    arte.style.setProperty('--robot-y', `${(gy * 8).toFixed(2)}px`);
-    arte.style.setProperty('--gaze-x', `${(gx * 8).toFixed(2)}px`);
-    arte.style.setProperty('--gaze-y', `${(gy * 4).toFixed(2)}px`);
-    arte.style.setProperty('--aura-x', `${(gx * -23).toFixed(2)}px`);
-    arte.style.setProperty('--aura-y', `${(gy * -18).toFixed(2)}px`);
-    if (!parpadeo) parpadeo = t + 3150;
-    const b = (t - parpadeo) / 190;
-    arte.style.setProperty('--blink', (b >= 0 && b < 1 ? Math.max(0.09, Math.abs(b * 2 - 1)) : 1).toFixed(3));
-    if (b >= 1) parpadeo = t + 3400 + Math.random() * 2300;
-    cuadro = requestAnimationFrame(animarKivo);
-  };
-  const iniciarKivo = () => { if (!cuadro && heroVisible && !sinMovimiento.matches && !document.hidden) cuadro = requestAnimationFrame(animarKivo); };
-  hero.addEventListener('pointermove', (e) => {
-    if (!cursorFino.matches || e.pointerType === 'touch') return;
-    haciaPunto(e.clientX, e.clientY);
-    siguiendo = true;
-  }, { passive: true });
-  hero.addEventListener('pointerleave', () => { siguiendo = false; });
-  new IntersectionObserver(([e]) => { heroVisible = e.isIntersecting; iniciarKivo(); }).observe(hero);
-  document.addEventListener('visibilitychange', iniciarKivo);
-
   /* Recorrido con scroll */
   const peli = matchMedia('(prefers-reduced-motion: no-preference)');
   const vertical = matchMedia('(max-aspect-ratio: 1/1)');

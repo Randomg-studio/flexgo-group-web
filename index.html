@@ -347,7 +347,6 @@
 <link rel="icon" href="assets/imagenes/icono-192.png" sizes="192x192" type="image/png">
 <link rel="apple-touch-icon" href="assets/imagenes/icono-180.png">
 <link rel="preload" href="assets/fuentes/SpaceGrotesk-var.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" as="image" href="assets/imagenes/kivo-portada.webp" imagesrcset="assets/imagenes/kivo-portada-700.webp 700w, assets/imagenes/kivo-portada.webp 1200w" imagesizes="(max-width: 850px) 100vw, 50vw" fetchpriority="high">
 <link rel="stylesheet" href="css/base.css">
 <link rel="stylesheet" href="css/escenas.css?v=6">
 <link rel="stylesheet" href="css/inicio.css?v=6">
@@ -363,6 +362,7 @@
 <link rel="stylesheet" href="css/resenas.css?v=2">
 <link rel="stylesheet" href="css/portada-v2.css?v=4">
 <link rel="stylesheet" href="css/arma-tu-plan.css?v=1">
+<link rel="stylesheet" href="css/portada-viva.css?v=1">
 </head>
 <body>
 <a class="skip-link" href="#contenido">Saltar al contenido</a>
@@ -372,7 +372,6 @@
 <main id="contenido">
   <!-- 01 · Portada -->
   <section class="hero" id="inicio" aria-labelledby="hero-title">
-  <div class="inicio-fondo" aria-hidden="true"><svg class="montes" viewBox="0 0 1600 300" preserveAspectRatio="none"><defs><linearGradient id="mt1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a4f86" stop-opacity=".55"/><stop offset="1" stop-color="#0a1f3d" stop-opacity="0"/></linearGradient><linearGradient id="mt2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1c3a66" stop-opacity=".7"/><stop offset="1" stop-color="#081a33" stop-opacity="0"/></linearGradient></defs><path d="M0 170 L90 120 L170 150 L260 95 L360 140 L470 110 L560 150 L660 120 L760 160 L900 130 L1020 165 L1140 115 L1260 150 L1380 105 L1490 140 L1600 120 L1600 300 L0 300Z" fill="url(#mt1)"/><path d="M0 210 L120 175 L230 200 L340 160 L470 195 L600 170 L740 205 L880 180 L1020 210 L1170 175 L1320 200 L1460 170 L1600 190 L1600 300 L0 300Z" fill="url(#mt2)"/></svg><span class="arco-luz arco-a"></span><span class="arco-luz arco-b"></span><svg class="onda-inicio" viewBox="0 0 1440 140" preserveAspectRatio="none"><defs><linearGradient id="oi-b" x1="0" x2="1"><stop offset="0" stop-color="#3fc8f4" stop-opacity="0"/><stop offset=".3" stop-color="#3fc8f4" stop-opacity=".8"/><stop offset=".7" stop-color="#7fe6ff"/><stop offset="1" stop-color="#3fc8f4" stop-opacity=".2"/></linearGradient><linearGradient id="oi-f" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0d2b52" stop-opacity=".9"/><stop offset="1" stop-color="#071529"/></linearGradient></defs><path d="M0 140V96C220 40 470 30 720 64S1210 110 1440 50V140Z" fill="url(#oi-f)"/><path d="M0 96C220 40 470 30 720 64S1210 110 1440 50" fill="none" stroke="url(#oi-b)" stroke-width="2"/></svg></div>
     <div class="shell hero-shell">
       <div class="hero-stage">
         <div class="hero-copy">
@@ -384,14 +383,9 @@
             <a class="button button--glass" data-wa="Hola, quiero hablar con un asesor de FlexGo." href="#contacto">Hablar con un asesor <span aria-hidden="true">↗</span></a>
           </div>
         </div>
-        <div class="hero-art" aria-hidden="true">
-          <div class="hero-aura"></div>
-          <div class="kivo-cinta"><i></i><i></i></div>
-          <div class="kivo-model" id="kivo-model">
-            <img src="assets/imagenes/kivo-portada.webp" srcset="assets/imagenes/kivo-portada-700.webp 700w, assets/imagenes/kivo-portada.webp 1200w" sizes="(max-width: 850px) 100vw, 50vw" width="1200" height="1096" alt="" decoding="async" fetchpriority="high">
-            <div class="kivo-gaze"><span class="kivo-eye kivo-eye--left"></span><span class="kivo-eye kivo-eye--right"></span></div>
-          </div>
-          <div class="flota flota-ia"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="2"/><rect x="9.5" y="9.5" width="5" height="5" rx="1"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/></svg><span>Inteligencia<br>Artificial</span></div><div class="flota flota-mk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V14M9 20v-9M14 20v-6M19 20V8"/><path d="m3 10 6-5 4 3 7-6"/><path d="M16 2h4v4"/></svg><span>Marketing<br>Digital</span></div><div class="flota flota-web"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 18h10a4 4 0 0 0 .5-7.97A6 6 0 0 0 6.1 9.5 4.25 4.25 0 0 0 7 18Z"/></svg><span>Soluciones<br>Web</span></div><div class="flota flota-sop"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 6v6c0 4.5 3.4 8.3 8 9 4.6-.7 8-4.5 8-9V6l-8-3Z"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg><span>Soporte y<br>Asesoría</span></div>
+        <div class="presencia">
+          <canvas id="presencia-lienzo" role="img" aria-label="Presencia digital orgánica de partículas luminosas"></canvas>
+          <button type="button" class="presencia-pausa" id="presencia-pausa" aria-label="Pausar la animación">Ⅱ</button>
         </div>
       </div>
 
@@ -938,6 +932,8 @@
   </div>
 </dialog>
 
+<button type="button" class="voz-boton" id="voz-boton" aria-label="Escuchar la bienvenida" title="Escuchar la bienvenida"><svg class="voz-on" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H3v6h3l5 4Z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13"/></svg><svg class="voz-x" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H3v6h3l5 4Z"/><path d="m16 9 6 6m0-6-6 6"/></svg></button>
+<audio id="voz-audio" src="audio/bienvenida-kivo.mp3" preload="auto"></audio>
 <button class="chat-launcher" type="button" id="chat-boton" aria-label="Abrir chat de Kivo" aria-controls="chat" aria-expanded="false">
   <span class="chat-avatar" aria-hidden="true"></span><span class="chat-pulso" aria-hidden="true"></span>
 </button>
@@ -959,8 +955,10 @@
   <p class="chat-note" id="chat-aviso">No compartas contraseñas ni datos de tarjetas. <a href="legal/privacidad.html">Privacidad</a></p>
 </section>
 
+<script src="js/presencia-viva.js?v=1"></script>
+<script src="js/voz-bienvenida.js?v=2"></script>
 <script src="js/datos.js?v=30"></script>
-<script src="js/escenas.js?v=7"></script>
+<script src="js/escenas.js?v=8"></script>
 <script src="js/chat.js?v=8"></script>
 <script src="js/menu-servicios.js"></script>
 <script src="js/barra.js?v=2"></script>
