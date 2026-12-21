@@ -1,42 +1,64 @@
-/* Portada · voz de bienvenida. Los navegadores no dejan sonar audio sin que la persona toque algo,
-   así que suena con su primer toque, clic o tecla (y se intenta con el primer desplazamiento).
-   Suena una sola vez por visitante; el botón permite callarla o volver a escucharla.
-   Solo guarda una marca en el propio navegador (localStorage). Sin cookies ni rastreo. */
+/* Portada · voz de bienvenida. Se intenta reproducir sola al entrar; si el navegador lo bloquea
+   (lo normal en la primera visita) se muestra «Toca para escuchar» y suena con el primer toque, clic o tecla.
+   Suena una vez y se calla; el botón permite silenciarla o volver a escucharla.
+   Solo guarda una marca en el propio navegador (localStorage). Sin cookies ni rastreo.
+   También le dice a la animación cuánto volumen tiene la voz en cada instante (FlexGoVozNivel). */
 (() => {
   const btn = document.getElementById('voz-boton'), audio = document.getElementById('voz-audio');
+  const invita = document.getElementById('voz-invita');
   if (!btn || !audio) return;
-  const CLAVE = 'flexgo-voz-bienvenida';
-  const leer = () => { try { return localStorage.getItem(CLAVE); } catch { return null; } };
-  const marcar = () => { try { localStorage.setItem(CLAVE, '1'); } catch { /* navegación privada */ } };
+  // El volumen está medido de antemano (js/voz-onda.js): así reacciona igual en todos los celulares.
+  window.FlexGoVozNivel = () => {
+    const onda = window.FLEXGO_VOZ_ONDA;
+    if (!onda || audio.paused || audio.ended) return 0;
+    const p = audio.currentTime * 20, i = Math.floor(p), a = onda[i] || 0, b = onda[i + 1] || 0;
+    return (a + (b - a) * (p - i)) / 99;
+  };
+  const CLAVE = 'flexgo-voz-bienvenida', VERSION = '2';
+  const oida = () => { try { return localStorage.getItem(CLAVE) === VERSION; } catch { return false; } };
+  const marcar = () => { try { localStorage.setItem(CLAVE, VERSION); } catch { /* navegación privada */ } };
   // 'wheel' y 'touchmove' son desplazamientos hechos por la persona; 'scroll' no sirve porque la página también se mueve sola.
   const gestos = ['pointerdown', 'pointerup', 'touchend', 'click', 'keydown', 'wheel', 'touchmove'];
-  let armado = !leer(), intentando = false;
+  let armado = !oida(), intentando = false;
 
-  const desarmar = () => { armado = false; gestos.forEach((g) => removeEventListener(g, alPrimerGesto, true)); };
+  const invitar = (si) => { if (invita) invita.hidden = !si; };
+  const desarmar = () => { armado = false; invitar(false); gestos.forEach((g) => removeEventListener(g, alPrimerGesto, true)); };
   const pintar = () => {
     const suena = !audio.paused && !audio.ended;
     btn.classList.toggle('sonando', suena);
     const texto = suena ? 'Silenciar la voz' : 'Escuchar la bienvenida';
     btn.setAttribute('aria-label', texto);
     btn.title = texto;
+    document.dispatchEvent(new CustomEvent('flexgo-voz'));
   };
   const sonar = () => { audio.currentTime = 0; return audio.play(); };
-  function alPrimerGesto(e) {
-    if (!armado || intentando || document.hidden) return;
-    if (e.target instanceof Node && btn.contains(e.target)) return; // lo atiende el botón
+  const probar = () => {
+    if (!armado || intentando) return;
     intentando = true;
-    // Si el navegador todavía no lo permite (por ejemplo, solo al desplazarse), se espera el siguiente gesto.
-    sonar().then(desarmar, () => {}).finally(() => { intentando = false; });
+    // Si el navegador todavía no lo permite, se muestra la invitación y se espera el siguiente gesto.
+    sonar().then(desarmar, () => invitar(armado)).finally(() => { intentando = false; });
+  };
+  function alPrimerGesto(e) {
+    if (document.hidden) return;
+    if (e.target instanceof Node && (btn.contains(e.target) || (invita && invita.contains(e.target)))) return; // lo atiende su botón
+    probar();
   }
-  if (armado) gestos.forEach((g) => addEventListener(g, alPrimerGesto, { capture: true, passive: true }));
+  const escuchar = () => { desarmar(); sonar().catch(() => {}); };
 
   btn.addEventListener('click', () => {
-    desarmar();
-    if (!audio.paused && !audio.ended) { audio.pause(); marcar(); }
-    else sonar().catch(() => {});
+    if (!audio.paused && !audio.ended) { desarmar(); audio.pause(); marcar(); }
+    else escuchar();
   });
+  if (invita) invita.addEventListener('click', escuchar);
   audio.addEventListener('timeupdate', () => { if (audio.currentTime > 3) marcar(); });
   ['play', 'pause', 'ended'].forEach((n) => audio.addEventListener(n, pintar));
-  document.addEventListener('visibilitychange', () => { if (document.hidden && !audio.paused) audio.pause(); });
+  document.addEventListener('visibilitychange', () => {
+    if (document.hidden) { if (!audio.paused) audio.pause(); }
+    else probar();
+  });
+  if (armado) {
+    gestos.forEach((g) => addEventListener(g, alPrimerGesto, { capture: true, passive: true }));
+    if (!document.hidden) probar(); // intento al entrar
+  }
   pintar();
 })();
