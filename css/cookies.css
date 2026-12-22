@@ -5,6 +5,7 @@
 .ck-botones{display:flex;flex-wrap:wrap;gap:8px}
 .ck-btn{display:inline-flex;align-items:center;justify-content:center;min-height:40px;padding:0 16px;border:1px solid #00C6EB;border-radius:999px;background:#00C6EB;color:#071529;font:700 14px/1 inherit;font-family:inherit;text-decoration:none;cursor:pointer}
 .ck-btn.ck-sec{background:transparent;color:#e8f1ff;border-color:#ffffff55}
+.ck-btn[hidden]{display:none}
 .ck-btn:focus-visible{outline:3px solid #7fe3ff;outline-offset:2px}
 .ck-iguales .ck-btn{min-width:110px}
 .ck-cats{display:grid;gap:8px;flex-basis:100%}
