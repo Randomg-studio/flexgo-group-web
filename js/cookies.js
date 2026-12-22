@@ -156,6 +156,20 @@
     }));
   };
 
+  // Al recargar con un permiso retirado, Google/Meta/TikTok pueden haber reescrito su cookie al cerrar la página: se vuelve a limpiar.
+  const borrarSobrantes = (c) => {
+    const grupos = [];
+    if (!c.analitica) grupos.push(/^(_ga|_ga_.+|_gid)$/);
+    if (!c.publicidad) grupos.push(/^(_fbp|_fbc|_ttp|_tt_enable_cookie|ttclid)$/);
+    const nombres = document.cookie.split(';').map((p) => p.split('=')[0].trim()).filter((n) => grupos.some((g) => g.test(n)));
+    const partes = location.hostname.split('.');
+    const dominios = [undefined, location.hostname];
+    for (let i = 1; i < partes.length - 1; i++) dominios.push('.' + partes.slice(i).join('.'));
+    nombres.forEach((n) => dominios.forEach((d) => {
+      document.cookie = `${n}=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/${d ? `; domain=${d}` : ''}`;
+    }));
+  };
+
   // ---------- Modo consentimiento ----------
   const consentimiento = () => { try { return JSON.parse(leer(CONS) || 'null'); } catch { return null; } };
   const activar = (c) => {
@@ -207,7 +221,7 @@
     }));
     if (MODO === 'aviso') { aviso(); return; }
     const c = consentimiento();
-    if (c) activar(c); else panel();
+    if (c) { if (!c.analitica || !c.publicidad) borrarSobrantes(c); activar(c); } else panel();
   };
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', iniciar); else iniciar();
 })();
