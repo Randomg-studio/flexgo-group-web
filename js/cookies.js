@@ -38,7 +38,7 @@
 
   // IDs públicos de los píxeles (no son secretos).
   const GOOGLE_ID = 'G-TJEEYHGR91';
-  const META_ID = '1483560823233276';
+  const META_ID = '2443008203141820';
   const TIKTOK_ID = 'DCKT7FBC77UDIBEMSI9G';
   // Lista blanca: solo páginas públicas de marketing, en la raíz del sitio (nombre sin .html; '' = inicio).
   const PAGINAS_CON_PIXELES = ['', 'index', 'kivo', 'kivo-hoteles', 'kivo-restaurantes', 'kivo-consultorios',
