@@ -22,7 +22,7 @@
 // se cargan solo tras aceptar esa categoría.
 //
 // Uso: <link rel="stylesheet" href="css/cookies.css?v=2">
-//      <script src="js/cookies.js?v=4" data-politica="legal/cookies.html"></script>
+//      <script src="js/cookies.js?v=8" data-politica="legal/cookies.html"></script>
 // Las páginas con píxeles deben permitir los dominios de Google, Meta y TikTok en su Content-Security-Policy.
 (() => {
   'use strict';
@@ -43,7 +43,7 @@
   // Lista blanca: solo páginas públicas de marketing, en la raíz del sitio (nombre sin .html; '' = inicio).
   const PAGINAS_CON_PIXELES = ['', 'index', 'kivo', 'kivo-hoteles', 'kivo-restaurantes', 'kivo-consultorios',
     'logrin', 'logrin-hoteles', 'logrin-restaurantes', 'logrin-consultorios', 'creago', 'elio', 'eleva',
-    'paginas-web', 'nosotros', 'tarapoto', 'aliados', 'noticias'];
+    'paginas-web', 'nosotros', 'tarapoto', 'aliados', 'noticias', 'wow-market'];
   const pixelesPermitidos = (() => {
     const partes = location.pathname.split('/').filter(Boolean);
     if (partes.length > 1) return false; // carpetas (legal/, connect/, borradores…) nunca

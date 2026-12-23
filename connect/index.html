@@ -103,5 +103,5 @@ function draw(t){const{w,h}=size;if(!w||!h)return;ctx.clearRect(0,0,w,h);const t
 function loop(t){if(visible&&!document.hidden)draw(t);frame=requestAnimationFrame(loop)}
 if(ctx){new ResizeObserver(resize).observe(canvas);if('IntersectionObserver' in window)new IntersectionObserver(entries=>{visible=entries[0].isIntersecting;},{threshold:0}).observe(canvas);if(!reduce)frame=requestAnimationFrame(loop);else resize()}
 </script>
-<script src="../js/cookies.js?v=6" data-politica="../legal/cookies.html"></script>
+<script src="../js/cookies.js?v=8" data-politica="../legal/cookies.html"></script>
 </body></html>

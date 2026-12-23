@@ -53,7 +53,7 @@ window.FLEXGO_FAQ = [
   },
   {
     p: '¿Qué servicios ofrecen?',
-    r: 'Hoy puedes usar Kivo Agentes (agentes de IA que atienden a tus clientes), Logrin Negocio, CreaGo, Mi Mercadito y Elio, nuestro asistente de IA para conversar (pruébalo gratis en https://elio.flexgogroup.com/). Y estamos preparando Eleva, nuestra marca educativa. También hacemos páginas web, chatbots y automatizaciones a medida.',
+    r: 'Hoy puedes usar Kivo Agentes (agentes de IA que atienden a tus clientes), Logrin Negocio, CreaGo, WOW Market y Elio, nuestro asistente de IA para conversar (pruébalo gratis en https://elio.flexgogroup.com/). Y estamos preparando Eleva, nuestra marca educativa. También hacemos páginas web, chatbots y automatizaciones a medida.',
     c: ['servicios', 'ofrecen', 'productos', 'que tienen', 'soluciones'],
   },
   {
@@ -67,9 +67,9 @@ window.FLEXGO_FAQ = [
     c: ['empezar', 'prueba', 'probar', 'demo'],
   },
   {
-    sv: 'mercadito', p: '¿Qué es Mi Mercadito?',
-    r: 'Es tu tienda en línea, con un enlace para compartir en tus redes y por WhatsApp, dentro de un mercado que reúne a los negocios que usan Logrin. Precio de lanzamiento: S/ 14.99 al mes (antes S/ 47), solo para las primeras 20 tiendas y durante 6 meses; después pasa a S/ 47 al mes (plan Solo tienda). Conócelo aquí: https://logrin.flexgogroup.com/?mercadito',
-    c: ['mercadito', 'marketplace', 'tiendas', 'vender en linea', 'tienda online'],
+    sv: 'mercadito', p: '¿Qué es WOW Market?',
+    r: 'Es tu tienda en línea, con un enlace para compartir en tus redes y por WhatsApp, dentro de WOW Market, que reúne a los negocios que usan Logrin. Precio de lanzamiento: S/ 14.99 al mes (antes S/ 47), solo para las primeras 20 tiendas y durante 6 meses; después pasa a S/ 47 al mes (plan Solo tienda). Conócelo aquí: https://logrin.flexgogroup.com/?mercadito',
+    c: ['wow', 'wow market', 'mercadito', 'marketplace', 'tiendas', 'vender en linea', 'tienda online'],
   },
   {
     sv: 'eleva', p: '¿Qué es Eleva?',
@@ -103,7 +103,7 @@ window.FLEXGO_FAQ = [
   },
   {
     p: '¿Cuánto cuestan sus servicios?',
-    r: 'Elio: plan Libre gratis, Plus S/ 56.99 al mes, Pro S/ 99.99 al mes y Ultra S/ 159.99 al mes para 2 personas, con IGV incluido. Kivo Agentes: desde S/ 129 al mes los primeros 3 meses para clientes nuevos, luego desde S/ 149 (WhatsApp incluido). Mi Mercadito: S/ 14.99 al mes de lanzamiento (antes S/ 47). Páginas web: desde S/ 350, pago único. Logrin Negocio y CreaGo tienen sus planes en su página. Las soluciones a medida se cotizan según lo que necesites. Puedes pagar en soles con Yape o Plin, o en dólares con PayPal (consúltanos por WhatsApp). Escríbenos y te orientamos sin compromiso.',
+    r: 'Elio: plan Libre gratis, Plus S/ 56.99 al mes, Pro S/ 99.99 al mes y Ultra S/ 159.99 al mes para 2 personas, con IGV incluido. Kivo Agentes: desde S/ 129 al mes los primeros 3 meses para clientes nuevos, luego desde S/ 149 (WhatsApp incluido). WOW Market: S/ 14.99 al mes de lanzamiento (antes S/ 47). Páginas web: desde S/ 350, pago único. Logrin Negocio y CreaGo tienen sus planes en su página. Las soluciones a medida se cotizan según lo que necesites. Puedes pagar en soles con Yape o Plin, o en dólares con PayPal (consúltanos por WhatsApp). Escríbenos y te orientamos sin compromiso.',
     c: ['precio', 'precios', 'costo', 'cuesta', 'cuanto', 'planes', 'cotizar', 'cotizacion', 'tarifa'],
   },
   {
@@ -168,7 +168,7 @@ window.FLEXGO_SERVICIOS = [
   { id: 'kipugo', nombre: 'Kipu', href: 'https://kipugo.flexgogroup.com/', logo: 'kipugo.svg', beta: true, tarjeta: true,
     menu: { desc: 'Tus números, más claros: tu crédito, tus impuestos y tu negocio' },
     eco: { desc: 'Tus números, más claros', aria: 'Conoce Kipu, el chat de finanzas de FlexGo Group' }, pie: true, pieNueva: true },
-  { id: 'mercadito', nombre: 'Mi Mercadito', href: 'https://logrin.flexgogroup.com/?mercadito', tarjeta: true,
+  { id: 'mercadito', nombre: 'WOW Market', href: 'https://logrin.flexgogroup.com/?mercadito', tarjeta: true,
     resenas: { proyecto: 'kivo', rpc: 'mercadito_resenas_publicas', dejar: 'https://logrin.flexgogroup.com/#resena=mercadito' }, // función de Logrin (R-178); opinar con código al correo (R-180)
     acceso: { url: 'https://logrin.flexgogroup.com/', nota: 'Toca «Soy cliente»' },
     icono: '<path d="M5 8h14l-1.2 12H6.2Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/>',

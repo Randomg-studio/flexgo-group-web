@@ -1,0 +1,30 @@
+/* WOW Market (manual de marca v1.0): violeta, amarillo, Montserrat e Inter. */
+@font-face{font-family:'WowMontserrat';src:url('../assets/fuentes/Montserrat-var.ttf') format('truetype');font-weight:100 900;font-display:swap}
+@font-face{font-family:'WowInter';src:url('../assets/fuentes/Inter-var.woff2') format('woff2');font-weight:100 900;font-display:swap}
+/* Portada: diapositiva y tarjeta */
+.eco-slide--mercadito .eco-fondo{background:radial-gradient(ellipse at 82% 35%,#6a2ff0,transparent 58%),linear-gradient(140deg,#4304C2,#2a027d 75%)}
+.eco-slide--mercadito h3{font-family:'WowMontserrat',sans-serif}
+.eco-visual--mercadito i{border-color:rgba(254,222,22,.35);background:linear-gradient(150deg,#7a45f0,#4304C2)}
+.eco-visual--mercadito i:nth-child(4){background:#FEDE16}
+.eco-visual--mercadito i:nth-child(3){background:linear-gradient(150deg,#fff,#F1EAFF)}
+.sv-card[data-servicio="mercadito"]{background:#4304C2;border-color:#FEDE16}
+.sv-card[data-servicio="mercadito"] .sv-tag{color:#FEDE16}
+.sv-card[data-servicio="mercadito"] h3{font-family:'WowMontserrat',sans-serif;color:#fff}
+.sv-card[data-servicio="mercadito"] .button--primary{background:#FEDE16;border-color:#FEDE16;color:#1D1633}
+/* Página wow-market.html */
+.wow-pagina{font-family:'WowInter',sans-serif;background:#fff;color:#1D1633;line-height:1.55}
+.wow-hero{background:#4304C2;color:#fff;text-align:center;padding:120px 20px 56px}
+.wow-hero img{display:block;width:100%;max-width:960px;height:auto;margin:0 auto 24px;border-radius:12px}
+.wow-pagina h1,.wow-pagina h2,.wow-pagina h3{font-family:'WowMontserrat',sans-serif;font-weight:700;line-height:1.2}
+.wow-hero h1{font-size:clamp(28px,5vw,44px);margin:0 0 12px;color:#fff}
+.wow-hero p{max-width:620px;margin:0 auto 24px;font-size:18px;color:#fff}
+.wow-botones{display:flex;gap:12px;flex-wrap:wrap;justify-content:center}
+.wow-boton{display:inline-block;padding:14px 24px;border-radius:12px;font-weight:700;text-decoration:none;background:#FEDE16;color:#1D1633}
+.wow-boton.sec{background:transparent;color:#fff;border:2px solid #fff}
+.wow-cuerpo{max-width:960px;margin:0 auto;padding:48px 20px}
+.wow-tarjetas{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.wow-tarjetas article{background:#F1EAFF;border-radius:12px;padding:24px}
+.wow-tarjetas h2{font-size:21px;margin:0 0 8px;color:#4304C2}
+.wow-tarjetas p{margin:0 0 12px}
+.wow-tarjetas a{color:#4304C2;font-weight:700}
+.wow-nota{margin-top:24px;color:#6D687C;font-size:14px;text-align:center}
