@@ -166,7 +166,7 @@
 
   const mostrarEscribiendo = (si) => {
     if (si && !escribiendo) {
-      escribiendo = pinta('Sofía está escribiendo…', { guarda: false });
+      escribiendo = pinta('Kivo está escribiendo…', { guarda: false });
       escribiendo.classList.add('escribe');
     } else if (!si && escribiendo) {
       escribiendo.remove();
@@ -298,7 +298,7 @@
 
   const saludar = () => {
     saludado = true;
-    pinta('¡Hola! 👋 Soy Sofía, de ventas de FlexGo. ¿Qué te gustaría resolver en tu negocio?');
+    pinta('Hola, soy Kivo, agente especializado de FlexGo. ¿En qué te podemos ayudar?');
   };
 
   // En el celular el chat ocupa toda la pantalla: el botón «atrás» lo minimiza.
@@ -334,8 +334,8 @@
   });
 
   // Encabezado: «Nuevo chat» y el botón para minimizar, siempre a la vista.
-  $('#chat-title').textContent = 'Sofía · FlexGo';
-  $('#chat-title').nextElementSibling.textContent = 'Ventas de FlexGo';
+  $('#chat-title').textContent = 'Kivo · FlexGo';
+  $('#chat-title').nextElementSibling.textContent = 'Agente especializado de FlexGo';
   const cerrarBtn = $('#chat-cerrar');
   cerrarBtn.setAttribute('aria-label', 'Minimizar el chat de Kivo');
   cerrarBtn.title = 'Minimizar';
