@@ -68,7 +68,7 @@ window.FLEXGO_FAQ = [
   },
   {
     sv: 'mercadito', p: '¿Qué es WOW Market?',
-    r: 'Es tu tienda en línea, con un enlace para compartir en tus redes y por WhatsApp, dentro de WOW Market, que reúne a los negocios que usan Logrin. Precio de lanzamiento: S/ 14.99 al mes (antes S/ 47), solo para las primeras 20 tiendas y durante 6 meses; después pasa a S/ 47 al mes (plan Solo tienda). Conócelo aquí: https://logrin.flexgogroup.com/?mercadito',
+    r: 'Es tu tienda en línea, con un enlace para compartir en tus redes y por WhatsApp, dentro de WOW Market, que reúne a los negocios que usan Logrin. Conócelo aquí: https://logrin.flexgogroup.com/?mercadito',
     c: ['wow', 'wow market', 'mercadito', 'marketplace', 'tiendas', 'vender en linea', 'tienda online'],
   },
   {
@@ -103,7 +103,7 @@ window.FLEXGO_FAQ = [
   },
   {
     p: '¿Cuánto cuestan sus servicios?',
-    r: 'Elio: plan Libre gratis, Plus S/ 56.99 al mes, Pro S/ 99.99 al mes y Ultra S/ 159.99 al mes para 2 personas, con IGV incluido. Kivo Agentes: desde S/ 129 al mes los primeros 3 meses para clientes nuevos, luego desde S/ 149 (WhatsApp incluido). WOW Market: S/ 14.99 al mes de lanzamiento (antes S/ 47). Páginas web: desde S/ 350, pago único. Logrin Negocio y CreaGo tienen sus planes en su página. Las soluciones a medida se cotizan según lo que necesites. Puedes pagar en soles con Yape o Plin, o en dólares con PayPal (consúltanos por WhatsApp). Escríbenos y te orientamos sin compromiso.',
+    r: 'Elio: plan Libre gratis, Plus S/ 56.99 al mes, Pro S/ 99.99 al mes y Ultra S/ 159.99 al mes para 2 personas, con IGV incluido. Kivo Agentes: desde S/ 129 al mes los primeros 3 meses para clientes nuevos, luego desde S/ 149 (WhatsApp incluido). Páginas web: desde S/ 350, pago único. Logrin Negocio y CreaGo tienen sus planes en su página. Las soluciones a medida se cotizan según lo que necesites. Puedes pagar en soles con Yape o Plin, o en dólares con PayPal (consúltanos por WhatsApp). Escríbenos y te orientamos sin compromiso.',
     c: ['precio', 'precios', 'costo', 'cuesta', 'cuanto', 'planes', 'cotizar', 'cotizacion', 'tarifa'],
   },
   {
@@ -173,7 +173,7 @@ window.FLEXGO_SERVICIOS = [
     acceso: { url: 'https://logrin.flexgogroup.com/', nota: 'Toca «Soy cliente»' },
     icono: '<path d="M5 8h14l-1.2 12H6.2Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/>',
     menu: { desc: 'Tu tienda en línea para compartir por WhatsApp' },
-    eco: { desc: 'Tu tienda en línea desde S/ 14.99', href: 'https://logrin.flexgogroup.com/?mercadito&vender', nueva: true }, pie: true, pieNueva: true },
+    eco: { desc: 'Tu tienda en línea para compartir', href: 'https://logrin.flexgogroup.com/?mercadito&vender', nueva: true }, pie: true, pieNueva: true },
   { id: 'webs', nombre: 'Páginas web', href: 'paginas-web.html', tarjeta: true,
     icono: '<rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8m-4-4v4M3 8h18"/>',
     ecoIcono: '<rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M6 6.5h.01M9 6.5h.01"/>',
