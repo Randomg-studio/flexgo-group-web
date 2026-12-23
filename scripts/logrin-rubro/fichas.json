@@ -107,22 +107,20 @@
     "wa_soy": "tengo un hotel u hospedaje",
     "ld_nombre": "Logrin para hoteles y hospedajes",
     "titulo": "Logrin para hoteles y hospedajes: caja, equipo y reservas | FlexGo",
-    "descripcion": "Logrin, el sistema de ventas de FlexGo para hoteles y hospedajes: caja y ventas del día, tu equipo con su propio usuario, inventario de insumos y Kivo, la IA con tecnología neuronal de FlexGo, atiende a tus huéspedes por WhatsApp 24/7. Descubre tu sistema ideal.",
+    "descripcion": "Logrin, el sistema de ventas de FlexGo para hoteles y hospedajes: reservas por habitación, check-in y check-out, caja, limpieza y Kivo, la IA con tecnología neuronal de FlexGo, atiende a tus huéspedes por WhatsApp 24/7. Descubre tu sistema ideal.",
     "og_titulo": "Logrin para hoteles · Tu hotel ordenado y tus huéspedes atendidos",
     "ceja": "PARA HOTELES Y HOSPEDAJES",
     "h1": "Tu hotel ordenado<br>y tus huéspedes<br><span class=\"cyan\">bien atendidos.</span>",
-    "hero_p": "Logrin lleva la caja, las ventas y los gastos de tu hotel u hospedaje, con cada persona de tu equipo en su propio usuario. Kivo, la IA con tecnología neuronal de FlexGo, atiende a tus huéspedes por WhatsApp 24/7. El calendario de reservas por habitación llega muy pronto.",
+    "hero_p": "Logrin lleva la caja, las ventas y los gastos de tu hotel u hospedaje, con cada persona de tu equipo en su propio usuario. Kivo, la IA con tecnología neuronal de FlexGo, atiende a tus huéspedes por WhatsApp 24/7. Ahora también tus reservas, con calendario por habitación, check-in y check-out.",
     "tarjeta_t": "Lo que se enciende para tu hotel",
     "tarjeta_si": [
       "Caja y ventas del día",
       "Tu equipo con su propio usuario",
       "Inventario de insumos con aviso",
-      "Kivo responde a tus huéspedes por WhatsApp"
-    ],
-    "tarjeta_pronto": [
+      "Kivo responde a tus huéspedes por WhatsApp",
       "Calendario de reservas por habitación",
-      "Check-in y check-out"
-    ],
+      "Check-in, check-out y cuenta del huésped"],
+    "tarjeta_pronto": [],
     "dolor_t": "Lo que le pasa a tu hotel sin un sistema",
     "dolor": [
       [
@@ -144,9 +142,19 @@
     "func_t": "Qué hace <span class=\"cyan\">Logrin</span> por tu hotel",
     "funciones": [
       [
+        "<svg aria-hidden=\"true\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"3\" y=\"5\" width=\"18\" height=\"16\" rx=\"2\"/><path d=\"M3 10h18M8 3v4M16 3v4M8 15h8\"/></svg>",
+        "Reservas sin cruces",
+        "Calendario por habitación con tus precios, reserva o llegada sin reserva, y no deja vender dos veces la misma noche."
+      ],
+      [
+        "<svg aria-hidden=\"true\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 3l1.8 4.7L18.5 9.5l-4.7 1.8L12 16l-1.8-4.7L5.5 9.5l4.7-1.8zM19 16v4M17 18h4\"/></svg>",
+        "Limpieza y mantenimiento",
+        "Al salir un huésped, la habitación queda por limpiar. El personal de limpieza no ve nombres ni montos."
+      ],
+      [
         "<svg aria-hidden=\"true\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"2\" y=\"6\" width=\"20\" height=\"13\" rx=\"2\"/><circle cx=\"12\" cy=\"12.5\" r=\"2.5\"/><path d=\"M6 10h.01M18 15h.01\"/></svg>",
-        "Caja y ventas del día",
-        "Registra cada estadía, desayuno o servicio extra y mira cuánto vendiste en el día."
+        "Cuenta del huésped y caja",
+        "Anota cargos, adelantos y pagos de cada estadía. Cada pago entra a tu caja y, al cerrar la cuenta, queda una sola venta."
       ],
       [
         "<svg aria-hidden=\"true\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"9\" cy=\"7\" r=\"3\"/><path d=\"M2 21v-3a5 5 0 0 1 5-5h4a5 5 0 0 1 5 5v3H2Zm15-17a3 3 0 0 1 0 6m1 3a5 5 0 0 1 4 5v3\"/></svg>",
@@ -165,20 +173,21 @@
       ]
     ],
     "ya": [
-      "Ventas, clientes y gastos en la nube, desde el celular o la computadora",
-      "Los pedidos de tu tienda online entran solos a Logrin",
-      "Agenda y citas para servicios con hora, como masajes o tours <span class=\"lr-desde\">Desde Intermedio</span>",
+      "Habitaciones y precios, también por fechas",
+      "Calendario de reservas por habitación, check-in y check-out",
+      "Cuenta del huésped con pagos parciales o mixtos",
+      "Limpieza, mantenimiento y reportes de ocupación",
+      "Boleta o factura de la estadía con Facturalo <span class=\"lr-desde\">En beta · se activa</span>",
       "Metas y finanzas desde el plan Pro",
-      "Se instala como app en el celular"
-    ],
+      "Se instala como app en el celular"],
     "pronto": [
-      "Calendario de reservas por habitación y por fechas",
-      "Check-in y check-out de huéspedes",
+      "Conexión con Airbnb y Booking",
+      "Reservas desde tu web",
+      "Portal para el huésped",
       "Reservas por Kivo en WhatsApp",
-      "Varios locales con un solo sistema"
-    ],
+      "Varios locales con un solo sistema"],
     "cierre_t": "Logrin para tu hotel",
-    "cierre_p": "Carga tus servicios, invita a tu equipo y registra tus ventas. Cuéntanos de tu negocio y te recomendamos un plan.",
+    "cierre_p": "Carga tus habitaciones, invita a tu equipo y recibe tu primera reserva. FlexGo activa Alojamientos para tu negocio. Cuéntanos de tu negocio y te recomendamos un plan.",
     "otros": [
       [
         "logrin-restaurantes.html",
