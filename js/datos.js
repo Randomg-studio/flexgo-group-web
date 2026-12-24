@@ -98,7 +98,7 @@ window.FLEXGO_FAQ = [
   },
   {
     p: '¿Hacen páginas web o soluciones a medida?',
-    r: 'Sí. Hacemos webs en tres planes: landing para negocio pequeño a S/ 350, web Pro a S/ 850 y web Ultra para empresas desde S/ 1.500. El dominio y el hosting van aparte, y el mantenimiento opcional cuesta S/ 39 al mes. Mira los detalles en https://flexgogroup.com/paginas-web.html. También hacemos chatbots y automatizaciones a medida.',
+    r: 'Sí. Hacemos webs en tres planes: landing para negocio pequeño a S/ 350, web Pro a S/ 850 y web Ultra para empresas desde S/ 1.500. El dominio y el hosting van aparte: con tu nombre (.com o .pe), S/ 250 al año; una dirección gratuita (termina en github.io) no cuesta nada; y el mantenimiento opcional cuesta S/ 39 al mes. Mira los detalles en https://flexgogroup.com/paginas-web.html. También hacemos chatbots y automatizaciones a medida.',
     c: ['pagina web', 'web', 'landing', 'a medida', 'desarrollo', 'personalizado', 'automatizacion', 'mantenimiento'],
   },
   {
