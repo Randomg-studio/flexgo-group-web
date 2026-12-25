@@ -3,7 +3,6 @@
   const C = { SUPABASE_URL: 'https://dpipmmocrooizngopayz.supabase.co', SUPABASE_KEY: 'sb_publishable_sN1BFTi0lGSGaQO4aw5UGg_KddEbewg' }, $ = (id) => document.getElementById(id);
   const rpc = (fn, body) => fetch(C.SUPABASE_URL + '/rest/v1/rpc/' + fn, { method: 'POST', headers: { apikey: C.SUPABASE_KEY, Authorization: 'Bearer ' + C.SUPABASE_KEY, 'Content-Type': 'application/json' }, body: JSON.stringify(body || {}) });
   const poner = (id, v) => { if (v) { $(id).textContent = v; $(id).classList.remove('pend'); } };
-  rpc('elio_libro_proveedor').then((r) => r.ok ? r.json() : null).then((p) => { if (!p) return; poner('p-razon', p.razon_social); poner('p-ruc', p.ruc); poner('p-dom', p.domicilio); }).catch(() => {});
   const de = new URLSearchParams(location.search).get('de');
   const elegido = [...$('bien_detalle').options].find((o) => o.dataset.de === de);
   if (elegido) elegido.selected = true;
@@ -33,7 +32,7 @@
       $('l-codigo').textContent = j.codigo; $('l-fecha').textContent = f(j.fecha);
       $('l-vence').textContent = new Date(j.vence + 'T12:00:00').toLocaleDateString('es-PE', { dateStyle: 'long' }); $('l-correo').textContent = j.correo;
       if (j.copia === false) $('l-copia').textContent = 'Hoy no pudimos enviarte la copia por correo. Guarda o imprime esta página: es tu constancia. La respuesta igual te llegará a ' + j.correo + '.';
-      $('l-resumen').innerHTML = '<p><b>Consumidor:</b> ' + esc(d.nombre) + ' · ' + esc(d.tipo_doc) + ' ' + esc(d.num_doc) + '<br>Domicilio: ' + esc(d.domicilio) + '<br>Teléfono: ' + esc(d.telefono || '—') + ' · Correo: ' + esc(d.correo) + (d.menor ? '<br>Menor de edad. Madre, padre o apoderado: ' + esc(d.apoderado) : '') + '</p><p><b>' + (d.tipo === 'reclamo' ? 'Reclamo' : 'Queja') + ':</b> ' + esc(d.detalle) + '</p><p><b>Pedido:</b> ' + esc(d.pedido) + '</p><p><b>Bien:</b> ' + esc(d.bien_detalle) + (d.monto ? ' · S/ ' + esc(d.monto) : '') + '</p>';
+      $('l-resumen').innerHTML = (j.proveedor ? '<p><b>Proveedor:</b> ' + esc([j.proveedor.razon_social || j.proveedor.nombre_comercial, j.proveedor.ruc && 'RUC ' + j.proveedor.ruc, j.proveedor.domicilio].filter(Boolean).join(' · ')) + '</p>' : '') + '<p><b>Consumidor:</b> ' + esc(d.nombre) + ' · ' + esc(d.tipo_doc) + ' ' + esc(d.num_doc) + '<br>Domicilio: ' + esc(d.domicilio) + '<br>Teléfono: ' + esc(d.telefono || '—') + ' · Correo: ' + esc(d.correo) + (d.menor ? '<br>Menor de edad. Madre, padre o apoderado: ' + esc(d.apoderado) : '') + '</p><p><b>' + (d.tipo === 'reclamo' ? 'Reclamo' : 'Queja') + ':</b> ' + esc(d.detalle) + '</p><p><b>Pedido:</b> ' + esc(d.pedido) + '</p><p><b>Bien:</b> ' + esc(d.bien_detalle) + (d.monto ? ' · S/ ' + esc(d.monto) : '') + '</p>';
       $('f').classList.add('oculto'); $('listo').classList.remove('oculto'); window.scrollTo(0, 0);
     } catch { aviso.textContent = 'Sin conexión. Revisa tu internet e inténtalo de nuevo.'; }
     finally { $('enviar').disabled = false; }
