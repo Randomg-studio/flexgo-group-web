@@ -1,0 +1,37 @@
+/* Portada: «Soluciones insignia» y «Todas nuestras soluciones» en claro (26-dic), alternando con las franjas azul noche. */
+body:has(#destacados) .barra .barra-in{background:#071f48f7}
+#destacados,#todas-las-soluciones{--v2-line:#d9e4f3;--v2-muted:#3c4d6b;color:#071f48}
+#destacados{background:linear-gradient(180deg,#fff,#eef4fc)}
+#todas-las-soluciones{background:linear-gradient(180deg,#fff,#f2f6fd)}
+#destacados .v2-flaghead h2{color:#5a6b89}
+#destacados .v2-flaghead a{color:#0a63c9;font-weight:600}
+#destacados .v2-eyebrow,#todas-las-soluciones .v2-eyebrow{color:#0a63c9}
+#destacados .v2-eyebrow::before,#todas-las-soluciones .v2-eyebrow::before{background:#0a63c9}
+#destacados .v2-flag{background:#fff;box-shadow:0 22px 55px #071f481a}
+#destacados .v2-flag--logrin .v2-eyebrow,#destacados .v2-flag--logrin .v2-accion{color:#0b7a5e}
+#destacados .v2-flag--logrin .v2-eyebrow::before{background:#0b7a5e}
+#destacados .v2-accion{color:#0a63c9;border-color:#0a63c94d;background:#0a63c90d}
+#destacados .v2-accion:hover{background:#0a63c91f}
+#destacados .v2-sublinks{color:#35507c}
+#destacados .v2-chips span{color:#5a6b89}
+#destacados .v2-chips a{color:#071f48;border-color:#c5d6ee;background:#f4f8fe}
+#destacados .v2-chips a:hover{border-color:#0a63c9;background:#e6f0fd}
+#destacados .v2-flag--logrin .v2-chips a{border-color:#bfe3d7;background:#f1faf7;color:#0b5443}
+#destacados .v2-precio{color:#35507c}
+#destacados .v2-precio a{color:#0a63c9}
+/* Los equipos se quedan sobre un panel azul noche para que resalten */
+#destacados .v2-stage{margin:auto 12px 12px;margin-top:auto;border-radius:22px;color:#f4f7fb;background:radial-gradient(ellipse at 48% 60%,#3f7fb866,transparent 70%),linear-gradient(160deg,#0d2b56,#071529)}
+#destacados .v2-stage--logrin{background:radial-gradient(ellipse at 50% 65%,#2f8d7766,transparent 70%),linear-gradient(160deg,#0f3440,#071c28)}
+#destacados .v2-copy{padding-bottom:22px}
+
+#todas-las-soluciones .v2-h2 em{color:#0a63c9}
+#todas-las-soluciones .v2-filtros button{color:#35507c;border-color:#c5d6ee;background:#fff}
+#todas-las-soluciones .v2-filtros button[aria-pressed="true"]{color:#fff;border-color:#0a63c9;background:#0a63c9}
+#todas-las-soluciones .v2-card a{background:#fff;box-shadow:0 12px 30px #071f4812}
+#todas-las-soluciones .v2-card a:hover{border-color:#0a63c9;box-shadow:0 18px 38px #071f4824}
+#todas-las-soluciones .v2-ico{color:#7ff0fb;border-color:transparent;background:linear-gradient(145deg,#0a63c9,#071f48)}
+#todas-las-soluciones .v2-cat{color:#5a6b89}
+#todas-las-soluciones .v2-estado{color:#7a5300;border-color:#e3b54f;background:#fdf3d9}
+#todas-las-soluciones .v2-link{color:#0a63c9}
+#todas-las-soluciones .v2-extra a{background:#fff;color:#3c4d6b}
+#todas-las-soluciones .v2-extra strong{color:#071f48}
