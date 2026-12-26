@@ -1,0 +1,33 @@
+/* «Arma tu plan» en claro: blanco, gris azulado y una sola franja azul noche (el simulador). */
+body:has(.claro-arma){background:#fff;color:#071f48}
+body:has(.claro-arma) .barra[data-tema="kivo"]{--b-fondo:#071f48}
+body:has(.claro-arma) .barra .barra-in{background:#071f48f7}
+.claro-arma{position:relative;z-index:1;background:linear-gradient(180deg,#fff,#f4f8fe)}
+.claro-arma .glass{border:1px solid #d9e4f3;background:#fff;box-shadow:0 14px 40px #071f4814}
+.claro-arma .section-title{color:#071f48}
+.claro-arma .section-title::before,.claro-arma .section-title::after{background:linear-gradient(90deg,transparent,#0a63c9)}
+.claro-arma .rb-lead{color:#3c4d6b}
+.claro-arma .atp-top{padding-bottom:8px}
+.claro-arma .atp-top article{border-top:4px solid #0a63c9}
+.claro-arma .atp-top p{color:#3c4d6b}
+.claro-arma .atp-top article a{color:#0a63c9}
+/* Simulador: franja azul noche de lado a lado */
+.claro-arma .pp{width:auto;max-width:none;margin-top:64px;padding:72px max(24px,(100% - 1200px)/2);background:radial-gradient(900px 380px at 80% 0,#0a447f,transparent 70%),#071f48;color:#fff}
+.claro-arma .pp .sim{border:0;border-radius:0;background:none;padding:0}
+.claro-arma .pp .sim .total{border:0;background:#fff;color:#071f48;box-shadow:0 30px 70px #00000040}
+.claro-arma .pp .sim .total .muted{color:#52637f}
+.claro-arma .pp .sim .total .eyebrow{color:#0a63c9}
+.claro-arma .pp .sim .total strong.big{color:#0a63c9}
+.claro-arma .pp .sim .total .btn{background:#0a63c9;color:#fff;box-shadow:none}
+.claro-arma .pp .sim .line{border-color:#d9e4f3}
+/* Comparativo */
+.claro-arma .cmp{padding-top:80px;padding-bottom:88px}
+.claro-arma .cmp .rb-lead{color:#3c4d6b}
+.claro-arma .cmp th,.claro-arma .cmp td{border-color:#e2eaf6}
+.claro-arma .cmp thead th{color:#52637f}
+.claro-arma .cmp thead th.cyan{color:#0a63c9}
+.claro-arma .cmp tbody th{color:#071f48}
+.claro-arma .cmp tbody td{color:#3c4d6b}
+.claro-arma .cmp tbody td:last-child{background:#f3f7fd;color:#071f48}
+.claro-arma .cmp .arm-nota{color:#52637f}
+@media (max-width:760px){.claro-arma .pp{margin-top:48px;padding:48px 20px}}
