@@ -45,6 +45,14 @@ window.FLEXGO_PAGO = {
 };
 
 // El chat y la sección de preguntas leen esta misma lista: así nunca se contradicen.
+// Quita de una respuesta lo que la consola tenga apagado (lo guardó js/servicios.js).
+const sinApagados = (texto) => {
+  let l = []; try { l = JSON.parse(localStorage.getItem('flexgo-servicios') || '[]'); } catch { /* sin almacenamiento */ }
+  const off = (id) => (l.length ? l.some((x) => x.id === id && !x.visible) : ['creago', 'eleva'].includes(id));
+  if (off('creago')) texto = texto.replace('Logrin Negocio, CreaGo, ', 'Logrin Negocio, ').replace('Logrin Negocio y CreaGo tienen sus planes', 'Logrin Negocio tiene sus planes');
+  if (off('eleva')) texto = texto.replace(' Y estamos preparando Eleva, nuestra marca educativa.', '');
+  return texto;
+};
 window.FLEXGO_FAQ = [
   {
     p: '¿Qué es FlexGo Group?',
@@ -82,7 +90,7 @@ window.FLEXGO_FAQ = [
     c: ['elio', 'chatgpt', 'chat gpt', 'asistente de ia', 'asistente personal', 'chat de ia', 'conversar con ia', 'preguntarle a la ia'],
   },
   {
-    p: '¿Qué es CreaGo?',
+    sv: 'creago', p: '¿Qué es CreaGo?',
     r: 'Es nuestro servicio para crear imágenes, textos y planificación de contenido para tu marca. Puedes crear tu cuenta en https://creago.flexgogroup.com',
     c: ['creago', 'crea go', 'content', 'contenido', 'publicaciones', 'imagenes', 'copy', 'redes sociales', 'planificacion', 'calendario'],
   },
@@ -168,7 +176,7 @@ window.FLEXGO_SERVICIOS = [
   { id: 'kipugo', nombre: 'Kipu', href: 'https://kipugo.flexgogroup.com/', logo: 'kipugo.svg', beta: true, tarjeta: true,
     menu: { desc: 'Tus números, más claros: tu crédito, tus impuestos y tu negocio' },
     eco: { desc: 'Tus números, más claros', aria: 'Conoce Kipu, el chat de finanzas de FlexGo Group' }, pie: true, pieNueva: true },
-  { id: 'mercadito', nombre: 'WOW Market', href: 'https://logrin.flexgogroup.com/?mercadito', tarjeta: true,
+  { id: 'mercadito', nombre: 'WOW Market', href: 'https://logrin.flexgogroup.com/?mercadito', logo: 'wow-market.png', tarjeta: true,
     resenas: { proyecto: 'kivo', rpc: 'mercadito_resenas_publicas', dejar: 'https://logrin.flexgogroup.com/#resena=mercadito' }, // función de Logrin (R-178); opinar con código al correo (R-180)
     acceso: { url: 'https://logrin.flexgogroup.com/', nota: 'Toca «Soy cliente»' },
     icono: '<path d="M5 8h14l-1.2 12H6.2Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/>',

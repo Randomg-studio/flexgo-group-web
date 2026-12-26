@@ -262,8 +262,8 @@
   const responderSinKivo = (t) => {
     const encontrada = buscar(t);
     if (encontrada) {
-      pinta(encontrada.r);
-      ofrecerWhatsApp(t, encontrada.r);
+      pinta(sinApagados(encontrada.r));
+      ofrecerWhatsApp(t, sinApagados(encontrada.r));
     } else pintaAsesor(t);
   };
 
