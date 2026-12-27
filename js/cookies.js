@@ -11,7 +11,7 @@
 //   - Al hacer clic en un enlace a WhatsApp (wa.me o api.whatsapp.com), y solo con consentimiento, se envía el
 //     evento «Contact» (Meta y TikTok) o «generate_lead» (Google). Nunca el texto del mensaje ni teléfonos.
 //   - Este archivo NO lee la conversación del chat de Kivo ni ningún formulario.
-//   - Cambiar de opinión: los enlaces con data-cookies-panel (el pie dice «Configurar cookies») reabren el panel.
+//   - Cambiar de opinión: los enlaces con data-cookies-panel (el pie dice «Cambiar mi elección de cookies») reabren el panel.
 //     Si se retira un permiso que ya estaba dado, se borran las cookies _ga, _ga_*, _gid, _fbp, _fbc, _ttp,
 //     _tt_enable_cookie y ttclid (en este dominio y en el dominio superior) y la página se recarga para que
 //     los píxeles dejen de funcionar.

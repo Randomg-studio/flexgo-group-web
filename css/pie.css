@@ -7,7 +7,7 @@
 .pie[data-tema="nosotros"]{--p-fondo:#04152b;--p-linea:#9fc4ff24;--p-acento:#2fe0f2}
 .pie a{color:inherit;text-decoration:none}
 .pie-in{width:min(1200px,100% - 48px);margin-inline:auto}
-.pie-grid{display:grid;grid-template-columns:1.3fr .8fr .9fr 1.2fr;gap:48px}
+.pie-grid{display:grid;grid-template-columns:1.2fr .8fr .8fr 1.15fr 1.05fr;gap:32px}
 .pie-marca{padding-right:24px;border-right:1px solid var(--p-linea)}
 .pie-marca img{display:block;width:140px;height:auto;margin-bottom:16px}
 .pie-marca p{display:flex;align-items:center;gap:8px;margin:0 0 10px}
@@ -30,7 +30,7 @@
   .pie{padding:48px 0 104px}
   .pie-in{width:calc(100% - 40px)}
   .pie-grid{gap:32px 20px}
-  .pie-col:last-child{grid-column:1/-1}
+  .pie-col:nth-last-child(-n+2){grid-column:1/-1}
   .pie-copy{margin-top:36px}
 }
 /* Logos de los productos en la columna Productos */
