@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Muestra de carta · FlexGo</title>
+<style>
+  :root{--fondo:#fbf6ef;--tinta:#2b1d14;--suave:#7a6a5d;--marca:#b83b17;--verde:#128c4b;--linea:#eadfd2}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:var(--fondo);color:var(--tinta);font:16px/1.4 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;padding-bottom:96px}
+  .app{max-width:480px;margin:0 auto}
+  .aviso{background:#2b1d14;color:#fff;text-align:center;font-size:12.5px;padding:7px 12px}
+  header{background:linear-gradient(140deg,#c8471d,#7d230c);color:#fff;padding:26px 20px 22px}
+  header h1{font-size:28px;letter-spacing:-.3px}
+  header p{opacity:.9;margin-top:4px;font-size:14px}
+  .chips{display:flex;gap:8px;margin-top:14px;flex-wrap:wrap}
+  .chips span{background:rgba(255,255,255,.18);border-radius:20px;padding:5px 11px;font-size:13px}
+  nav{display:flex;gap:8px;padding:12px 16px;position:sticky;top:0;background:var(--fondo);border-bottom:1px solid var(--linea);z-index:2;overflow:auto}
+  nav a{white-space:nowrap;text-decoration:none;color:var(--tinta);border:1px solid var(--linea);background:#fff;border-radius:20px;padding:7px 14px;font-size:14px;font-weight:600}
+  h2{font-size:18px;margin:20px 16px 8px}
+  .plato{display:flex;gap:12px;align-items:center;background:#fff;margin:0 12px 10px;padding:12px;border-radius:16px;border:1px solid var(--linea)}
+  .foto{width:62px;height:62px;border-radius:12px;background:#f7e7d6;display:flex;align-items:center;justify-content:center;font-size:30px;flex:none}
+  .dato{flex:1;min-width:0}
+  .dato b{display:block;font-size:15.5px}
+  .dato small{display:block;color:var(--suave);font-size:13px}
+  .precio{color:var(--marca);font-weight:700;margin-top:3px;font-size:15px}
+  .mas{display:flex;align-items:center;gap:7px;flex:none}
+  .mas button{width:34px;height:34px;border-radius:50%;border:0;background:var(--marca);color:#fff;font-size:20px;line-height:1;cursor:pointer}
+  .mas button.menos{background:#f0e4d8;color:var(--tinta)}
+  .mas i{font-style:normal;font-weight:700;min-width:12px;text-align:center}
+  .barra{position:fixed;left:0;right:0;bottom:0;padding:12px;background:linear-gradient(transparent,var(--fondo) 30%)}
+  .btn{display:flex;justify-content:space-between;align-items:center;width:100%;max-width:456px;margin:0 auto;border:0;border-radius:16px;background:var(--verde);color:#fff;font:700 16px/1 inherit;font-family:inherit;padding:17px 18px;cursor:pointer}
+  .btn[disabled]{background:#b9ada2}
+  .hoja{position:fixed;inset:0;background:rgba(20,10,5,.55);display:none;align-items:flex-end;z-index:5}
+  .hoja.abierta{display:flex}
+  .caja{background:#fff;width:100%;max-width:480px;margin:0 auto;border-radius:22px 22px 0 0;padding:20px 18px;max-height:92vh;overflow:auto}
+  .caja h3{font-size:19px;margin-bottom:10px}
+  .fila{display:flex;justify-content:space-between;gap:10px;padding:6px 0;border-bottom:1px dashed var(--linea);font-size:14.5px}
+  .total{border:0;font-weight:800;font-size:17px;padding-top:10px}
+  .modo{display:flex;gap:8px;margin:12px 0}
+  .modo button{flex:1;padding:11px;border-radius:12px;border:1px solid var(--linea);background:#fff;font:600 14px inherit;font-family:inherit;color:var(--tinta)}
+  .modo button.si{background:#fdeee6;border-color:var(--marca);color:var(--marca)}
+  .caja input{width:100%;padding:13px;border:1px solid var(--linea);border-radius:12px;font:15px inherit;font-family:inherit;margin-bottom:9px}
+  .cerrar{display:block;margin:12px auto 0;background:none;border:0;color:var(--suave);font-size:14px}
+  footer{text-align:center;color:var(--suave);font-size:12.5px;padding:18px 16px 6px}
+</style>
+</head>
+<body>
+<div class="app">
+  <div class="aviso">MUESTRA · platos y precios de ejemplo. Aquí van los tuyos.</div>
+  <header>
+    <h1>Tu Restaurante</h1>
+    <p>Arma tu pedido y envíalo por WhatsApp</p>
+    <div class="chips"><span>🕒 Tu horario</span><span>📍 Tu dirección</span><span>🛵 Delivery y recojo</span></div>
+  </header>
+  <nav id="menu"></nav>
+  <main id="carta"></main>
+  <footer>Muestra hecha por FlexGo · flexgogroup.com</footer>
+</div>
+<div class="barra"><button class="btn" id="ver" disabled><span id="cuenta">Elige tus platos</span><span id="suma"></span></button></div>
+<div class="hoja" id="hoja"><div class="caja">
+  <h3>Tu pedido</h3>
+  <div id="lineas"></div>
+  <div class="modo"><button type="button" class="si" data-m="Delivery">🛵 Delivery</button><button type="button" data-m="Recojo en el local">🏠 Recojo</button></div>
+  <input id="nombre" placeholder="Tu nombre" autocomplete="off">
+  <input id="dir" placeholder="Dirección de entrega" autocomplete="off">
+  <button class="btn" id="enviar"><span>Pedir por WhatsApp</span><span>➤</span></button>
+  <button class="cerrar" id="cerrar">Seguir eligiendo</button>
+</div></div>
+<script>
+const CARTA=[
+ ["Platos de la casa",[["🍃","Juane de gallina","Arroz, gallina y huevo, en hoja de bijao",18],["🥓","Tacacho con cecina","Con chorizo y ensalada",22],["🐔","Pollo a la brasa (1/4)","Con papas y ensalada",17]]],
+ ["Para compartir",[["🍗","Alitas (12 unidades)","Con papas y salsas",30],["🍟","Salchipapa grande","Para dos personas",16]]],
+ ["Bebidas",[["🥤","Refresco de cocona (jarra)","1 litro",10],["🧃","Aguajina","Vaso grande",6]]]
+];
+const platos=[];const cant={};let modo="Delivery";
+const $=id=>document.getElementById(id);
+CARTA.forEach(([cat,items],i)=>{
+  $("menu").insertAdjacentHTML("beforeend",`<a href="#c${i}">${cat}</a>`);
+  let h=`<section id="c${i}"><h2>${cat}</h2>`;
+  items.forEach(([e,n,d,p])=>{const k=platos.push({n,p})-1;
+    h+=`<div class="plato"><div class="foto">${e}</div><div class="dato"><b>${n}</b><small>${d}</small><div class="precio">S/ ${p.toFixed(2)}</div></div><div class="mas"><button class="menos" data-k="${k}" data-v="-1" aria-label="Quitar ${n}">−</button><i id="q${k}">0</i><button data-k="${k}" data-v="1" aria-label="Agregar ${n}">+</button></div></div>`;});
+  $("carta").insertAdjacentHTML("beforeend",h+"</section>");
+});
+const total=()=>platos.reduce((s,x,k)=>s+(cant[k]||0)*x.p,0);
+function pintar(){
+  let u=0;platos.forEach((x,k)=>{$("q"+k).textContent=cant[k]||0;u+=cant[k]||0;});
+  $("ver").disabled=!u;
+  $("cuenta").textContent=u?`Ver pedido (${u})`:"Elige tus platos";
+  $("suma").textContent=u?`S/ ${total().toFixed(2)}`:"";
+  $("lineas").innerHTML=platos.map((x,k)=>cant[k]?`<div class="fila"><span>${cant[k]} × ${x.n}</span><span>S/ ${(cant[k]*x.p).toFixed(2)}</span></div>`:"").join("")+`<div class="fila total"><span>Total</span><span>S/ ${total().toFixed(2)}</span></div>`;
+}
+function mensaje(){
+  const l=platos.map((x,k)=>cant[k]?`• ${cant[k]} x ${x.n} — S/ ${(cant[k]*x.p).toFixed(2)}`:null).filter(Boolean);
+  const d=$("dir").value.trim();
+  return ["*Nuevo pedido*",...l,`*Total: S/ ${total().toFixed(2)}*`,`Modo: ${modo}`,`Nombre: ${$("nombre").value.trim()||"(sin nombre)"}`,modo==="Delivery"?`Dirección: ${d||"(por confirmar)"}`:null].filter(Boolean).join("\n");
+}
+document.addEventListener("click",e=>{
+  const b=e.target.closest("button");if(!b)return;
+  if(b.dataset.k){const k=b.dataset.k;cant[k]=Math.max(0,(cant[k]||0)+Number(b.dataset.v));pintar();}
+  if(b.dataset.m){modo=b.dataset.m;document.querySelectorAll(".modo button").forEach(x=>x.classList.toggle("si",x===b));$("dir").style.display=modo==="Delivery"?"":"none";}
+  if(b.id==="ver")$("hoja").classList.add("abierta");
+  if(b.id==="cerrar")$("hoja").classList.remove("abierta");
+  /* En la muestra, WhatsApp deja elegir a quién enviar; en la página real va al número del restaurante. */
+  if(b.id==="enviar")window.open("https://wa.me/?text="+encodeURIComponent(mensaje()),"_blank");
+});
+/* Solo para sacar las imágenes de la muestra: #pedido o #hoja */
+if(location.hash==="#pedido"||location.hash==="#hoja"){cant[0]=2;cant[1]=1;cant[5]=1;}
+pintar();
+if(location.hash==="#hoja"){$("nombre").value="Cliente";$("dir").value="Dirección del cliente";$("hoja").classList.add("abierta");}
+</script>
+</body>
+</html>
