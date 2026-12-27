@@ -1,0 +1,418 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><script src="../js/servicios.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Curso: tu WhatsApp responde mientras atiendes · FlexGo Group</title>
+<meta name="description" content="Curso corto y práctico para dueños de negocio: deja configurado tu propio Kivo para responder el WhatsApp de tu negocio. Grupo limitado.">
+<style>
+@font-face{font-family:"Inter";src:url("fuentes/Inter-var.woff2") format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:"Manrope";src:url("fuentes/Manrope-var.ttf") format("truetype");font-weight:200 800;font-display:swap}
+:root{--deep:#07163b;--navy:#0a1f4d;--royal:#1246b8;--cyan:#14c8ff;--tint:#edf5ff;--line:#d7e3f4;--muted:#455b82;--wa:#075e54;--burbuja:#d9fdd3;--fondo-wa:#efeae2}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{font:400 17px/1.6 "Inter",-apple-system,sans-serif;color:var(--navy);background:#fff;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:"Manrope","Inter",sans-serif;letter-spacing:-.025em;line-height:1.14}
+h2{font-size:clamp(28px,4vw,44px);font-weight:800}
+h3{font-size:20px;font-weight:750}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:3px solid var(--cyan);outline-offset:3px}
+.c{width:min(1120px,100% - 40px);margin-inline:auto}
+section{padding:clamp(60px,8vw,104px) 0}
+.tint{background:linear-gradient(180deg,var(--tint),#fff)}
+.ceja{font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--royal);margin-bottom:12px}
+.sub{max-width:640px;color:var(--muted);margin-top:14px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:14px 26px;border-radius:99px;font-weight:700;font-size:16px;transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn-cyan{background:var(--cyan);color:var(--deep);box-shadow:0 10px 28px #14c8ff4d}
+.btn-royal{background:var(--royal);color:#fff;box-shadow:0 10px 24px #1246b83d}
+.btn-borde{border:1.5px solid #ffffff55;color:#fff}
+
+/* Lo que falta que el dueño confirme. Antes de publicar no debe quedar ninguno. */
+.pend{display:inline;background:#fff3c4;color:#5c4300;border:1px dashed #b98900;border-radius:6px;padding:0 7px;font-size:.86em;font-weight:650}
+.aviso-borrador{background:#fff3c4;color:#5c4300;text-align:center;font-size:13.5px;font-weight:600;padding:9px 16px}
+
+header{position:sticky;top:0;z-index:20;background:#fffffff2;border-bottom:1px solid var(--line);backdrop-filter:blur(14px)}
+header .c{display:flex;align-items:center;justify-content:space-between;height:70px;gap:16px}
+header img{width:104px;height:auto}
+nav{display:flex;gap:24px;font-size:14px;font-weight:650}
+header .btn{min-height:42px;padding:9px 18px;font-size:14px}
+
+.hero{background:radial-gradient(900px 500px at 85% 0,#1246b8aa,transparent 65%),linear-gradient(160deg,var(--deep),var(--navy));color:#fff}
+.hero .c{display:grid;grid-template-columns:1.15fr .85fr;gap:52px;align-items:center}
+.hero h1{font-size:clamp(36px,5.4vw,62px);font-weight:800}
+.hero h1 em{font-style:normal;color:var(--cyan)}
+.hero p{color:#c9d8f3;font-size:clamp(17px,1.7vw,20px);margin-top:20px;max-width:560px}
+.hero .ceja{color:var(--cyan)}
+.acciones{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.datos{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px;list-style:none}
+.datos li{border:1px solid #ffffff2e;border-radius:99px;padding:6px 14px;font-size:13.5px;color:#e4eeff}
+
+.chat{background:var(--fondo-wa);color:#111b21;border-radius:28px;overflow:hidden;box-shadow:0 30px 70px #00000066;border:6px solid #ffffff1f}
+.chat-top{display:flex;align-items:center;gap:12px;background:var(--wa);color:#fff;padding:14px 18px;font-weight:650;font-size:15px}
+.chat-top img{width:36px;height:36px;border-radius:50%;background:#fff}
+.chat-top small{display:block;font-weight:400;font-size:12px;opacity:.85}
+.chat-body{display:flex;flex-direction:column;gap:9px;padding:18px 14px 8px}
+.m{max-width:84%;padding:9px 12px;border-radius:12px;font-size:14.5px;line-height:1.45;box-shadow:0 1px 1px #0002}
+.m.in{background:#fff;align-self:flex-start;border-top-left-radius:3px}
+.m.out{background:var(--burbuja);align-self:flex-end;border-top-right-radius:3px}
+.m time{display:block;text-align:right;font-size:10.5px;color:#667781}
+.chat-nota{font-size:11.5px;color:#54656f;text-align:center;padding:6px 14px 14px}
+
+.chat-body{height:400px;overflow:hidden;justify-content:flex-start}
+.m{animation:entra .3s ease both}
+.m.venta{background:#fff7d6;align-self:center;max-width:94%;text-align:center;font-weight:700;font-size:13.5px}
+.puntos{display:flex;gap:5px;align-items:center;padding:13px 14px}
+.puntos i{width:8px;height:8px;border-radius:50%;background:#8696a0;animation:punto 1.1s infinite}
+.puntos i:nth-child(2){animation-delay:.18s}
+.puntos i:nth-child(3){animation-delay:.36s}
+@keyframes punto{0%,60%,100%{transform:translateY(0);opacity:.45}30%{transform:translateY(-6px);opacity:1}}
+@keyframes entra{from{opacity:0;transform:translateY(10px)}}
+.rubros{display:flex;justify-content:center;gap:8px;margin-top:14px}
+.rubros button{font:600 13px "Inter",sans-serif;color:#dbe8ff;background:transparent;border:1px solid #ffffff3d;border-radius:99px;padding:8px 14px;cursor:pointer}
+.rubros button[aria-pressed="true"]{background:var(--cyan);border-color:var(--cyan);color:var(--deep)}
+
+.dolor{position:relative;min-height:240px;border:1px solid #bfe0f7;border-radius:22px;background:#e3f6ff;padding:28px;overflow:hidden;transition:background .3s,box-shadow .3s,transform .3s;outline-offset:3px}
+.dolor svg{width:46px;height:46px;color:var(--royal);margin-bottom:16px}
+.dolor h3{margin-bottom:8px}
+.dolor p{color:var(--muted);font-size:15.5px}
+.dolor .solucion{margin-top:14px;padding-top:14px;border-top:2px solid var(--cyan);color:var(--navy);font-weight:650;opacity:0;transform:translateY(10px);transition:opacity .3s,transform .3s}
+.dolor:hover,.dolor:focus{background:#fff;box-shadow:0 22px 50px #0a1f4d1f;transform:translateY(-6px)}
+.dolor:hover .solucion,.dolor:focus .solucion{opacity:1;transform:none}
+@media (hover:none){.dolor .solucion{opacity:1;transform:none}}
+.mueve-campana{transform-origin:50% 10%;animation:campana 2.2s ease-in-out infinite}
+.mueve-gira{animation:gira 6s linear infinite;transform-origin:center}
+.mueve-flota{animation:flota 3s ease-in-out infinite}
+@keyframes campana{0%,55%,100%{transform:rotate(0)}60%,70%,80%{transform:rotate(14deg)}65%,75%,85%{transform:rotate(-14deg)}}
+@keyframes gira{to{transform:rotate(360deg)}}
+@keyframes flota{50%{transform:translateY(-7px)}}
+
+.extra{margin-top:22px;border-radius:22px;background:var(--navy);color:#fff;padding:26px 28px}
+.extra ul{display:grid;grid-template-columns:repeat(2,1fr);gap:8px 26px;list-style:none;margin-top:14px}
+.extra li{font-size:15px;color:#dbe8ff;padding-left:24px;position:relative}
+.extra li::before{content:"✓";position:absolute;left:0;color:var(--cyan);font-weight:800}
+
+.cargo{font-size:19px;font-weight:700;color:var(--royal);margin-top:10px}
+.cinta{overflow:hidden;margin-top:20px;mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.cinta-in{display:flex;width:max-content;animation:cinta 38s linear infinite}
+.cinta:hover .cinta-in{animation-play-state:paused}
+.cinta span{white-space:nowrap;margin-right:8px;background:var(--tint);border:1px solid var(--line);border-radius:99px;padding:8px 16px;font-size:14px;font-weight:650}
+@keyframes cinta{to{transform:translateX(-50%)}}
+.quien>div{min-width:0}
+
+.g3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:40px}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:40px}
+.card{border:1px solid var(--line);border-radius:22px;background:#fff;padding:28px;box-shadow:0 14px 36px #0a1f4d0f}
+.card p,.card li{color:var(--muted);font-size:15.5px}
+.card h3{margin-bottom:10px}
+.clase{display:flex;flex-direction:column}
+.num{font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--royal);margin-bottom:10px}
+.clase ul{margin:14px 0 20px 18px}
+.clase li{margin-bottom:6px}
+.logro{margin-top:auto;border-radius:14px;background:var(--tint);padding:14px 16px;font-size:14.5px;font-weight:650;color:var(--navy)}
+
+.quien{display:grid;grid-template-columns:320px 1fr;gap:48px;align-items:start}
+.foto{aspect-ratio:4/5;border-radius:24px;border:2px dashed #b98900;background:#fffaea;display:flex;align-items:center;justify-content:center;text-align:center;padding:22px;color:#5c4300;font-size:14px;font-weight:600}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 0;list-style:none}
+.chips li{background:var(--tint);border:1px solid var(--line);border-radius:99px;padding:7px 15px;font-size:14px;font-weight:650}
+.certs{list-style:none;margin-top:16px;border-top:1px solid var(--line)}
+.certs li{display:grid;grid-template-columns:110px 1fr;gap:12px;padding:14px 0;border-bottom:1px solid var(--line);font-size:15px}
+.certs strong{font-weight:750}
+.nota{font-size:13px;color:var(--muted);margin-top:14px}
+
+.prueba{background:var(--deep);color:#fff}
+.prueba .sub{color:#c9d8f3}
+.prueba .ceja{color:var(--cyan)}
+.eco{max-width:620px;display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:36px}
+.eco a{display:block;border:1px solid #ffffff24;border-radius:18px;padding:22px;background:#ffffff0a}
+.eco a:hover{background:#ffffff17}
+.eco img{width:40px;height:40px;border-radius:10px;background:#fff;object-fit:contain;padding:3px;margin-bottom:12px}
+.eco strong{display:block}
+.eco span{font-size:14px;color:#b9cbed}
+
+.precio{max-width:620px;margin:40px auto 0;text-align:center;border:2px solid var(--royal);border-radius:28px;padding:38px 30px;box-shadow:0 26px 60px #1246b824;background:#fff}
+.precio .cifra{font-family:"Manrope","Inter";font-size:62px;font-weight:800;line-height:1.1;margin:8px 0}
+.precio ul{list-style:none;margin:22px 0 28px;text-align:left}
+.precio li{padding:9px 0 9px 30px;border-bottom:1px solid var(--line);position:relative;font-size:15.5px}
+.precio li::before{content:"✓";position:absolute;left:4px;color:var(--royal);font-weight:800}
+.centro{text-align:center}
+.centro .sub{margin-inline:auto}
+
+details{border-bottom:1px solid var(--line);max-width:760px}
+details:first-of-type{margin-top:30px;border-top:1px solid var(--line)}
+summary{cursor:pointer;padding:19px 34px 19px 0;font-weight:700;list-style:none;position:relative}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:6px;font-size:24px;color:var(--royal);top:12px}
+details[open] summary::after{content:"–"}
+details p{padding:0 0 20px;color:var(--muted)}
+
+.final{background:linear-gradient(135deg,var(--royal),var(--navy));color:#fff;text-align:center}
+.final p{color:#d5e2fb;max-width:560px;margin:16px auto 30px}
+footer{background:var(--deep);color:#9fb2d8;font-size:13.5px;padding:34px 0 90px}
+footer .c{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;align-items:center}
+footer img{width:96px}
+footer a{text-decoration:underline;text-underline-offset:3px;margin-right:14px}
+.flota{display:none}
+
+@media (max-width:900px){
+  nav{display:none}
+  .hero .c,.quien,.g3,.g2{grid-template-columns:minmax(0,1fr)}
+  .extra ul{grid-template-columns:1fr}
+  .eco{grid-template-columns:1fr 1fr}
+  .foto{max-width:300px}
+  .flota{display:flex;position:fixed;left:14px;right:14px;bottom:12px;z-index:30}
+}
+@media (max-width:480px){.certs li{grid-template-columns:1fr;gap:4px}.eco{grid-template-columns:1fr}header .btn{display:none}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}.cinta-in{width:auto;flex-wrap:wrap;gap:8px 0}.cinta span[aria-hidden]{display:none}}
+.quien.sin-foto{display:block;max-width:760px}
+.marcas{list-style:none;display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.marcas li{border:1px solid var(--line);border-radius:999px;padding:8px 18px;font-weight:700}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="c">
+    <a href="https://flexgogroup.com/" aria-label="FlexGo Group"><img src="img/logo.svg" width="724" height="246" alt="FlexGo Group"></a>
+    <nav aria-label="Secciones"><a href="#aprendes">Qué aprendes</a><a href="#quien">Quién enseña</a><a href="#precio">Precio</a><a href="#preguntas">Preguntas</a></nav>
+    <a class="btn btn-royal pedir" target="_blank" rel="noopener">Pedir informes</a>
+  </div>
+</header>
+
+<main>
+<section class="hero">
+  <div class="c">
+    <div>
+      <div class="ceja">Curso práctico para dueños de negocio</div>
+      <h1>Que tu WhatsApp responda <em>mientras tú atiendes</em></h1>
+      <p>En 3 clases dejas configurado tu propio Kivo, el agente de FlexGo, con las respuestas y las reglas de tu negocio. No necesitas saber de tecnología.</p>
+      <div class="acciones">
+        <a class="btn btn-cyan pedir" target="_blank" rel="noopener">Pedir informes por WhatsApp</a>
+        <a class="btn btn-borde" href="#aprendes">Ver las 3 clases</a>
+      </div>
+      <ul class="datos">
+        <li>Grupo limitado</li>
+        <li>3 clases de 2 horas</li>
+        <li>Presencial en Tarapoto</li>
+        <li>Inicio previsto: 25 de enero</li>
+      </ul>
+    </div>
+    <div>
+      <div class="chat">
+        <div class="chat-top"><img src="img/kivo.webp" alt=""><div><span id="chat-nombre">Tu restaurante</span><small id="chat-estado" data-base="en línea">en línea</small></div></div>
+        <div class="chat-body" id="chat-body" aria-label="Ejemplo de conversación de WhatsApp atendida por el agente de un negocio"></div>
+        <div class="chat-nota">Ejemplo. En tu agente, las respuestas y los horarios son los tuyos.</div>
+      </div>
+      <div class="rubros" role="group" aria-label="Ver ejemplo por rubro">
+        <button type="button" aria-pressed="true">Restaurante</button><button type="button" aria-pressed="false">Hotel</button><button type="button" aria-pressed="false">Consultorio</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="c">
+    <div class="ceja">¿Te pasa?</div>
+    <h2>El cliente escribe y tú estás ocupado</h2>
+    <div class="g3">
+      <div class="dolor" tabindex="0">
+        <svg class="mueve-campana" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9a6 6 0 0 1 12 0c0 6 2.5 7 2.5 7h-17S6 15 6 9"/><path d="M10 20a2 2 0 0 0 4 0"/></svg>
+        <h3>Atendiendo en el local</h3><p>Entra un mensaje, lo ves una hora después y la persona ya no contesta.</p>
+        <p class="solucion">Tu agente contesta en el momento, mientras tú sigues atendiendo.</p>
+      </div>
+      <div class="dolor" tabindex="0">
+        <svg class="mueve-gira" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11a8 8 0 0 0-14-4.5L4 9"/><path d="M4 4v5h5"/><path d="M4 13a8 8 0 0 0 14 4.5l2-2.5"/><path d="M20 20v-5h-5"/></svg>
+        <h3>Repitiendo lo mismo</h3><p>Horario, precio, envío, formas de pago. Las mismas preguntas, todos los días.</p>
+        <p class="solucion">Lo escribes una sola vez y tu agente lo responde cada vez que pregunten.</p>
+      </div>
+      <div class="dolor" tabindex="0">
+        <svg class="mueve-flota" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z"/><path d="M15 4h4l-4 5h4"/></svg>
+        <h3>Fuera de horario</h3><p>De noche y los domingos siguen escribiendo, y nadie responde.</p>
+        <p class="solucion">Responde de noche y los domingos, y te deja anotado quién quiere comprar.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="tint" id="aprendes">
+  <div class="c">
+    <div class="ceja">Qué aprendes</div>
+    <h2>3 clases. En cada una sales con algo funcionando</h2>
+    <p class="sub">Trabajas con tu propio negocio, no con ejemplos de otros. La plataforma hace la parte técnica; tú pones lo que solo tú sabes.</p>
+    <div class="g3">
+      <article class="card clase">
+        <div class="num">Clase 1</div>
+        <h3>Tu negocio, convertido en un agente</h3>
+        <ul>
+          <li>Descubres qué preguntan tus clientes antes de comprar</li>
+          <li>Ordenas tus productos, precios, horario, envíos y pagos</li>
+          <li>Escribes respuestas claras, que invitan a comprar</li>
+          <li>Subes tu carta, catálogo o lista de precios</li>
+          <li>Le preguntas como si fueras tu cliente y lo corriges</li>
+        </ul>
+        <div class="logro">Sales con: tu agente creado y respondiendo sobre tu negocio.</div>
+      </article>
+      <article class="card clase">
+        <div class="num">Clase 2</div>
+        <h3>Tus reglas y tu WhatsApp</h3>
+        <ul>
+          <li>Decides qué puede decir y qué no</li>
+          <li>Defines cómo trata a tus clientes</li>
+          <li>Eliges cuándo te avisa para que entres tú</li>
+          <li>Apartas a familia y proveedores para que no les responda</li>
+          <li>Lo pones a prueba con clientes difíciles</li>
+        </ul>
+        <div class="logro">Sales con: tu agente con tus reglas y ya puesto a prueba.</div>
+      </article>
+      <article class="card clase">
+        <div class="num">Clase 3</div>
+        <h3>Conexión, ventas y mejora</h3>
+        <ul>
+          <li>Conectas tu WhatsApp Business y sacas tu enlace y tu código QR</li>
+          <li>Lees conversaciones y ves dónde se enfría una venta</li>
+          <li>Corriges lo que tu agente no supo responder</li>
+          <li>Identificas quién está listo para comprar</li>
+          <li>Planeas dónde poner tu QR y tu enlace para que te escriban</li>
+          <li>Armas tu rutina semanal para mantenerlo al día</li>
+          <li>Conoces cómo se une con las demás herramientas de Kivo y Logrin</li>
+        </ul>
+        <div class="logro">Sales con: tu agente atendiendo en tu número y un plan para seguir solo.</div>
+      </article>
+    </div>
+    <div class="extra">
+      <h3>Al terminar te llevas</h3>
+      <ul>
+        <li>Tu agente configurado por ti</li>
+        <li>La información de tu negocio, ordenada en un solo lugar</li>
+        <li>Tu enlace y tu código QR para que te escriban</li>
+        <li>Tu rutina semanal de mejora</li>
+      </ul>
+    </div>
+    <p class="nota">Algunas funciones de Kivo cambian según el plan.</p>
+    <p class="nota">Para conectar tu número necesitas la app WhatsApp Business (la app común no sirve) y tu cuenta de Facebook. Si aún no los tienes, practicas igual y lo conectas cuando estén listos.</p>
+  </div>
+</section>
+
+<section id="quien">
+  <div class="c quien sin-foto">
+    <div>
+      <div class="ceja">Quién enseña</div>
+      <h2>Randy Ríos</h2>
+      <p class="cargo">Especialista en IA generativa y automatización de negocios</p>
+      <p class="sub">Fundador de FlexGo Group, empresa de tecnología de Tarapoto. Enseño lo que hago cada día: crear agentes que atienden, automatizar tareas y construir sistemas y páginas web.</p>
+      <div class="cinta"><div class="cinta-in"><span>Inteligencia artificial</span><span>Automatizaciones</span><span>Creación de sistemas</span><span>Páginas web</span><span>Agentes que atienden</span><span>Campañas publicitarias con IA</span><span>Videos y multimedia</span><span>Integraciones</span><span aria-hidden="true">Inteligencia artificial</span><span aria-hidden="true">Automatizaciones</span><span aria-hidden="true">Creación de sistemas</span><span aria-hidden="true">Páginas web</span><span aria-hidden="true">Agentes que atienden</span><span aria-hidden="true">Campañas publicitarias con IA</span><span aria-hidden="true">Videos y multimedia</span><span aria-hidden="true">Integraciones</span></div></div>
+      <h3 style="margin-top:34px">Formación</h3>
+      <ul class="marcas"><li>Google</li><li>Gemini</li><li>Anthropic</li><li>MCP</li></ul>
+      <p class="nota">Cursos llevados por quien enseña. No implican alianza ni respaldo de las empresas mencionadas.</p>
+    </div>
+  </div>
+</section>
+
+<section class="prueba">
+  <div class="c">
+    <div class="ceja">Míralo antes de inscribirte</div>
+    <h2>No te pedimos que nos creas: pruébalo</h2>
+    <p class="sub">El WhatsApp de FlexGo lo atiende Kivo. Escríbele como si fueras tu propio cliente y mira cómo responde.</p>
+    <div class="acciones"><a class="btn btn-cyan pedir" target="_blank" rel="noopener">Escribir a nuestro Kivo</a></div>
+    <div class="eco">
+      <a href="https://flexgogroup.com/kivo.html" target="_blank" rel="noopener"><img src="img/kivo.webp" alt=""><strong>Kivo</strong><span>Atiende WhatsApp, web y redes</span></a>
+      <a href="https://logrin.flexgogroup.com/" target="_blank" rel="noopener"><img src="img/logrin.webp" alt=""><strong>Logrin Negocio</strong><span>Ventas, inventario y caja</span></a>
+    </div>
+  </div>
+</section>
+
+<section class="tint" id="precio">
+  <div class="c centro">
+    <div class="ceja">Inversión</div>
+    <h2>Un solo pago por las 3 clases</h2>
+    <div class="precio">
+      <h3>Curso completo</h3>
+      <div class="cifra">S/ 150</div>
+      <p>Equivale a S/ 50 por clase</p>
+      <ul>
+        <li>3 clases prácticas con tu propio negocio</li>
+        <li>Grupo limitado de negocios</li>
+        <li>Tu Kivo configurado por ti, con acompañamiento</li>
+        <li>Uso de Kivo incluido durante el curso y 7 días más</li>
+        <li>Conectas tu WhatsApp en la última clase</li>
+        <li>Constancia de participación de FlexGo</li>
+      </ul>
+      <a class="btn btn-royal pedir" target="_blank" rel="noopener">Pedir informes por WhatsApp</a>
+      <p class="nota">Pedir informes no te compromete a pagar.</p>
+      <p class="nota"><strong>¿No puedes ir a Tarapoto o en esas fechas?</strong> Muy pronto: el curso grabado, S/ 99.</p>
+    </div>
+  </div>
+</section>
+
+<section id="preguntas">
+  <div class="c">
+    <div class="ceja">Preguntas</div>
+    <h2>Lo que conviene saber antes</h2>
+    <details><summary>¿Necesito saber de computadoras?</summary><p>No. Si usas WhatsApp en tu celular, puedes seguir el curso. Escribes la información de tu negocio con tus palabras.</p></details>
+    <details><summary>¿Qué tengo que llevar?</summary><p>Tu celular con WhatsApp Business, una laptop si tienes (para conectar tu número hace falta una computadora), la lista de tus productos y precios, y las preguntas que más te hacen.</p></details>
+    <details><summary>¿Necesito otro número de WhatsApp?</summary><p>No necesariamente. Si ya atiendes con la app WhatsApp Business, puedes conectar ese número y seguir usándolo en tu celular. También puedes usar un número nuevo que no esté en ninguna app de WhatsApp. Si hoy usas el WhatsApp común en ese número, te explicamos cómo pasar a WhatsApp Business antes de la última clase.</p></details>
+    <details><summary>¿Cuánto cuesta seguir usando Kivo después?</summary><p>Kivo tiene planes mensuales: S/ 79, S/ 149 y S/ 299. Las funciones cambian según el plan. No estás obligado a contratarlo para terminar el curso. Si usas plantillas o recordatorios, Meta (la empresa de WhatsApp) puede cobrar aparte.</p></details>
+    <details><summary>¿Me garantizan más ventas?</summary><p>No. Kivo te ayuda a responder a tiempo; las ventas dependen también de tu producto, tus precios y cómo atiendes lo que queda para ti. Si quieres impulsar más tus ventas, también tenemos <a href="https://flexgogroup.com/#servicios" target="_blank" rel="noopener"><u>otros servicios para tu negocio</u></a>.</p></details>
+    <details><summary>¿Puedo llevar el curso sin ir a las clases?</summary><p>Muy pronto podrás tomarlo grabado, a S/ 99. Solo lo verá quien lo pague y no incluye el acompañamiento en clase.</p></details>
+  </div>
+</section>
+
+<section class="final">
+  <div class="c">
+    <h2>Cupos limitados</h2>
+    <p>Cuéntanos qué vende tu negocio y te enviamos fecha, lugar y forma de inscripción.</p>
+    <a class="btn btn-cyan pedir" target="_blank" rel="noopener">Pedir informes por WhatsApp</a>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="c">
+    <img src="img/logo-blanco.svg" width="724" height="246" alt="FlexGo Group">
+    <div><a href="https://flexgogroup.com/legal/privacidad.html">Privacidad</a><a href="https://flexgogroup.com/legal/terminos.html">Términos</a><a href="https://flexgogroup.com/libro-reclamaciones.html">Libro de Reclamaciones</a></div>
+    <div>Tarapoto, San Martín, Perú · Curso para mayores de 18 años</div>
+  </div>
+</footer>
+
+<a class="btn btn-cyan flota pedir" target="_blank" rel="noopener">Pedir informes por WhatsApp</a>
+
+<script>
+var wa="https://wa.me/51917952528?text="+encodeURIComponent("Hola, quiero informes del curso para que mi WhatsApp responda. Mi negocio es: ");
+document.querySelectorAll(".pedir").forEach(function(a){a.href=wa});
+/* El botón fijo del celular aparece recién al pasar la portada, para no repetirse con el de arriba. */
+var flota=document.querySelector(".flota");
+if(window.IntersectionObserver&&flota){flota.style.visibility="hidden";
+new IntersectionObserver(function(e){flota.style.visibility=e[0].isIntersecting?"hidden":"visible"}).observe(document.querySelector(".hero"))}
+
+/* Chat de ejemplo por rubro: escribe, responde y cierra, y pasa al siguiente. c=cliente, k=agente, v=cierre. */
+var CHATS=[
+ ["Tu restaurante",[["c","Buenas noches, ¿todavía atienden?"],["k","¡Buenas noches! Estamos por cerrar la cocina, pero te ayudo. ¿Qué necesitas?"],["c","¿Hacen envíos?"],["k","Sí hacemos. ¿Qué te provoca y a qué zona va?"],["c","Un pollo entero con papas, al centro"],["k","¡Buena elección! ¿Te sumo una bebida? Dime tu dirección y cómo pagas."],["c","Sí, una chicha. Pago con Yape"],["k","Listo. Anoté tu pedido y aviso al encargado para confirmarlo."],["v","✅ Pedido tomado y dueño avisado"]]],
+ ["Tu hotel",[["c","Hola, ¿tienen habitación para este sábado?"],["k","¡Hola! Con gusto. ¿Para cuántas personas y cuántas noches?"],["c","Dos personas, una noche"],["k","Te recomiendo nuestra habitación matrimonial. ¿Quieres que la anote a tu nombre?"],["c","Sí, por favor. Soy Ana"],["k","Gracias, Ana. Dejo tu solicitud y el encargado te confirma la disponibilidad."],["v","✅ Reserva solicitada y dueño avisado"]]],
+ ["Tu consultorio",[["c","Buenas, quiero sacar una cita"],["k","¡Claro! ¿Qué día te queda mejor?"],["c","El martes por la tarde"],["k","Anotado. ¿A nombre de quién dejo la cita?"],["c","Luis"],["k","Listo, Luis. Te confirmamos la hora exacta en un momento."],["v","✅ Cita solicitada y encargado avisado"]]]
+];
+(function(){
+ var caja=document.getElementById("chat-body"),nombre=document.getElementById("chat-nombre"),estado=document.getElementById("chat-estado");
+ var botones=document.querySelectorAll(".rubros button"),turno=0,reloj,visible=true;
+ function burbuja(m){var d=document.createElement("div");d.className="m "+(m[0]==="c"?"in":m[0]==="k"?"out":"venta");d.textContent=m[1];caja.appendChild(d);caja.scrollTop=caja.scrollHeight}
+ function espera(f,ms){reloj=setTimeout(function(){if(visible&&!document.hidden)f();else espera(f,600)},ms)}
+ function mostrar(n){
+  clearTimeout(reloj);turno=n;caja.textContent="";estado.textContent="en línea";nombre.textContent=CHATS[n][0];
+  botones.forEach(function(b,i){b.setAttribute("aria-pressed",i===n)});
+  var L=CHATS[n][1];
+  if(window.matchMedia("(prefers-reduced-motion: reduce)").matches){L.forEach(burbuja);caja.style.overflow="auto";return}
+  (function paso(i){
+   if(i>=L.length){espera(function(){mostrar((n+1)%CHATS.length)},3600);return}
+   var m=L[i];
+   if(m[0]==="k"){estado.textContent="escribiendo…";var p=document.createElement("div");p.className="m out puntos";p.innerHTML="<i></i><i></i><i></i>";caja.appendChild(p);caja.scrollTop=caja.scrollHeight;
+    espera(function(){p.remove();estado.textContent="en línea";burbuja(m);paso(i+1)},1300)}
+   else espera(function(){burbuja(m);paso(i+1)},m[0]==="v"?600:1100);
+  })(0);
+ }
+ botones.forEach(function(b,i){b.addEventListener("click",function(){mostrar(i)})});
+ if(window.IntersectionObserver)new IntersectionObserver(function(e){visible=e[0].isIntersecting}).observe(caja);
+ mostrar(0);
+})();
+</script>
+</body>
+</html>
