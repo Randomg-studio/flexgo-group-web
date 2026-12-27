@@ -350,7 +350,7 @@ footer a{text-decoration:underline;text-underline-offset:3px;margin-right:14px}
       </ul>
       <a class="btn btn-royal pedir" target="_blank" rel="noopener">Pedir informes por WhatsApp</a>
       <p class="nota">Pedir informes no te compromete a pagar.</p>
-      <p class="nota"><strong>¿No puedes ir a Tarapoto o en esas fechas?</strong> Muy pronto: el curso grabado, S/ 99.</p>
+      <p class="nota"><strong>¿No puedes ir a Tarapoto o en esas fechas?</strong> Muy pronto: el curso grabado, S/&nbsp;110.</p>
     </div>
   </div>
 </section>
@@ -363,8 +363,8 @@ footer a{text-decoration:underline;text-underline-offset:3px;margin-right:14px}
     <details><summary>¿Qué tengo que llevar?</summary><p>Tu celular con WhatsApp Business, una laptop si tienes (para conectar tu número hace falta una computadora), la lista de tus productos y precios, y las preguntas que más te hacen.</p></details>
     <details><summary>¿Necesito otro número de WhatsApp?</summary><p>No necesariamente. Si ya atiendes con la app WhatsApp Business, puedes conectar ese número y seguir usándolo en tu celular. También puedes usar un número nuevo que no esté en ninguna app de WhatsApp. Si hoy usas el WhatsApp común en ese número, te explicamos cómo pasar a WhatsApp Business antes de la última clase.</p></details>
     <details><summary>¿Cuánto cuesta seguir usando Kivo después?</summary><p>Kivo tiene planes mensuales: S/ 79, S/ 149 y S/ 299. Las funciones cambian según el plan. No estás obligado a contratarlo para terminar el curso. Si usas plantillas o recordatorios, Meta (la empresa de WhatsApp) puede cobrar aparte.</p></details>
-    <details><summary>¿Me garantizan más ventas?</summary><p>No. Kivo te ayuda a responder a tiempo; las ventas dependen también de tu producto, tus precios y cómo atiendes lo que queda para ti. Si quieres impulsar más tus ventas, también tenemos <a href="https://flexgogroup.com/#servicios" target="_blank" rel="noopener"><u>otros servicios para tu negocio</u></a>.</p></details>
-    <details><summary>¿Puedo llevar el curso sin ir a las clases?</summary><p>Muy pronto podrás tomarlo grabado, a S/ 99. Solo lo verá quien lo pague y no incluye el acompañamiento en clase.</p></details>
+    <details><summary>¿Me garantizan más ventas?</summary><p>Kivo, tu agente de IA, te ayuda a responder a tiempo a quien te escribe. Tu producto, tus precios y tu atención hacen el resto. Si quieres impulsar más tus ventas, también tenemos <a href="https://flexgogroup.com/#servicios" target="_blank" rel="noopener"><u>otros servicios para tu negocio</u></a>.</p></details>
+    <details><summary>¿Puedo llevar el curso sin ir a las clases?</summary><p>Muy pronto podrás tomarlo grabado, a S/&nbsp;110. Solo lo verá quien lo pague y no incluye el acompañamiento en clase.</p></details>
   </div>
 </section>
 
@@ -393,36 +393,9 @@ document.querySelectorAll(".pedir").forEach(function(a){a.href=wa});
 /* El botón fijo del celular aparece recién al pasar la portada, para no repetirse con el de arriba. */
 var flota=document.querySelector(".flota");
 if(window.IntersectionObserver&&flota){flota.style.visibility="hidden";
-new IntersectionObserver(function(e){flota.style.visibility=e[0].isIntersecting?"hidden":"visible"}).observe(document.querySelector(".hero"))}
-
-/* Chat de ejemplo por rubro: escribe, responde y cierra, y pasa al siguiente. c=cliente, k=agente, v=cierre. */
-var CHATS=[
- ["Tu restaurante",[["c","Buenas noches, ¿todavía atienden?"],["k","¡Buenas noches! Estamos por cerrar la cocina, pero te ayudo. ¿Qué necesitas?"],["c","¿Hacen envíos?"],["k","Sí hacemos. ¿Qué te provoca y a qué zona va?"],["c","Un pollo entero con papas, al centro"],["k","¡Buena elección! ¿Te sumo una bebida? Dime tu dirección y cómo pagas."],["c","Sí, una chicha. Pago con Yape"],["k","Listo. Anoté tu pedido y aviso al encargado para confirmarlo."],["v","✅ Pedido tomado y dueño avisado"]]],
- ["Tu hotel",[["c","Hola, ¿tienen habitación para este sábado?"],["k","¡Hola! Con gusto. ¿Para cuántas personas y cuántas noches?"],["c","Dos personas, una noche"],["k","Te recomiendo nuestra habitación matrimonial. ¿Quieres que la anote a tu nombre?"],["c","Sí, por favor. Soy Ana"],["k","Gracias, Ana. Dejo tu solicitud y el encargado te confirma la disponibilidad."],["v","✅ Reserva solicitada y dueño avisado"]]],
- ["Tu consultorio",[["c","Buenas, quiero sacar una cita"],["k","¡Claro! ¿Qué día te queda mejor?"],["c","El martes por la tarde"],["k","Anotado. ¿A nombre de quién dejo la cita?"],["c","Luis"],["k","Listo, Luis. Te confirmamos la hora exacta en un momento."],["v","✅ Cita solicitada y encargado avisado"]]]
-];
-(function(){
- var caja=document.getElementById("chat-body"),nombre=document.getElementById("chat-nombre"),estado=document.getElementById("chat-estado");
- var botones=document.querySelectorAll(".rubros button"),turno=0,reloj,visible=true;
- function burbuja(m){var d=document.createElement("div");d.className="m "+(m[0]==="c"?"in":m[0]==="k"?"out":"venta");d.textContent=m[1];caja.appendChild(d);caja.scrollTop=caja.scrollHeight}
- function espera(f,ms){reloj=setTimeout(function(){if(visible&&!document.hidden)f();else espera(f,600)},ms)}
- function mostrar(n){
-  clearTimeout(reloj);turno=n;caja.textContent="";estado.textContent="en línea";nombre.textContent=CHATS[n][0];
-  botones.forEach(function(b,i){b.setAttribute("aria-pressed",i===n)});
-  var L=CHATS[n][1];
-  if(window.matchMedia("(prefers-reduced-motion: reduce)").matches){L.forEach(burbuja);caja.style.overflow="auto";return}
-  (function paso(i){
-   if(i>=L.length){espera(function(){mostrar((n+1)%CHATS.length)},3600);return}
-   var m=L[i];
-   if(m[0]==="k"){estado.textContent="escribiendo…";var p=document.createElement("div");p.className="m out puntos";p.innerHTML="<i></i><i></i><i></i>";caja.appendChild(p);caja.scrollTop=caja.scrollHeight;
-    espera(function(){p.remove();estado.textContent="en línea";burbuja(m);paso(i+1)},1300)}
-   else espera(function(){burbuja(m);paso(i+1)},m[0]==="v"?600:1100);
-  })(0);
- }
- botones.forEach(function(b,i){b.addEventListener("click",function(){mostrar(i)})});
- if(window.IntersectionObserver)new IntersectionObserver(function(e){visible=e[0].isIntersecting}).observe(caja);
- mostrar(0);
-})();
+/* Se esconde en la portada y donde ya hay un botón igual a la vista, para que no se encimen. */
+var aLaVista=new Set(),ojo=new IntersectionObserver(function(es){es.forEach(function(e){aLaVista[e.isIntersecting?"add":"delete"](e.target)});flota.style.visibility=aLaVista.size?"hidden":"visible"});
+document.querySelectorAll(".hero,.precio .btn,.final").forEach(function(z){ojo.observe(z)})}
 </script>
 </body>
 </html>
