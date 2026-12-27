@@ -6,54 +6,64 @@
 <meta name="robots" content="noindex, nofollow">
 <title>Muestra de carta · FlexGo</title>
 <style>
-  :root{--fondo:#fbf6ef;--tinta:#2b1d14;--suave:#7a6a5d;--marca:#b83b17;--verde:#128c4b;--linea:#eadfd2}
+  :root{--fondo:#f7f1e8;--carta:#fffdf9;--tinta:#22160e;--suave:#776759;--marca:#b23a14;--oro:#e7a93b;--verde:#0f8a4a;--linea:#ece0d1}
   *{box-sizing:border-box;margin:0;padding:0}
-  body{background:var(--fondo);color:var(--tinta);font:16px/1.4 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;padding-bottom:96px}
+  html{scroll-behavior:smooth}
+  body{background:var(--fondo);color:var(--tinta);font:16px/1.4 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;padding-bottom:104px;-webkit-font-smoothing:antialiased}
   .app{max-width:480px;margin:0 auto}
-  .aviso{background:#2b1d14;color:#fff;text-align:center;font-size:12.5px;padding:7px 12px}
-  header{background:linear-gradient(140deg,#c8471d,#7d230c);color:#fff;padding:26px 20px 22px}
-  header h1{font-size:28px;letter-spacing:-.3px}
-  header p{opacity:.9;margin-top:4px;font-size:14px}
-  .chips{display:flex;gap:8px;margin-top:14px;flex-wrap:wrap}
-  .chips span{background:rgba(255,255,255,.18);border-radius:20px;padding:5px 11px;font-size:13px}
-  nav{display:flex;gap:8px;padding:12px 16px;position:sticky;top:0;background:var(--fondo);border-bottom:1px solid var(--linea);z-index:2;overflow:auto}
-  nav a{white-space:nowrap;text-decoration:none;color:var(--tinta);border:1px solid var(--linea);background:#fff;border-radius:20px;padding:7px 14px;font-size:14px;font-weight:600}
-  h2{font-size:18px;margin:20px 16px 8px}
-  .plato{display:flex;gap:12px;align-items:center;background:#fff;margin:0 12px 10px;padding:12px;border-radius:16px;border:1px solid var(--linea)}
-  .foto{width:62px;height:62px;border-radius:12px;background:#f7e7d6;display:flex;align-items:center;justify-content:center;font-size:30px;flex:none}
-  .dato{flex:1;min-width:0}
-  .dato b{display:block;font-size:15.5px}
-  .dato small{display:block;color:var(--suave);font-size:13px}
-  .precio{color:var(--marca);font-weight:700;margin-top:3px;font-size:15px}
-  .mas{display:flex;align-items:center;gap:7px;flex:none}
-  .mas button{width:34px;height:34px;border-radius:50%;border:0;background:var(--marca);color:#fff;font-size:20px;line-height:1;cursor:pointer}
-  .mas button.menos{background:#f0e4d8;color:var(--tinta)}
-  .mas i{font-style:normal;font-weight:700;min-width:12px;text-align:center}
-  .barra{position:fixed;left:0;right:0;bottom:0;padding:12px;background:linear-gradient(transparent,var(--fondo) 30%)}
-  .btn{display:flex;justify-content:space-between;align-items:center;width:100%;max-width:456px;margin:0 auto;border:0;border-radius:16px;background:var(--verde);color:#fff;font:700 16px/1 inherit;font-family:inherit;padding:17px 18px;cursor:pointer}
-  .btn[disabled]{background:#b9ada2}
-  .hoja{position:fixed;inset:0;background:rgba(20,10,5,.55);display:none;align-items:flex-end;z-index:5}
+  .aviso{background:#22160e;color:#f4e6d4;text-align:center;font-size:12px;padding:7px 12px}
+  header{position:relative;height:250px;background:linear-gradient(150deg,#d4571f,#6f1d0a) center/cover;color:#fff;display:flex;align-items:flex-end}
+  header img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+  header::after{content:"";position:absolute;inset:0;background:linear-gradient(rgba(20,8,2,.05) 25%,rgba(20,8,2,.86))}
+  header .t{position:relative;z-index:1;padding:0 18px 40px}
+  header h1{font:700 34px/1.05 Georgia,"Times New Roman",serif}
+  header p{opacity:.92;font-size:14px;margin-top:6px}
+  .ficha{position:relative;z-index:1;margin:-24px 14px 0;background:var(--carta);border-radius:18px;box-shadow:0 10px 28px rgba(60,30,10,.12);display:grid;grid-template-columns:repeat(3,1fr);text-align:center;padding:12px 4px;font-size:12px;color:var(--suave)}
+  .ficha b{display:block;color:var(--tinta);font-size:13px}
+  .ficha div+div{border-left:1px solid var(--linea)}
+  nav{display:flex;gap:8px;padding:14px 14px 10px;position:sticky;top:0;background:var(--fondo);z-index:3;overflow:auto;scrollbar-width:none}
+  nav::-webkit-scrollbar{display:none}
+  nav a{white-space:nowrap;text-decoration:none;color:var(--tinta);background:var(--carta);border:1px solid var(--linea);border-radius:22px;padding:8px 15px;font-size:13.5px;font-weight:600}
+  nav a.si{background:var(--tinta);border-color:var(--tinta);color:#fff}
+  section{scroll-margin-top:60px}
+  h2{font:700 21px/1.2 Georgia,"Times New Roman",serif;margin:16px 16px 10px}
+  .plato{display:flex;gap:13px;background:var(--carta);margin:0 14px 12px;padding:10px;border-radius:20px;box-shadow:0 4px 16px rgba(60,30,10,.07)}
+  .foto{width:108px;height:108px;border-radius:14px;background:linear-gradient(140deg,#f6dfc4,#eec79c);display:flex;align-items:center;justify-content:center;font-size:40px;flex:none;position:relative;overflow:hidden}
+  .foto img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+  .dato{flex:1;min-width:0;display:flex;flex-direction:column}
+  .dato b{font-size:15.5px;line-height:1.25}
+  .dato small{color:var(--suave);font-size:12.5px;margin-top:3px}
+  .sello{align-self:flex-start;background:#fdf0d5;color:#8a5a06;font-size:11px;font-weight:700;border-radius:8px;padding:2px 7px;margin-bottom:4px}
+  .pie{margin-top:auto;display:flex;justify-content:space-between;align-items:center;gap:6px;padding-top:6px}
+  .precio{color:var(--marca);font-weight:800;font-size:16px}
+  .mas{display:flex;align-items:center;gap:9px}
+  .mas button{width:34px;height:34px;border-radius:12px;border:0;background:var(--marca);color:#fff;font-size:21px;line-height:1;cursor:pointer}
+  .mas button.menos{background:#f1e5d8;color:var(--tinta)}
+  .mas i{font-style:normal;font-weight:800;min-width:10px;text-align:center}
+  .mas.cero .menos,.mas.cero i{display:none}
+  .barra{position:fixed;left:0;right:0;bottom:0;padding:12px 14px calc(12px + env(safe-area-inset-bottom));background:linear-gradient(transparent,var(--fondo) 35%);z-index:4}
+  .btn{display:flex;justify-content:space-between;align-items:center;width:100%;max-width:456px;margin:0 auto;border:0;border-radius:18px;background:var(--verde);color:#fff;font-family:inherit;font-size:16px;font-weight:700;padding:17px 20px;cursor:pointer;box-shadow:0 8px 22px rgba(15,138,74,.3)}
+  .btn[disabled]{background:#c4b7a9;box-shadow:none}
+  .hoja{position:fixed;inset:0;background:rgba(20,10,5,.6);display:none;align-items:flex-end;z-index:6}
   .hoja.abierta{display:flex}
-  .caja{background:#fff;width:100%;max-width:480px;margin:0 auto;border-radius:22px 22px 0 0;padding:20px 18px;max-height:92vh;overflow:auto}
-  .caja h3{font-size:19px;margin-bottom:10px}
-  .fila{display:flex;justify-content:space-between;gap:10px;padding:6px 0;border-bottom:1px dashed var(--linea);font-size:14.5px}
-  .total{border:0;font-weight:800;font-size:17px;padding-top:10px}
+  .caja{background:var(--carta);width:100%;max-width:480px;margin:0 auto;border-radius:26px 26px 0 0;padding:12px 18px 18px;max-height:92vh;overflow:auto}
+  .caja::before{content:"";display:block;width:42px;height:5px;border-radius:3px;background:var(--linea);margin:0 auto 12px}
+  .caja h3{font:700 22px Georgia,serif;margin-bottom:8px}
+  .fila{display:flex;justify-content:space-between;gap:10px;padding:8px 0;border-bottom:1px dashed var(--linea);font-size:14.5px}
+  .total{border:0;font-weight:800;font-size:18px;padding-top:12px}
   .modo{display:flex;gap:8px;margin:12px 0}
-  .modo button{flex:1;padding:11px;border-radius:12px;border:1px solid var(--linea);background:#fff;font:600 14px inherit;font-family:inherit;color:var(--tinta)}
+  .modo button{flex:1;padding:12px;border-radius:13px;border:1.5px solid var(--linea);background:#fff;font-family:inherit;font-weight:700;font-size:14px;color:var(--tinta)}
   .modo button.si{background:#fdeee6;border-color:var(--marca);color:var(--marca)}
-  .caja input{width:100%;padding:13px;border:1px solid var(--linea);border-radius:12px;font:15px inherit;font-family:inherit;margin-bottom:9px}
+  .caja input{width:100%;padding:14px;border:1.5px solid var(--linea);border-radius:13px;font-family:inherit;font-size:16px;margin-bottom:9px;background:#fff}
   .cerrar{display:block;margin:12px auto 0;background:none;border:0;color:var(--suave);font-size:14px}
   footer{text-align:center;color:var(--suave);font-size:12.5px;padding:18px 16px 6px}
 </style>
 </head>
 <body>
 <div class="app">
-  <div class="aviso">MUESTRA · platos y precios de ejemplo. Aquí van los tuyos.</div>
-  <header>
-    <h1>Tu Restaurante</h1>
-    <p>Arma tu pedido y envíalo por WhatsApp</p>
-    <div class="chips"><span>🕒 Tu horario</span><span>📍 Tu dirección</span><span>🛵 Delivery y recojo</span></div>
-  </header>
+  <div class="aviso">MUESTRA · fotos, platos y precios de ejemplo. Aquí van los tuyos.</div>
+  <header><img src="img/portada.jpg" alt="" onerror="this.remove()"><div class="t"><h1>Tu Restaurante</h1><p>Sabor de casa. Pide en un minuto por WhatsApp.</p></div></header>
+  <div class="ficha"><div><b>🕒 Horario</b>el tuyo</div><div><b>📍 Dirección</b>la tuya</div><div><b>🛵 Entrega</b>delivery y recojo</div></div>
   <nav id="menu"></nav>
   <main id="carta"></main>
   <footer>Muestra hecha por FlexGo · flexgogroup.com</footer>
@@ -70,22 +80,22 @@
 </div></div>
 <script>
 const CARTA=[
- ["Platos de la casa",[["🍃","Juane de gallina","Arroz, gallina y huevo, en hoja de bijao",18],["🥓","Tacacho con cecina","Con chorizo y ensalada",22],["🐔","Pollo a la brasa (1/4)","Con papas y ensalada",17]]],
- ["Para compartir",[["🍗","Alitas (12 unidades)","Con papas y salsas",30],["🍟","Salchipapa grande","Para dos personas",16]]],
- ["Bebidas",[["🥤","Refresco de cocona (jarra)","1 litro",10],["🧃","Aguajina","Vaso grande",6]]]
+ ["Platos de la casa",[["juane","🍃","Juane de gallina","Arroz, gallina y huevo, en hoja de bijao",18,"De la casa"],["tacacho","🥓","Tacacho con cecina","Con chorizo y ensalada",22],["pollo","🐔","Pollo a la brasa (1/4)","Con papas y ensalada",17]]],
+ ["Para compartir",[["alitas","🍗","Alitas (12 unidades)","Con papas y salsas",30,"Para compartir"],["salchipapa","🍟","Salchipapa grande","Para dos personas",16]]],
+ ["Bebidas",[["cocona","🥤","Refresco de cocona (jarra)","1 litro",10],["aguajina","🧃","Aguajina","Vaso grande",6]]]
 ];
 const platos=[];const cant={};let modo="Delivery";
 const $=id=>document.getElementById(id);
 CARTA.forEach(([cat,items],i)=>{
   $("menu").insertAdjacentHTML("beforeend",`<a href="#c${i}">${cat}</a>`);
   let h=`<section id="c${i}"><h2>${cat}</h2>`;
-  items.forEach(([e,n,d,p])=>{const k=platos.push({n,p})-1;
-    h+=`<div class="plato"><div class="foto">${e}</div><div class="dato"><b>${n}</b><small>${d}</small><div class="precio">S/ ${p.toFixed(2)}</div></div><div class="mas"><button class="menos" data-k="${k}" data-v="-1" aria-label="Quitar ${n}">−</button><i id="q${k}">0</i><button data-k="${k}" data-v="1" aria-label="Agregar ${n}">+</button></div></div>`;});
+  items.forEach(([f,e,n,d,p,sello])=>{const k=platos.push({n,p})-1;
+    h+=`<div class="plato"><div class="foto">${e}<img src="img/${f}.jpg" alt="${n}" onerror="this.remove()"></div><div class="dato">${sello?`<span class="sello">★ ${sello}</span>`:""}<b>${n}</b><small>${d}</small><div class="pie"><div class="precio">S/ ${p.toFixed(2)}</div><div class="mas cero"><button class="menos" data-k="${k}" data-v="-1" aria-label="Quitar ${n}">−</button><i id="q${k}">0</i><button data-k="${k}" data-v="1" aria-label="Agregar ${n}">+</button></div></div></div></div>`;});
   $("carta").insertAdjacentHTML("beforeend",h+"</section>");
 });
 const total=()=>platos.reduce((s,x,k)=>s+(cant[k]||0)*x.p,0);
 function pintar(){
-  let u=0;platos.forEach((x,k)=>{$("q"+k).textContent=cant[k]||0;u+=cant[k]||0;});
+  let u=0;platos.forEach((x,k)=>{$("q"+k).textContent=cant[k]||0;$("q"+k).parentNode.classList.toggle("cero",!cant[k]);u+=cant[k]||0;});
   $("ver").disabled=!u;
   $("cuenta").textContent=u?`Ver pedido (${u})`:"Elige tus platos";
   $("suma").textContent=u?`S/ ${total().toFixed(2)}`:"";
@@ -105,6 +115,9 @@ document.addEventListener("click",e=>{
   /* En la muestra, WhatsApp deja elegir a quién enviar; en la página real va al número del restaurante. */
   if(b.id==="enviar")window.open("https://wa.me/?text="+encodeURIComponent(mensaje()),"_blank");
 });
+const chips=[...$("menu").children];
+function marcar(){let i=0;document.querySelectorAll("main section").forEach((x,k)=>{if(x.getBoundingClientRect().top<140)i=k;});chips.forEach((c,k)=>c.classList.toggle("si",k===i));}
+addEventListener("scroll",marcar,{passive:true});marcar();
 /* Solo para sacar las imágenes de la muestra: #pedido o #hoja */
 if(location.hash==="#pedido"||location.hash==="#hoja"){cant[0]=2;cant[1]=1;cant[5]=1;}
 pintar();
