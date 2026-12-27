@@ -94,21 +94,12 @@ for (const f of paginas()) {
   }
 }
 
-// Portada: círculo y tarjetas de «Ver todos los servicios»
+// Portada (rediseño del 27-dic): el catálogo lo dibuja js/portada-v5.js; cada servicio de la lista debe estar ahí.
 const portada = html['index.html'] || '';
-const [izq, der] = htmlEco(S);
-if (tramo(portada, '<ul class="eco-lista eco-izq">', '</ul>') !== izq || tramo(portada, '<ul class="eco-lista eco-der">', '</ul>') !== der) {
-  const hay = ['eco-izq', 'eco-der'].flatMap((l) => nombres(tramo(portada, `<ul class="eco-lista ${l}">`, '</ul>') || '', /<strong>(.*?)<\/strong>/g));
-  mal(`index.html: el círculo de servicios no coincide con la lista única${orden(hay, S.filter((x) => x.eco).map((x) => x.eco.nombre || x.nombre))}`);
-}
-const seccion = tramo(portada, 'id="servicios"', '</section>') || '';
-const tarjetas = [...seccion.matchAll(/data-servicio="([^"]+)"/g)].map((m) => m[1]);
-const esperadas = S.filter((x) => x.tarjeta).map((x) => x.id);
-const faltan = esperadas.filter((id) => !tarjetas.includes(id));
-const sobran = tarjetas.filter((id) => !esperadas.includes(id));
-if (faltan.length) mal(`index.html: en «Ver todos los servicios» faltan tarjetas: ${faltan.join(', ')}`);
-if (sobran.length) mal(`index.html: hay tarjetas que no están en la lista única: ${sobran.join(', ')}`);
-if (!faltan.length && !sobran.length && orden(tarjetas, esperadas)) mal(`index.html: las tarjetas de «Ver todos los servicios» no siguen el orden${orden(tarjetas, esperadas)}`);
+const catalogo = tramo(await leer('js/portada-v5.js'), 'const SERVICIOS = [', '\n  ];') || '';
+const tarjetas = [...catalogo.matchAll(/^\s*\['([a-z]+)',/gm)].map((m) => m[1]);
+const faltan = S.filter((x) => x.tarjeta && !tarjetas.includes(x.id)).map((x) => x.id);
+if (faltan.length) mal(`index.html: en el catálogo faltan tarjetas: ${faltan.join(', ')}`);
 
 // Página de aliados estratégicos (26-nov): debe existir y estar enlazada desde la portada.
 if (!html['aliados.html']) mal('Falta la página aliados.html («Sé nuestro aliado»)');

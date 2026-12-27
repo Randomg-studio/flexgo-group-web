@@ -1,0 +1,227 @@
+/* Ajustes sobre el diseño del prototipo: barra y pie de la web actual en claro, chat de Kivo y clases sin estilos en línea. */
+@font-face{font-family:"InterFG";font-weight:300 800;font-display:swap;src:url("../assets/fonts/Inter-var.woff2") format("woff2")}
+@font-face{font-family:"ManropeFG";font-weight:300 800;font-display:swap;src:url("../assets/fuentes/Manrope-var.ttf") format("truetype")}
+:root{--asset-avatar:url("../assets/imagenes/kivo.webp");--header-height:76px}
+body{font-family:"InterFG",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3,h4{font-family:"ManropeFG","InterFG",sans-serif}
+[hidden]{display:none!important}
+section[id]{scroll-margin-top:90px}
+#proceso,#kivo,#logrin,#motor-ia,#rubros,#todas-las-soluciones,#arma-tu-plan,#recursos,#nosotros,#preguntas,#contacto{padding:76px 0}
+.oculto{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.skip-link{position:fixed;left:16px;top:-90px;z-index:100;padding:10px 16px;background:#14c8ff;color:#07163b;border-radius:9px}
+.skip-link:focus{top:16px}
+
+/* ===== Barra blanca fija ===== */
+.barra,.barra[data-tema]{--b-fondo:#fff;--b-linea:#d7e3f4;--b-texto:#0a1f4d;--b-acento:#1246b8;--b-panel:#fff;--b-cta-texto:#fff;top:0;padding:0;background:#fffffff7;border-bottom:1px solid #d7e3f4;pointer-events:auto;z-index:1000;-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);font-family:"InterFG",sans-serif}
+.barra-in{width:min(1240px,100% - 40px);height:76px;padding:0;border:0;border-radius:0;background:none;box-shadow:none;-webkit-backdrop-filter:none;backdrop-filter:none}
+.barra-logo img{width:118px}
+.barra-nav{gap:19px;font-size:14px;font-weight:600}
+.barra-nav>a{font-weight:600}
+.barra .ms-boton{font-size:14px;font-weight:600}
+.barra-nav>a[aria-current]::after{display:none}
+.barra-cta{min-height:44px;border:0;background:#1246b8;color:#fff;box-shadow:0 8px 20px #1246b83d}
+.barra-cta:hover{background:#0e3a9b}
+.barra-cta svg{color:#fff}
+.barra-nav .barra-acceso{border:1.5px solid #c2d7f2;color:#0a1f4d;font-weight:700}
+.barra-nav .barra-acceso:hover,.acc[open]>.barra-acceso{color:#1246b8;background:#f5f9ff}
+.acc-panel{border:1px solid #c2d7f2;box-shadow:0 22px 54px #07163b29}
+.acc-item:hover,.acc-item:focus-visible{background:#edf5ff;color:#0a1f4d}
+.acc-titulo,.acc-item small{color:#455b82}
+.acc-ico{background:#07163b}
+.barra .ms-panel{background:#fff;border:1px solid #d7e3f4;box-shadow:0 22px 54px #07163b29;color:#0a1f4d}
+.barra .ms-item,.barra .ms-item strong,.barra .ms-todos{color:#0a1f4d}
+.barra .ms-item small,.barra .ms-grupo{color:#455b82}
+.barra .ms-item:hover,.barra .ms-item:focus-visible{background:#f5f9ff}
+.barra .ms-ico{background:#07163b;color:#14c8ff}
+.barra .ms-ico--logo{background:#07163b}
+.barra-menu{border-color:#c2d7f2!important;background:#fff!important}
+.barra-menu span{background:#0a1f4d!important}
+@media(min-width:901px){.barra .ms-panel{max-height:calc(100dvh - 100px);overflow:auto}}
+@media(max-width:1240px) and (min-width:901px){.barra-nav{gap:12px;font-size:13px}.barra-nav>a[href="#recursos"],.barra-nav>a[href="#proceso"]{display:none}.barra-acceso-txt{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}}
+@media(max-width:900px){.barra-in{width:calc(100% - 28px);height:66px;padding:0}.barra{padding:0}.barra-nav{top:66px;border-radius:0;border:0;border-bottom:1px solid #d7e3f4;max-height:calc(100dvh - 66px)}.barra-logo img{width:100px}:root{--header-height:66px}}
+
+/* ===== Portada ===== */
+.hero.fx-hero{background:#fff;margin-top:0}
+.hero.fx-hero::before{display:none}
+.fx-hero h1{color:#07163b}
+.fx-hero .hero-lead{color:#455b82}
+.hero-wa-chip{flex-wrap:wrap}
+.command-shell,.kivo-sim-box,.logrin-dashboard-white{min-width:0}
+.hero-grid>*,.split-2>*,.neural-grid>*,.builder-layout>*,.contact-grid>*{min-width:0}
+.cmd-logrin-card{display:block;background:#fff;border:1px solid #c2d7f2;border-radius:18px;padding:18px}
+.fx-ejemplo{margin-top:10px;font-size:11.5px;color:#455b82;text-align:center}
+.fx-fila{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:12px}
+.fx-t{font-size:15.5px;color:#0a1f4d}.fx-s{font-size:14px;color:#455b82}.fx-sinm{margin:0!important}
+.fx-pie{margin-top:12px;font-size:13px;font-weight:800;color:#1246b8;text-align:right}
+.h4{height:40%}.h5{height:50%}.h6{height:60%}.h7{height:70%}.h8{height:80%}.h9{height:90%}.h10{height:100%}
+.bars-chart .bar-rect{max-height:calc(100% - 22px)}
+.marquee-track{width:max-content}
+
+/* ===== Tarjetas que se vuelven blancas: también al tocar o con el teclado ===== */
+.navy-interactive-card:focus-visible{outline:3px solid #14c8ff;outline-offset:2px}
+.navy-interactive-card:focus,.navy-interactive-card:hover{background:#fff;color:#0a1f4d}
+.navy-interactive-card:focus h3,.navy-interactive-card:focus p,.navy-interactive-card:focus strong{color:#0a1f4d}
+.navy-interactive-card:focus .nic-extra,.navy-interactive-card:hover .nic-extra{max-height:150px;opacity:1;color:#1246b8;border-top-color:#d7e3f4}
+@media(hover:none){.navy-interactive-card .nic-extra{max-height:150px;opacity:1}}
+.fx-rubros{margin:14px 0;font-size:13.5px;font-weight:700}
+.fx-rubros a{display:inline-block;margin:4px 4px 0;padding:5px 12px;border-radius:999px;border:1px solid #c2d7f2;background:#f5f9ff;color:#1246b8}
+.sec-navy .fx-rubros a{background:#ffffff14;border-color:#14c8ff55;color:#e2eeff}
+.fx-rot{font-size:11.5px;font-weight:800;letter-spacing:.08em;text-transform:uppercase}
+.fx-simbody{min-height:290px}
+.fx-caja{background:#ffffff14;border:1px solid #14c8ff52;border-radius:16px;padding:18px;margin:22px 0;font-size:14px;color:#e2eeff}
+.fx-caja strong{color:#14c8ff}
+.fx-lgt{font-size:20px;margin-bottom:6px;color:#0a1f4d}
+
+/* ===== Motor de IA con el sistema neuronal ===== */
+.neural-stage{height:520px}
+.neural-stage .presencia{position:absolute;inset:0;margin:0;width:100%;height:100%;min-height:0;order:0}
+@media(max-width:850px){.neural-stage{height:380px}}
+
+.neural-cap-item span span{display:inline;margin:0}
+@media(min-width:981px){.fx-rs .rs-lista{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;max-width:none}}
+
+/* ===== Rubros, catálogo, ventana ===== */
+.fx-centro{text-align:center}.fx-centro .sec-sub{margin-inline:auto}
+.fx-rubro{display:grid;grid-template-columns:.7fr 1.3fr;gap:18px;align-items:stretch}
+.fx-rubro>img{width:100%;height:100%;max-height:340px;object-fit:cover;border-radius:18px}
+.rubro-box p{font-size:14.5px;color:#0a1f4d;margin-bottom:14px}
+.fx-cian{color:#14c8ff;font-weight:800}
+.fx-logo{display:block;width:40px;height:40px;object-fit:contain;padding:4px;border-radius:11px;background:#07163b;margin-bottom:10px}
+.fx-ir{font-size:12.5px;font-weight:700;color:#455b82}
+.v2-estado{font-style:normal}
+.fx-extra{margin-top:24px;text-align:center;font-size:14px;color:#455b82}.fx-extra a{font-weight:700;color:#1246b8;text-decoration:underline}
+.fx-claro a{color:#14c8ff}
+.modal-box{max-height:88dvh;overflow:auto}
+.fx-mtit{font-size:25px;margin:8px 0}
+.fx-resuelve{background:#edf5ff;border-left:4px solid #1246b8;border-radius:10px;padding:13px 16px;font-size:14px;margin:14px 0}
+.fx-caps{padding-left:18px;display:grid;gap:8px;font-size:14px;margin-bottom:16px}
+.fx-precio{background:#f5f9ff;border:1px solid #d7e3f4;border-radius:12px;padding:12px 16px;font-weight:800;color:#1246b8;margin-bottom:16px}
+.fx-arm{margin:16px 0;background:#f5f9ff;border:1px solid #c2d7f2;border-radius:14px;padding:14px;overflow-x:auto}
+.fx-arm table{width:100%;border-collapse:collapse;font-size:12.8px;margin-top:8px}
+.fx-arm th,.fx-arm td{text-align:left;padding:7px;border-bottom:1px solid #d7e3f4}
+
+/* ===== Arma tu plan ===== */
+.plan-card{font-family:inherit;cursor:pointer}
+.plan-card>span{display:block}.plan-card .rec-badge{display:inline-block}
+.plan-price small{font-size:12px}
+.fx-nota{margin-top:10px;font-size:12.5px;color:#455b82}
+.fx-rot2{font-size:12px;text-transform:uppercase;letter-spacing:.08em;color:#c2d4f0;font-weight:700}
+.fx-ahorro{color:#5eead4;font-weight:700}
+.fx-ancho{width:100%}
+.fx-mini{font-size:11.5px;color:#9fb7de;text-align:center;margin-top:10px}
+.fx-mini2{font-size:12px;color:#455b82;margin-top:10px}.fx-mini2 a{text-decoration:underline}
+.fx-sub{font-size:11.5px;color:#a8c0e6}
+.resource-card h3{font-size:18px;margin:12px 0 8px}.resource-card p{font-size:14px;color:#455b82}
+
+/* ===== Reseñas, alianza ===== */
+.fx-rs{padding:76px 0;background:#fff;color:#0a1f4d}
+.fx-rs .rs-in{max-width:1220px}
+.fx-rs .rs-titulo,.fx-rs .rs-lead{text-align:left;color:#0a1f4d;margin-inline:0}
+.fx-rs .rs-lead{color:#455b82}
+.fx-rs .rs-resena{background:#f5f9ff;border:1.5px solid #d7e3f4;color:#0a1f4d;box-shadow:none}
+.fx-rs .rs-producto{color:#1246b8}.fx-rs .rs-texto,.fx-rs .rs-autor{color:#0a1f4d}
+.fx-dejar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:24px;font-size:14px;font-weight:700}
+.fx-dejar a{padding:8px 14px;border-radius:999px;border:1.5px solid #c2d7f2;color:#1246b8}
+.fx-alianza{padding:0 0 76px}
+.fx-alianza h3{font-size:26px;margin-bottom:8px}.fx-alianza p{font-size:14.5px;color:#c6d8f3}.fx-max{max-width:560px}
+.fx-alianza .hero-cta-row{margin:0}
+.fx-h32{font-size:30px!important}
+.fx-datos{display:grid;gap:12px;margin:20px 0}
+.fx-datos>div{background:#fff;border:1px solid #c2d7f2;border-radius:14px;padding:14px}
+.fx-datos strong{display:block;font-size:13.5px;color:#1246b8}.fx-datos span{font-size:13.5px}
+.fx-datos .fx-verde{color:#0e9f6e}
+.faq-item summary{list-style:none;cursor:pointer}.faq-item summary::-webkit-details-marker{display:none}
+.faq-item[open] .faq-a{display:block}.faq-item[open] .faq-plus{transform:rotate(45deg)}
+.faq-a a{color:#1246b8;text-decoration:underline}
+
+/* ===== Comparación que ya estaba en la web ===== */
+.cpa{padding:70px 20px;background:#fff;color:#0a1f4d}
+
+/* chat (tomado de base.css) */
+.chat-launcher {
+  position: fixed; z-index: 35; right: max(22px,env(safe-area-inset-right)); bottom: max(22px,env(safe-area-inset-bottom));
+  display: grid; place-items: center; width: 65px; height: 65px; padding: 4px; border: 1px solid #67e8ff; border-radius: 50%;
+  background: radial-gradient(circle,#0c2a4b 39%,#05a8e5 100%); box-shadow: 0 0 25px #1bbff28c, 0 10px 28px #010c24b8;
+  transition: box-shadow .22s ease, transform .22s ease;
+}
+.chat-launcher:hover { transform: translateY(-3px); box-shadow: 0 0 33px #2dc8ffc9,0 10px 28px #010c24b8; }
+.chat-avatar { display: inline-block; flex: none; width: 100%; height: 100%; border-radius: 50%; background: #123456 var(--asset-avatar) center / cover; }
+.kivo-chat {
+  position: fixed; z-index: 39; right: max(22px,env(safe-area-inset-right)); bottom: max(100px,calc(env(safe-area-inset-bottom) + 88px));
+  width: min(380px,calc(100vw - 40px)); max-height: min(610px,calc(100dvh - 118px)); overflow: hidden;
+  display: flex; flex-direction: column; border: 1px solid #7bd3ffde; border-radius: 25px;
+  background: linear-gradient(160deg,#a1cdebea,#d8f0fff5 80%); color: #092740;
+  box-shadow: 0 20px 65px #0006, inset 0 1px 2px #fff8, 0 0 35px #44c5ff31;
+  -webkit-backdrop-filter: blur(24px) saturate(150%); backdrop-filter: blur(24px) saturate(150%);
+  animation: chat-enter .24s ease both;
+}
+@keyframes chat-enter { from { opacity: 0; transform: translateY(8px) scale(.98); } to { opacity: 1; transform: translateY(0) scale(1); } }
+.chat-header { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 11px; padding: 13px 15px; border-radius: 0 0 17px 17px; background: linear-gradient(140deg,#13304f,#255e91); color: #f5fbff; box-shadow: 0 3px 15px #2777a94d, inset 0 1px 2px #b4e2ff6e; }
+.chat-header .chat-avatar { width: 49px; height: 49px; }
+.chat-header h2 { font-size: clamp(16px, 4.5vw, 23px); letter-spacing: -.035em; }
+.chat-header p { color: #c7e1f7; font-size: 12px; }
+.chat-close { font-size: 22px; }
+.chat-content { min-height: 0; overflow: auto; padding: 13px; scrollbar-width: thin; scrollbar-color: #6ba0c3 #d7eaf7; overscroll-behavior: contain; }
+.chat-log { display: flex; flex-direction: column; gap: 8px; margin-bottom: 11px; }
+.chat-message { border-radius: 14px 14px 14px 5px; max-width: 91%; align-self: flex-start; padding: 10px 12px; background: #eff9ffcf; color: #0b2a44; font-size: 13px; line-height: 1.45; overflow-wrap: anywhere; }
+.chat-message--sent { align-self: flex-end; background: #15466d; color: #f5fbff; border-radius: 14px 14px 5px 14px; }
+.chat-message a { display: inline-block; margin-top: 6px; color: #124d7b; font-weight: 750; text-decoration: underline; }
+.chat-choices { display: grid; gap: 6px; }
+.chat-choices button { display: flex; justify-content: space-between; align-items: center; gap: 11px; padding: 7px 13px; min-height: 37px; border: 1px solid #fff7; border-radius: 24px; background: #f3fbffb3; color: #0d2c45; font-size: 13px; text-align: left; }
+.chat-choices button:hover { background: #fff; }
+.chat-choices button span { color: #085988; }
+.chat-form { display: flex; gap: 7px; padding: 6px; margin: 0 13px; border-radius: 25px; background: #f6fcff; }
+.chat-form input { min-width: 0; width: 100%; padding: 8px 11px; background: #e9f3fc; color: #092740; border: 0; border-radius: 20px; font-size: 16px; }
+.chat-form input::placeholder { color: #426c8f; font-size: 13px; }
+.chat-form .chat-send { flex: none; background: #11d8f5; color: #092740; font-size: 17px; }
+.kivo-chat :focus-visible { outline-color: #0a5685; outline-offset: 2px; }
+.chat-header :focus-visible { outline-color: #d1f8ff; }
+.chat-note { margin: 6px 15px 12px; color: #294e6c; font-size: 11px; line-height: 1.4; }
+.chat-note a { font-weight: 700; text-decoration: underline; }
+
+@keyframes chat-enter{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@media(max-width:620px){.chat-launcher{right:14px;bottom:14px}.kivo-chat{right:14px;bottom:80px;width:min(365px,calc(100vw - 28px));max-height:min(600px,calc(100dvh - 101px))}}
+.chat-launcher { position: fixed; }
+.chat-pulso { position: absolute; inset: -5px; border-radius: 50%; border: 2px solid #67e8ff; opacity: 0; animation: pulso 3.4s ease-out infinite; pointer-events: none; }
+.kivo-chat { bottom: max(22px, env(safe-area-inset-bottom)); width: min(340px, calc(100vw - 32px)); height: min(470px, calc(100dvh - 44px)); max-height: none; transform-origin: 100% 100%; animation: chat-abre .34s var(--ease) both; }
+@keyframes chat-abre { from { opacity: 0; transform: translateY(14px) scale(.9); } }
+.chat-log p { align-self: flex-start; max-width: 91%; margin: 0; padding: 10px 12px; border-radius: 14px 14px 14px 5px; background: #eff9ffcf; color: #0b2a44; font-size: 14px; line-height: 1.45; white-space: pre-line; overflow-wrap: anywhere; }
+.chat-log p.yo { align-self: flex-end; background: #15466d; color: #f5fbff; border-radius: 14px 14px 5px 14px; }
+.chat-log p.escribe { color: #3c6384; font-style: italic; }
+.chat-log p a { color: #124d7b; font-weight: 750; text-decoration: underline; }
+.chat-log .autor { display: block; font-size: 11px; color: #2a6a99; }
+.chat-content { flex: 1; }
+.chat-rapidas { display: flex; gap: 6px; overflow-x: auto; padding: 4px 13px 9px; scrollbar-width: none; }
+.chat-rapidas button { flex: none; min-height: 34px; padding: 6px 13px; border: 1px solid #fff9; border-radius: 24px; background: #f3fbffb3; color: #0d2c45; font-size: 13px; }
+.chat-rapidas button:hover { background: #fff; }
+@keyframes pulso{0%{transform:scale(1);opacity:.7}70%,100%{transform:scale(1.35);opacity:0}}
+@media(max-width:620px){.kivo-chat{right:0;bottom:0;width:100vw;height:100dvh;max-height:100dvh;border-radius:0}}
+/* ===== Botón «Hablar con Kivo» y voz ===== */
+.chat-launcher{display:flex;align-items:center;gap:9px;width:auto;height:54px;padding:0 20px 0 7px;border-radius:999px;background:#07163b;color:#fff;font:700 14px/1 "InterFG",sans-serif;cursor:pointer;z-index:900;box-shadow:0 10px 28px #07163b55}
+.chat-launcher .chat-avatar{width:40px;height:40px}
+.kivo-chat{z-index:1100;font-family:"InterFG",sans-serif}
+.kivo-chat h2,.kivo-chat p{margin:0}
+.kivo-chat button{cursor:pointer}
+.kivo-chat .chat-send,.kivo-chat .chat-close{display:grid;place-items:center;width:38px;height:38px;border-radius:50%}
+.voz-boton{z-index:890}
+@media(max-width:620px){.chat-launcher{height:52px;padding-right:14px;font-size:13px}}
+@media(max-width:850px){.voz-boton{top:auto;right:auto;left:14px;bottom:20px;width:42px;height:42px}}
+
+/* ===== Celular ===== */
+@media(max-width:980px){
+  .hero-grid,.split-2,.neural-grid,.builder-layout,.contact-grid,.fx-rubro{grid-template-columns:1fr!important}
+  .summary-box{position:static}
+  .cards-3,.cards-4{grid-template-columns:1fr 1fr}
+  .catalog-grid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:620px){
+  .container{padding:0 18px}
+  .cards-3,.cards-4,.catalog-grid,.neural-caps,.form-row-2,.rubro-cards{grid-template-columns:1fr!important}
+  #proceso,#kivo,#logrin,#motor-ia,#rubros,#todas-las-soluciones,#arma-tu-plan,#recursos,#nosotros,#preguntas,#contacto{padding:54px 0}
+  .logrin-dashboard-white{padding:16px}
+  .mini-kpi-grid{gap:6px}.mini-kpi strong{font-size:14px;overflow-wrap:anywhere}
+  .hero{padding-top:34px}
+  .ally-main{padding:22px}
+  .fx-rubro>img{max-height:200px}
+  .kivo-sim-box,.command-shell{padding:12px}
+}

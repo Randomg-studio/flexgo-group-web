@@ -79,10 +79,17 @@
     else { if (cuadro) cancelAnimationFrame(cuadro); cuadro = 0; last = 0; }
   }
   function rotular() {
+    if (!btn) return;
+    if (!btn) return;
+    if (!btn) return;
+    if (!btn) return;
+    if (!btn) return;
+    if (!btn) return;
+    if (!btn) return;
     btn.textContent = paused ? '▶' : 'Ⅱ';
     btn.setAttribute('aria-label', paused ? 'Reanudar la animación' : 'Pausar la animación');
   }
-  btn.addEventListener('click', () => { paused = !paused; rotular(); seguir(); });
+  btn?.addEventListener('click', () => { paused = !paused; rotular(); seguir(); });
   document.addEventListener('visibilitychange', seguir);
   if ('IntersectionObserver' in window) new IntersectionObserver(([e]) => { visible = e.isIntersecting; seguir(); }).observe(c);
   if ('ResizeObserver' in window) new ResizeObserver(() => { if (!cuadro) dibujar(); }).observe(c);

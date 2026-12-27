@@ -20,6 +20,10 @@ const schema = JSON.stringify({
 
 const archivo = new URL('index.html', raiz);
 let s = readFileSync(archivo, 'utf8');
+if (!s.includes('<!--faq:inicio-->')) {
+  console.log('La portada lleva sus preguntas escritas en index.html (sección «preguntas»): cámbialas ahí. No se tocó nada.');
+  process.exit(0);
+}
 const poner = (texto, ini, fin, nuevo) => {
   const a = texto.indexOf(ini), b = texto.indexOf(fin);
   if (a < 0 || b < a) throw new Error(`No encontré las marcas ${ini}`);
