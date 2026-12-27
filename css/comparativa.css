@@ -1,0 +1,26 @@
+/* Portada: comparación «agencia de publicidad / FlexGo» (sin nombres de terceros) */
+.cpa{width:min(1100px,100% - 32px);margin:72px auto 0;padding:clamp(28px,4vw,52px) clamp(16px,3.5vw,44px);border-radius:28px;background:#f7f9ff;color:#0b1740}
+.cpa h2{margin:0 auto;max-width:21em;font-size:clamp(26px,3.4vw,40px);line-height:1.15;letter-spacing:-.025em;text-align:center;text-wrap:balance;color:#0b1740}
+.cpa-sub{max-width:620px;margin:14px auto 30px;text-align:center;line-height:1.6;color:#475579}
+.cpa table{width:100%;border-collapse:separate;border-spacing:0;font-size:15.5px;line-height:1.5}
+.cpa th,.cpa td{padding:15px 16px;text-align:left;vertical-align:top;border-bottom:1px solid #dbe1f3}
+.cpa thead th{font-size:14px;color:#55628a;border-bottom:2px solid #dbe1f3}
+.cpa thead th.fg,.cpa td.fg{background:#e8f0ff}
+.cpa thead th.fg{color:#0b47c2;border-radius:16px 16px 0 0}
+.cpa tbody th{width:24%;font-weight:700}
+.cpa td{width:38%;color:#55628a}
+.cpa td.fg{color:#0b1740;font-weight:500}
+.cpa tbody tr:last-child>*{border-bottom:0}
+.cpa tbody tr:last-child td.fg{border-radius:0 0 16px 16px}
+.cpa-nota{margin:20px auto 0;max-width:640px;text-align:center;font-size:13.5px;color:#66739a}
+.cpa-cta{display:flex;justify-content:center;margin-top:22px}
+.cpa-cta a{display:inline-flex;align-items:center;min-height:48px;padding:0 26px;border-radius:999px;background:#0b47c2;color:#fff;font-weight:600;text-decoration:none}
+@media(max-width:700px){
+  .cpa table,.cpa tbody,.cpa tr,.cpa th,.cpa td{display:block;width:auto}
+  .cpa thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+  .cpa tr{margin-bottom:14px;border:1px solid #dbe1f3;border-radius:18px;overflow:hidden;background:#fff}
+  .cpa tbody th{width:auto;font-size:16px}
+  .cpa td{width:auto;border-bottom:0}
+  .cpa td::before{content:attr(data-quien);display:block;font-size:12px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:#66739a;margin-bottom:3px}
+  .cpa td.fg,.cpa tbody tr:last-child td.fg{border-radius:0}
+}
