@@ -24,30 +24,103 @@
   const cinta = $('#cinta');
   if (cinta) [...cinta.children].forEach((n) => { const c = n.cloneNode(true); c.setAttribute('aria-hidden', 'true'); cinta.append(c); });
 
-  /* Simulador de Kivo */
+  /* Chats de Kivo en vivo: escribe, responde, cierra y pasa al siguiente rubro (ejemplos ficticios) */
+  const quieto = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const ORDEN = ['restaurantes', 'hoteles', 'consultorios'];
   const SIM = {
     restaurantes: { av: 'R', t: 'Pollería de ejemplo · Kivo', s: 'ARM 95 · Pedido listo', n: 'Tu equipo lo confirma', m: [
       ['in', 'Hola, ¿hacen delivery? Quiero 2 cuartos de pollo y una parrilla familiar.', '19:42'],
       ['out', '¡Hola! Sí hacemos delivery. Anoto 2 cuartos y 1 parrilla familiar. ¿Me indicas tu dirección y cómo pagas?', '19:42'],
-      ['in', 'Jr. Recreo 245, a nombre de Rosa. Pago con Yape.', '19:43']] },
+      ['in', 'Jr. Recreo 245, a nombre de Rosa. Pago con Yape.', '19:43'],
+      ['out', 'Gracias, Rosa. ¿Te sumo una chicha para acompañar?', '19:43'],
+      ['in', 'Sí, una jarra.', '19:44'],
+      ['out', 'Listo. Anoté tu pedido y aviso al equipo para que te confirme el total.', '19:44'],
+      ['fin', '✅ Pedido anotado · tu equipo lo confirma']] },
     hoteles: { av: 'H', t: 'Hospedaje de ejemplo · Kivo', s: 'ARM 93 · Quiere reservar', n: 'Recepción confirma', m: [
       ['in', 'Buenas noches, ¿tienen habitación matrimonial del 14 al 16?', '23:18'],
       ['out', '¡Buenas noches! Anoto tu solicitud para esas fechas. ¿A nombre de quién la registro y cuántas personas serán?', '23:18'],
-      ['in', 'Luis, somos dos. Llegamos el viernes a las 2 p. m.', '23:19']] },
+      ['in', 'Luis, somos dos. Llegamos el viernes a las 2 p. m.', '23:19'],
+      ['out', 'Perfecto, Luis. ¿Algún pedido especial para su llegada?', '23:19'],
+      ['in', 'Si se puede, lejos de la calle.', '23:20'],
+      ['out', 'Anotado. Recepción te confirma la disponibilidad y el precio.', '23:20'],
+      ['fin', '✅ Reserva solicitada · recepción confirma']] },
     consultorios: { av: 'C', t: 'Consultorio de ejemplo · Kivo', s: 'ARM 96 · Quiere cita', n: 'Cita en la agenda (Pro y Ultra)', m: [
       ['in', 'Hola, quiero una limpieza dental mañana en la tarde.', '11:05'],
       ['out', '¡Hola! Mañana por la tarde hay 3:30 p. m. y 5:00 p. m. ¿Cuál prefieres?', '11:05'],
-      ['in', 'A las 5:00 p. m., soy Ana.', '11:06']] },
+      ['in', 'A las 5:00 p. m., soy Ana.', '11:06'],
+      ['out', 'Listo, Ana. Te dejo anotada a las 5:00 p. m.', '11:06'],
+      ['in', '¡Gracias!', '11:06'],
+      ['fin', '✅ Cita anotada · el consultorio recibe el aviso']] },
   };
-  const simular = (k) => {
-    const d = SIM[k];
-    if (!d || !$('#simMsgs')) return;
-    $('#simAv').textContent = d.av; $('#simTitle').textContent = d.t; $('#simScore').textContent = d.s; $('#simNote').textContent = d.n;
-    $('#simMsgs').replaceChildren(...d.m.map(([q, t, h]) => el('div', 'wa-msg ' + q,
-      (q === 'out' ? '<span class="wa-tag">✦ Kivo</span><br>' : '') + t + '<div class="wa-meta">' + h + (q === 'out' ? ' <span class="wa-check">✓✓</span>' : '') + '</div>')));
+  const burbuja = ([q, t, h]) => q === 'fin' ? el('div', 'wa-fin', t) : el('div', 'wa-msg ' + q,
+    (q === 'out' ? '<span class="wa-tag">✦ Kivo</span><br>' : '') + t + '<div class="wa-meta">' + h + (q === 'out' ? ' <span class="wa-check">✓✓</span>' : '') + '</div>');
+  // Avisa cuando algo entra o sale de la pantalla: solo se mueve lo que se está mirando
+  const alVer = (nodo, fn) => {
+    if (!('IntersectionObserver' in window)) { fn(true); return; }
+    new IntersectionObserver((e) => fn(e[e.length - 1].isIntersecting), { threshold: 0.05 }).observe(nodo);
   };
-  $$('[data-sim]').forEach((b) => b.addEventListener('click', () => { marcar($$('[data-sim]'), b); simular(b.dataset.sim); }));
-  simular('restaurantes');
+  const chat = (tel, inicio, alCambiar) => {
+    const caja = $('.wa-body', tel), titulo = $('.wa-user strong', tel), av = $('.wa-avatar', tel),
+      estado = $('.wa-user span', tel), nota = $$('.wa-arm-strip span', tel);
+    let reloj, visible = false;
+    const espera = (f, ms) => { reloj = setTimeout(() => { if (visible && !document.hidden) f(); else espera(f, 500); }, ms); };
+    const abajo = () => { caja.scrollTop = caja.scrollHeight; };
+    const mostrar = (k) => {
+      clearTimeout(reloj);
+      const d = SIM[k];
+      av.textContent = d.av; titulo.textContent = d.t; nota[0].textContent = d.s; nota[1].textContent = d.n;
+      estado.textContent = '● en línea'; caja.replaceChildren();
+      if (alCambiar) alCambiar(k);
+      if (quieto) { caja.replaceChildren(...d.m.map(burbuja)); return; }
+      const paso = (i) => {
+        if (i >= d.m.length) { espera(() => mostrar(ORDEN[(ORDEN.indexOf(k) + 1) % ORDEN.length]), 3200); return; }
+        const m = d.m[i];
+        if (m[0] === 'out') {
+          estado.textContent = '● escribiendo…';
+          const p = el('div', 'wa-msg out wa-puntos', '<i></i><i></i><i></i>');
+          caja.append(p); abajo();
+          espera(() => { p.remove(); estado.textContent = '● en línea'; caja.append(burbuja(m)); abajo(); paso(i + 1); }, 1200);
+        } else espera(() => { caja.append(burbuja(m)); abajo(); paso(i + 1); }, m[0] === 'fin' ? 500 : 900);
+      };
+      paso(0);
+    };
+    alVer(tel, (v) => { visible = v; });
+    mostrar(inicio);
+    return mostrar;
+  };
+  const telHero = $('.command-shell .wa-phone');
+  if (telHero) chat(telHero, 'restaurantes');
+  if ($('#simMsgs')) {
+    const verSim = chat($('.kivo-sim-box .wa-phone'), 'hoteles', (k) => marcar($$('[data-sim]'), $('[data-sim="' + k + '"]')));
+    $$('[data-sim]').forEach((b) => b.addEventListener('click', () => verSim(b.dataset.sim)));
+  }
+
+  /* Gráficos que crecen y siguen moviéndose mientras se miran (datos de ejemplo) */
+  const altura = (bar, v) => { bar.className = 'bar-rect h' + v; };
+  const ACTIVIDAD = ['Venta registrada · Chicha: stock 24 → 23', 'Pago con Yape anotado en caja', 'Venta registrada · Pollo: stock 18 → 16',
+    'Aviso: arroz llegó al stock mínimo', 'Compra anotada · Gaseosa: stock 6 → 30', 'Pedido entregado'];
+  const vivo = (grafico, linea) => {
+    let visible = false, paso = 0;
+    const barras = () => $$('.bar-rect', grafico);
+    const crecer = () => {
+      barras().forEach((b) => { b.dataset.meta = b.dataset.meta || b.className.match(/h(\d+)/)[1]; });
+      if (quieto) return;
+      barras().forEach((b) => altura(b, 1));
+      void grafico.offsetHeight;
+      if (visible) setTimeout(() => barras().forEach((b) => altura(b, b.dataset.meta)), 80);
+    };
+    crecer();
+    alVer(grafico, (v) => { if (v === visible) return; visible = v; if (v) crecer(); });
+    if (!quieto) setInterval(() => {
+      if (!visible || document.hidden) return;
+      const l = barras(); if (!l.length) return;
+      const b = l[Math.floor(Math.random() * l.length)];
+      altura(b, Math.max(3, Math.min(10, Number(b.dataset.meta) + Math.floor(Math.random() * 5) - 2)));
+      linea.textContent = '● ' + ACTIVIDAD[paso++ % ACTIVIDAD.length] + ' (ejemplo)';
+    }, 1500);
+    return crecer;
+  };
+  const lineaViva = (despues) => { const l = el('div', 'fx-actividad', '● Actividad de ejemplo'); despues.after(l); return l; };
 
   /* Panel de Logrin */
   const LG = {
@@ -67,6 +140,14 @@
   };
   $$('[data-lg]').forEach((b) => b.addEventListener('click', () => { marcar($$('[data-lg]'), b); logrin(b.dataset.lg); }));
   logrin('ventas');
+
+  const graficoLg = $('#lgChart');
+  if (graficoLg) {
+    const moverLg = vivo(graficoLg, lineaViva(graficoLg));
+    $$('[data-lg]').forEach((b) => b.addEventListener('click', moverLg));
+  }
+  const graficoHero = $('.cmd-logrin-card .bars-chart');
+  if (graficoHero) vivo(graficoHero, lineaViva(graficoHero));
 
   /* Rubros */
   $$('[data-rubro]').forEach((b) => b.addEventListener('click', () => {

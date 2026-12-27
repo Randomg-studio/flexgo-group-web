@@ -53,7 +53,7 @@ section[id]{scroll-margin-top:90px}
 .fx-fila{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:12px}
 .fx-t{font-size:15.5px;color:#0a1f4d}.fx-s{font-size:14px;color:#455b82}.fx-sinm{margin:0!important}
 .fx-pie{margin-top:12px;font-size:13px;font-weight:800;color:#1246b8;text-align:right}
-.h4{height:40%}.h5{height:50%}.h6{height:60%}.h7{height:70%}.h8{height:80%}.h9{height:90%}.h10{height:100%}
+.h1{height:8%}.h2{height:20%}.h3{height:30%}.h4{height:40%}.h5{height:50%}.h6{height:60%}.h7{height:70%}.h8{height:80%}.h9{height:90%}.h10{height:100%}
 .bars-chart .bar-rect{max-height:calc(100% - 22px)}
 .marquee-track{width:max-content}
 
@@ -68,6 +68,17 @@ section[id]{scroll-margin-top:90px}
 .sec-navy .fx-rubros a{background:#ffffff14;border-color:#14c8ff55;color:#e2eeff}
 .fx-rot{font-size:11.5px;font-weight:800;letter-spacing:.08em;text-transform:uppercase}
 .fx-simbody{min-height:290px}
+.command-shell .wa-body,.wa-body.fx-simbody{height:330px;min-height:0;overflow:hidden}
+.wa-body>*{flex-shrink:0;animation:fx-entra .35s ease both}
+.wa-puntos{display:flex;gap:5px;align-items:center;padding:14px}
+.wa-puntos i{width:8px;height:8px;border-radius:50%;background:#54706b;animation:fx-punto 1.1s infinite}
+.wa-puntos i:nth-child(2){animation-delay:.18s}.wa-puntos i:nth-child(3){animation-delay:.36s}
+.wa-fin{align-self:center;background:#075e54;color:#fff;font-size:12.5px;font-weight:800;padding:8px 14px;border-radius:999px;text-align:center}
+.bars-chart .bar-rect{transition:height 1s cubic-bezier(.2,.8,.2,1)}
+.fx-actividad{margin-top:10px;font-size:12.5px;font-weight:700;color:#0b6b45;background:#e8f8f0;border-radius:10px;padding:8px 12px;min-height:34px}
+@keyframes fx-punto{0%,60%,100%{transform:translateY(0);opacity:.45}30%{transform:translateY(-6px);opacity:1}}
+@keyframes fx-entra{from{opacity:0;transform:translateY(8px)}}
+@media(prefers-reduced-motion:reduce){.command-shell .wa-body,.wa-body.fx-simbody{height:auto}.wa-body>*{animation:none}}
 .fx-caja{background:#ffffff14;border:1px solid #14c8ff52;border-radius:16px;padding:18px;margin:22px 0;font-size:14px;color:#e2eeff}
 .fx-caja strong{color:#14c8ff}
 .fx-lgt{font-size:20px;margin-bottom:6px;color:#0a1f4d}
@@ -225,3 +236,6 @@ section[id]{scroll-margin-top:90px}
   .fx-rubro>img{max-height:200px}
   .kivo-sim-box,.command-shell{padding:12px}
 }
+
+.fx-cursos-cta{justify-content:center;margin-bottom:0}
+#cursos+#recursos{border-top:1px solid #d7e3f4}
