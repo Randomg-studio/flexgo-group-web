@@ -160,7 +160,7 @@
   const SERVICIOS = [
     ['kivo', 'ia', 'Atención con IA', 'Kivo Agentes (ARM)', 'Atiende 24/7 en WhatsApp, web y redes, toma pedidos y citas y califica de 0 a 100.', 'Desde S/ 79 al mes', 'kivo.html', 'kivo.webp', 'Respuestas que llegan tarde, ventas que se pierden y no saber a quién atender primero.', ['Responde con la información real de tu negocio; si no sabe algo, te avisa.', 'Califica cada interesado de 0 a 100 (ARM).', 'Toma pedidos, y en Pro y Ultra agenda citas.', 'Entiende fotos y audios de WhatsApp en Pro y Ultra.', 'Puedes pausarlo y tomar tú el chat.', 'WhatsApp incluido; Instagram o Facebook con Red extra (S/ 49).']],
     ['logrin', 'gestion', 'Gestión y ventas', 'Logrin Negocio', 'Ventas, caja, inventario, clientes, finanzas y metas en la nube.', 'Desde S/ 99 al mes (con IGV)', 'https://logrin.flexgogroup.com/', 'logrin.webp', 'Cuadernos perdidos, caja que no cuadra y productos que se acaban sin avisar.', ['Ventas desde el celular o la computadora, con caja por turnos.', 'Inventario con aviso al llegar al mínimo.', 'Clientes, compras y gastos.', 'Usuarios y permisos para tu equipo.', 'Planes propios para restaurantes, alojamientos y colegios.']],
-    ['webs', 'digital', 'Presencia digital', 'Páginas web y landing pages', 'Webs rápidas, que se ven bien en el celular y están listas para Google.', 'S/ 350 · S/ 850 · desde S/ 1.500', 'paginas-web.html', '', 'No tener un sitio propio donde te encuentren y te escriban.', ['Landing S/ 350: una página de unas 5 secciones, en 7 días hábiles.', 'Pro S/ 850: varias páginas, con catálogo o galería.', 'Ultra desde S/ 1.500: a medida y conectada con tus sistemas.', 'Dominio y hosting aparte: S/ 250 al año con nombre propio.', 'Mantenimiento opcional: S/ 39 al mes.']],
+    ['webs', 'digital', 'Presencia digital', 'Páginas web y landing pages', 'Webs rápidas, que se ven bien en el celular y están listas para Google.', 'S/ 600 · S/ 1.100 · desde S/ 1.800', 'paginas-web.html', '', 'No tener un sitio propio donde te encuentren y te escriban.', ['Landing S/ 600: una página de unas 5 secciones, en 7 días hábiles.', 'Pro S/ 1.100: varias páginas, con catálogo o galería.', 'Ultra desde S/ 1.800: a medida y conectada con tus sistemas.', 'Dominio y alojamiento del primer año incluidos; después, S/ 250 al año.', 'Mantenimiento opcional: S/ 39 al mes.']],
     ['mercadito', 'gestion', 'Tienda digital', 'WOW Market', 'Tu tienda en línea con enlace propio para compartir.', 'Abrir tienda es gratis por lanzamiento', 'wow-market.html', 'wow-market.png', 'Mostrar tu catálogo y recibir pedidos sin pagar una web a medida.', ['Portada con descripción, productos, QR y enlace.', 'Para tu biografía de redes y WhatsApp.', 'El pago y la entrega se coordinan con tu cliente.']],
     ['creago', 'ia', 'Contenido', 'CreaGo', 'Planifica tu mes y crea imágenes y textos con la voz de tu marca.', 'Empieza gratis: 6 imágenes y 30 textos', 'creago.html', 'creago.webp', 'No saber qué publicar y que las redes queden abandonadas.', ['Planificación de contenido.', 'Textos e imágenes con la voz de tu marca.', 'Puedes subir tu propio diseño.']],
     ['elio', 'ia', 'IA personal', 'Elio', 'Para estudiar, investigar y trabajar, con citas y tu biblioteca.', 'Gratis · Plus S/ 56.99 · Pro S/ 99.99 · Ultra S/ 159.99', 'elio.html', 'elio.webp', 'Tareas que toman horas: investigar, redactar y ordenar información.', ['4 niveles y modo Automático.', 'Citas en APA 7, Vancouver e ISO 690.', 'Mi Biblioteca y Mi día.', 'Crea imágenes a partir de tu descripción.']],
@@ -220,7 +220,7 @@
   const soles = (n) => 'S/ ' + n.toLocaleString('en-US');
   const PL = [['none', 'Sin Logrin', 0, 'Solo Kivo o web'], ['esencial', 'Esencial', 99, '10 usuarios · Kivo 300 respuestas'], ['intermedio', 'Intermedio', 159, '30 usuarios · Kivo 400', 1], ['pro', 'Pro', 249, '50 usuarios · metas y finanzas'], ['ultra', 'Ultra', 312, '80 usuarios · marketing y cobros']];
   const PK = [['none', 'Sin Kivo', 0, 'Solo gestión o web', 0, 0], ['start', 'Start', 79, '500 respuestas · calificación 0 a 100', 0, 69], ['pro', 'Pro', 149, '750 respuestas · citas y seguimiento', 1, 129], ['ultra', 'Ultra', 299, '1,000 respuestas · cierre y 1 red extra', 0, 269]];
-  const PW = [['none', 'Sin página web', 0, 'Ya tengo web'], ['landing', 'Landing', 350, 'Una página · 7 días hábiles'], ['webpro', 'Web Pro', 850, 'Varias páginas y catálogo', 1], ['webultra', 'Web Ultra', 1500, 'A medida · se cotiza', 0, 0, 'desde ']];
+  const PW = [['none', 'Sin página web', 0, 'Ya tengo web'], ['landing', 'Landing', 600, 'Una página · 7 días hábiles'], ['webpro', 'Web Pro', 1100, 'Varias páginas y catálogo', 1], ['webultra', 'Web Ultra', 1800, 'A medida · se cotiza', 0, 0, 'desde ']];
   const sel = { l: 'intermedio', k: 'pro', w: 'none' };
   const pintar = (cont, lista, clave, mensual) => {
     const caja = $(cont);
@@ -246,7 +246,6 @@
     if (k[2]) { const junto = l[2] > 0; const p = junto ? k[5] : k[2]; if (junto) ahorro += k[2] - k[5]; mes += p; fila('Kivo ' + k[1], soles(p) + '/mes', junto ? 'Precio combinado con Logrin (solo: ' + soles(k[2]) + ')' : ''); }
     if ($('#chkRed')?.checked && k[2]) { if (k[0] === 'ultra') fila('Red extra', 'Incluida'); else { mes += 49; fila('Red extra', soles(49) + '/mes'); } }
     if (w[2]) { unico += w[2]; fila(w[1], (w[6] || '') + soles(w[2]), 'Pago único'); }
-    if ($('#chkDom')?.checked && !apagado('webs')) { anual += 250; fila('Dominio y hosting', soles(250) + '/año'); }
     if ($('#chkMant')?.checked && !apagado('webs')) { mes += 39; fila('Mantenimiento web', soles(39) + '/mes'); }
     $('#sumItems').innerHTML = filas.join('') || '<div class="fx-sub">Elige al menos una solución.</div>';
     $('#sumMes').textContent = soles(mes) + ' / mes';
@@ -254,7 +253,7 @@
     $('#sumAhorro').textContent = ahorro ? '✦ Ahorras ' + soles(ahorro) + ' cada mes por contratar los dos' : '';
     $('#sumWa').href = wa('Hola FlexGo Group, armé mi plan en la web:\n• ' + texto.join('\n• ') + '\nTotal al mes: ' + soles(mes) + '.');
   };
-  if ($('#opLogrin')) { ['#chkRed', '#chkDom', '#chkMant'].forEach((s) => $(s).addEventListener('change', armar)); armar(); }
+  if ($('#opLogrin')) { ['#chkRed', '#chkMant'].forEach((s) => $(s).addEventListener('change', armar)); armar(); }
 
   /* Preguntas por pestañas */
   $$('[data-faq]').forEach((b) => b.addEventListener('click', () => {

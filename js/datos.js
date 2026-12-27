@@ -106,12 +106,12 @@ window.FLEXGO_FAQ = [
   },
   {
     p: '¿Hacen páginas web o soluciones a medida?',
-    r: 'Sí. Hacemos webs en tres planes: landing para negocio pequeño a S/ 350, web Pro a S/ 850 y web Ultra para empresas desde S/ 1.500. El dominio y el hosting van aparte: con tu nombre (.com o .pe), S/ 250 al año; una dirección gratuita (termina en github.io) no cuesta nada; y el mantenimiento opcional cuesta S/ 39 al mes. Mira los detalles en https://flexgogroup.com/paginas-web.html. También hacemos chatbots y automatizaciones a medida.',
+    r: 'Sí. Hacemos webs en tres planes: landing para negocio pequeño a S/ 600, web Pro a S/ 1.100 y web Ultra para empresas desde S/ 1.800. Incluyen dominio propio (.com o .pe) y alojamiento del primer año; desde el segundo, renovarlos cuesta S/ 250 al año; y el mantenimiento opcional cuesta S/ 39 al mes. Mira los detalles en https://flexgogroup.com/paginas-web.html. También hacemos chatbots y automatizaciones a medida.',
     c: ['pagina web', 'web', 'landing', 'a medida', 'desarrollo', 'personalizado', 'automatizacion', 'mantenimiento'],
   },
   {
     p: '¿Cuánto cuestan sus servicios?',
-    r: 'Elio: plan Libre gratis, Plus S/ 56.99 al mes, Pro S/ 99.99 al mes y Ultra S/ 159.99 al mes para 2 personas, con IGV incluido. Kivo Agentes: desde S/ 79 al mes (WhatsApp incluido). Páginas web: desde S/ 350, pago único. Logrin Negocio y CreaGo tienen sus planes en su página. Las soluciones a medida se cotizan según lo que necesites. Puedes pagar en soles con Yape o Plin, o en dólares con PayPal (consúltanos por WhatsApp). Escríbenos y te orientamos sin compromiso.',
+    r: 'Elio: plan Libre gratis, Plus S/ 56.99 al mes, Pro S/ 99.99 al mes y Ultra S/ 159.99 al mes para 2 personas, con IGV incluido. Kivo Agentes: desde S/ 79 al mes (WhatsApp incluido). Páginas web: desde S/ 600, pago único, con dominio y alojamiento del primer año. Logrin Negocio y CreaGo tienen sus planes en su página. Las soluciones a medida se cotizan según lo que necesites. Puedes pagar en soles con Yape o Plin, o en dólares con PayPal (consúltanos por WhatsApp). Escríbenos y te orientamos sin compromiso.',
     c: ['precio', 'precios', 'costo', 'cuesta', 'cuanto', 'planes', 'cotizar', 'cotizacion', 'tarifa'],
   },
   {
