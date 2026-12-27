@@ -396,6 +396,35 @@ if(window.IntersectionObserver&&flota){flota.style.visibility="hidden";
 /* Se esconde en la portada y donde ya hay un botón igual a la vista, para que no se encimen. */
 var aLaVista=new Set(),ojo=new IntersectionObserver(function(es){es.forEach(function(e){aLaVista[e.isIntersecting?"add":"delete"](e.target)});flota.style.visibility=aLaVista.size?"hidden":"visible"});
 document.querySelectorAll(".hero,.precio .btn,.final").forEach(function(z){ojo.observe(z)})}
+
+/* Chat de ejemplo por rubro: escribe, responde y cierra, y pasa al siguiente. c=cliente, k=agente, v=cierre. */
+var CHATS=[
+ ["Tu restaurante",[["c","Buenas noches, ¿todavía atienden?"],["k","¡Buenas noches! Estamos por cerrar la cocina, pero te ayudo. ¿Qué necesitas?"],["c","¿Hacen envíos?"],["k","Sí hacemos. ¿Qué te provoca y a qué zona va?"],["c","Un pollo entero con papas, al centro"],["k","¡Buena elección! ¿Te sumo una bebida? Dime tu dirección y cómo pagas."],["c","Sí, una chicha. Pago con Yape"],["k","Listo. Anoté tu pedido y aviso al encargado para confirmarlo."],["v","✅ Pedido tomado y dueño avisado"]]],
+ ["Tu hotel",[["c","Hola, ¿tienen habitación para este sábado?"],["k","¡Hola! Con gusto. ¿Para cuántas personas y cuántas noches?"],["c","Dos personas, una noche"],["k","Te recomiendo nuestra habitación matrimonial. ¿Quieres que la anote a tu nombre?"],["c","Sí, por favor. Soy Ana"],["k","Gracias, Ana. Dejo tu solicitud y el encargado te confirma la disponibilidad."],["v","✅ Reserva solicitada y dueño avisado"]]],
+ ["Tu consultorio",[["c","Buenas, quiero sacar una cita"],["k","¡Claro! ¿Qué día te queda mejor?"],["c","El martes por la tarde"],["k","Anotado. ¿A nombre de quién dejo la cita?"],["c","Luis"],["k","Listo, Luis. Te confirmamos la hora exacta en un momento."],["v","✅ Cita solicitada y encargado avisado"]]]
+];
+(function(){
+ var caja=document.getElementById("chat-body"),nombre=document.getElementById("chat-nombre"),estado=document.getElementById("chat-estado");
+ var botones=document.querySelectorAll(".rubros button"),turno=0,reloj,visible=true;
+ function burbuja(m){var d=document.createElement("div");d.className="m "+(m[0]==="c"?"in":m[0]==="k"?"out":"venta");d.textContent=m[1];caja.appendChild(d);caja.scrollTop=caja.scrollHeight}
+ function espera(f,ms){reloj=setTimeout(function(){if(visible&&!document.hidden)f();else espera(f,600)},ms)}
+ function mostrar(n){
+  clearTimeout(reloj);turno=n;caja.textContent="";estado.textContent="en línea";nombre.textContent=CHATS[n][0];
+  botones.forEach(function(b,i){b.setAttribute("aria-pressed",i===n)});
+  var L=CHATS[n][1];
+  if(window.matchMedia("(prefers-reduced-motion: reduce)").matches){L.forEach(burbuja);caja.style.overflow="auto";return}
+  (function paso(i){
+   if(i>=L.length){espera(function(){mostrar((n+1)%CHATS.length)},3600);return}
+   var m=L[i];
+   if(m[0]==="k"){estado.textContent="escribiendo…";var p=document.createElement("div");p.className="m out puntos";p.innerHTML="<i></i><i></i><i></i>";caja.appendChild(p);caja.scrollTop=caja.scrollHeight;
+    espera(function(){p.remove();estado.textContent="en línea";burbuja(m);paso(i+1)},1300)}
+   else espera(function(){burbuja(m);paso(i+1)},m[0]==="v"?600:1100);
+  })(0);
+ }
+ botones.forEach(function(b,i){b.addEventListener("click",function(){mostrar(i)})});
+ if(window.IntersectionObserver)new IntersectionObserver(function(e){visible=e[0].isIntersecting}).observe(caja);
+ mostrar(0);
+})();
 </script>
 </body>
 </html>
