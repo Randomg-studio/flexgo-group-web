@@ -10,10 +10,13 @@ function tabs(list){
 var byId={};
 $$('.kn-tabs').forEach(function(l){var s=tabs(l);$$('[role=tab]',l).forEach(function(b){byId[b.id]=function(){s(b)}})});
 var btn=$('.kn-mega-btn'),barra=$('.barra'),mega=$('#kn-mega');
+if(btn){
 function open(v){mega.hidden=!v;btn.setAttribute('aria-expanded',v)}
 btn.addEventListener('click',function(){var o=mega.hidden;open(o);if(o&&barra.classList.contains('abierta')){var m=$('.barra-menu');if(m)m.click()}});
 document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!mega.hidden){open(false);btn.focus({preventScroll:true})}});
 document.addEventListener('click',function(e){if(!mega.hidden&&!e.target.closest('.barra'))open(false)});
+}
+if(!btn)var open=function(){};
 var mq=window.matchMedia('(max-width:980px)');
 $$('.kn-col').forEach(function(d){d.querySelector('summary').addEventListener('click',function(e){if(!mq.matches)e.preventDefault()})});
 function sync(){$$('.kn-col').forEach(function(d){if(!mq.matches)d.open=true})}
@@ -29,7 +32,7 @@ $$('.kn-col a').forEach(function(a){
   a.addEventListener('mouseenter',function(){prev(a)});a.addEventListener('focus',function(){prev(a)});
   a.addEventListener('click',function(){var k=a.getAttribute('data-kind'),id=a.getAttribute('data-tab');var f=byId[(k==='f'?'kt-':'rt-')+id];if(f)f();open(false)});
 });
-prev($('.kn-fl a'));
+var f0=$('.kn-fl a');if(f0)prev(f0);
 var fl=$('#kn-float'),hero=$('#inicio');if(fl&&hero&&'IntersectionObserver' in window){new IntersectionObserver(function(en){fl.classList.toggle('on',!en[0].isIntersecting)}).observe(hero)}
 })();
 

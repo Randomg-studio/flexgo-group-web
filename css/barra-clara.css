@@ -1,0 +1,28 @@
+/* Barra clara para Páginas web */
+.barra,.barra[data-tema]{--b-fondo:#fff;--b-linea:#d7e3f4;--b-texto:#0a1f4d;--b-acento:#1246b8;--b-panel:#fff;--b-cta-texto:#fff;top:0;padding:0;background:#fffffff7;border-bottom:1px solid #d7e3f4;pointer-events:auto;z-index:1000;-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);font-family:"InterFG",sans-serif}
+.barra-in{width:min(1240px,100% - 40px);height:76px;padding:0;border:0;border-radius:0;background:none;box-shadow:none;-webkit-backdrop-filter:none;backdrop-filter:none}
+.barra-logo img{width:118px}
+.barra-nav{gap:19px;font-size:14px;font-weight:600}
+.barra-nav>a{font-weight:600}
+.barra .ms-boton{font-size:14px;font-weight:600}
+.barra-nav>a[aria-current]::after{display:none}
+.barra-cta{min-height:44px;border:0;background:#1246b8;color:#fff;box-shadow:0 8px 20px #1246b83d}
+.barra-cta:hover{background:#0e3a9b}
+.barra-cta svg{color:#fff}
+.barra-nav .barra-acceso{border:1.5px solid #c2d7f2;color:#0a1f4d;font-weight:700}
+.barra-nav .barra-acceso:hover,.acc[open]>.barra-acceso{color:#1246b8;background:#f5f9ff}
+.acc-panel{border:1px solid #c2d7f2;box-shadow:0 22px 54px #07163b29}
+.acc-item:hover,.acc-item:focus-visible{background:#edf5ff;color:#0a1f4d}
+.acc-titulo,.acc-item small{color:#455b82}
+.acc-ico{background:#07163b}
+.barra .ms-panel{background:#fff;border:1px solid #d7e3f4;box-shadow:0 22px 54px #07163b29;color:#0a1f4d}
+.barra .ms-item,.barra .ms-item strong,.barra .ms-todos{color:#0a1f4d}
+.barra .ms-item small,.barra .ms-grupo{color:#455b82}
+.barra .ms-item:hover,.barra .ms-item:focus-visible{background:#f5f9ff}
+.barra .ms-ico{background:#07163b;color:#14c8ff}
+.barra .ms-ico--logo{background:#07163b}
+.barra-menu{border-color:#c2d7f2!important;background:#fff!important}
+.barra-menu span{background:#0a1f4d!important}
+@media(min-width:901px){.barra .ms-panel{max-height:calc(100dvh - 100px);overflow:auto}}
+@media(max-width:1240px) and (min-width:901px){.barra-nav{gap:12px;font-size:13px}.barra-nav>a[href="#recursos"],.barra-nav>a[href="#proceso"]{display:none}.barra-acceso-txt{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}}
+@media(max-width:900px){.barra-in{width:calc(100% - 28px);height:66px;padding:0}.barra{padding:0}.barra-nav{top:66px;border-radius:0;border:0;border-bottom:1px solid #d7e3f4;max-height:calc(100dvh - 66px)}.barra-logo img{width:100px}}
