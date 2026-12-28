@@ -69,3 +69,77 @@ main .rd-fin{background:linear-gradient(135deg,#07163b,#1246b8);color:#fff;text-
 .rd-sub{margin-top:44px;font-size:clamp(20px,2.2vw,26px)}
 .rd-sub+.rd-planes{margin-top:18px}
 @media(max-width:980px){.rd-presencia{grid-template-columns:1fr;padding:26px 22px}}
+
+/* Versión 3: demostración anuncio + chat, comparación, calculadora y propuesta */
+main section.sec-soft{background:#f7faff}
+main .rd-hero{background:#fff}
+.rd-hero-grid{grid-template-columns:.85fr 1.15fr;gap:40px}
+.rd-hero h1{font-size:clamp(30px,3vw,42px)}
+.rd-checks{list-style:none;display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:18px;font-size:13.5px;font-weight:700}
+.rd-checks li::before{content:"✓ ";color:#1246b8}
+.rd-demo-top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:12px}
+.rd-demo-top h2{font-size:18px;line-height:1.25}
+.rd-repetir{border:1px solid #c2d7f2;background:#fff;border-radius:999px;padding:8px 14px;font:inherit;font-size:12.5px;font-weight:800;color:#1246b8;cursor:pointer}
+.rd-demo .cmd-tabs{display:flex;flex-wrap:wrap;width:100%;margin-bottom:14px}
+.rd-demo-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:14px;align-items:stretch}
+.rd-demo-grid>*{min-width:0}
+.rd-anuncio{display:flex;flex-direction:column;background:#fff;border:1px solid #d7e3f4;border-radius:18px;overflow:hidden}
+.rd-an-cab{display:flex;gap:10px;align-items:center;padding:12px}
+.rd-an-av{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:#07163b;color:#14c8ff;font-weight:800;flex:none}
+.rd-an-cab b{display:block;font-size:13px;line-height:1.3}
+.rd-an-cab small{font-size:11px;color:#455b82}
+.rd-an-arte{flex:1;display:flex;flex-direction:column;justify-content:flex-end;gap:6px;padding:16px;min-height:320px;color:#fff;background-size:cover;background-position:center 30%;text-shadow:0 1px 6px #000a}
+.rd-an-arte span{align-self:flex-start;margin-bottom:auto;padding:3px 10px;border-radius:999px;background:#07163bbf;font-size:11px;font-weight:800}
+.rd-an-arte h3{font-size:21px;line-height:1.2;color:#fff}
+.rd-an-arte p{font-size:12.5px;color:#eaf4ff}
+.rd-c-restaurante{background-color:#07163b;background-image:linear-gradient(180deg,#0000 42%,#050a1ee6 88%),url('../assets/imagenes/redes/anuncio-restaurante.jpg')}
+.rd-c-consultorio{background-color:#07163b;background-image:linear-gradient(180deg,#0000 42%,#050a1ee6 88%),url('../assets/imagenes/redes/anuncio-consultorio.jpg')}
+.rd-c-floreria{background-color:#07163b;background-image:linear-gradient(180deg,#0000 42%,#050a1ee6 88%),url('../assets/imagenes/redes/anuncio-floreria.jpg')}
+.rd-c-hotel{background-color:#07163b;background-image:linear-gradient(180deg,#0000 42%,#050a1ee6 88%),url('../assets/imagenes/redes/anuncio-hotel.jpg')}
+.rd-an-pie{display:flex;justify-content:space-between;gap:8px;padding:11px 12px;font-size:12px}
+.rd-an-pie b{color:#1246b8}
+.rd-pasos{padding:0 0 10px!important}
+.rd-pasos ol{list-style:none;counter-reset:p;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;padding:18px;border:1px solid #d7e3f4;border-radius:24px;background:#fff;box-shadow:0 12px 34px #0a1f4d14}
+.rd-pasos li{counter-increment:p;display:grid;grid-template-columns:36px 1fr;column-gap:12px;align-content:center}
+.rd-pasos li::before{content:counter(p);grid-row:1/3;display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:#07163b;color:#14c8ff;font-weight:800}
+.rd-pasos b{font-size:14.5px;line-height:1.3}
+.rd-pasos span{font-size:12.5px;color:#455b82}
+.rd-2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.rd-versus ul{list-style:none;display:grid;gap:10px;margin-top:14px;font-size:14.5px}
+.rd-versus li{position:relative;padding-left:26px}
+.rd-versus li::before{position:absolute;left:0;font-weight:800}
+.rd-antes{background:#f5f7fa}
+.rd-antes li::before{content:"✕";color:#8a96ad}
+.rd-ahora{border:2px solid #1246b8;box-shadow:0 18px 44px #1246b826}
+.rd-ahora li::before{content:"✓";color:#1246b8}
+.rd-ico{display:grid;place-items:center;width:46px;height:46px;border-radius:14px;background:#edf5ff;font-size:22px}
+.rd-cuatro{grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.rd-cuatro .rd-plan{padding:26px 20px}
+.rd-cuatro .rd-precio b{font-size:32px}
+.rd-plan .rd-marca.rd-suave{background:#edf5ff;color:#1246b8}
+.rd-plan .rd-chico{font-size:12.5px;margin-bottom:14px}
+.rd-personal{margin-top:20px;padding:18px 22px;border:1px dashed #9dbbe6;border-radius:16px;font-size:14.5px;background:#fff}
+.rd-calc{display:grid;grid-template-columns:1.2fr 1fr;gap:28px;margin-top:30px;padding:clamp(22px,3vw,36px);border:1px solid #d7e3f4;border-radius:24px;background:#fff;box-shadow:0 12px 34px #0a1f4d14}
+.rd-calc-t{display:block;margin-bottom:10px;font-weight:800;font-size:14.5px}
+.rd-chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}
+.rd-chip{border:1px solid #c2d7f2;background:#fff;border-radius:999px;padding:10px 18px;font:inherit;font-size:14px;font-weight:700;color:#0a1f4d;cursor:pointer}
+.rd-chip.activo{background:#07163b;border-color:#07163b;color:#fff}
+#rd-pauta{width:100%;accent-color:#1246b8}
+.rd-suma{padding:22px;border-radius:18px;background:#07163b;color:#fff}
+.rd-suma div{display:flex;justify-content:space-between;gap:12px;padding:10px 0;font-size:14.5px}
+.rd-suma dt{color:#d6e4fb}
+.rd-suma dd{font-weight:800;white-space:nowrap}
+.rd-suma .rd-total{margin-top:6px;padding-top:16px;border-top:1px solid #ffffff2e;align-items:baseline}
+.rd-total dd{font-size:30px;color:#14c8ff}
+.rd-fin-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center;text-align:left}
+.rd-fin ul{list-style:none;display:grid;gap:8px;font-size:14.5px;color:#d6e4fb}
+.rd-fin ul li::before{content:"✓ ";color:#14c8ff;font-weight:800}
+.rd-form{display:grid;gap:6px;padding:24px;border-radius:24px;background:#fff;color:#0a1f4d}
+.rd-form label{font-size:13px;font-weight:700}
+.rd-form input,.rd-form select{width:100%;margin-bottom:8px;padding:11px 12px;border:1px solid #c2d7f2;border-radius:12px;font:inherit;font-size:16px;background:#fff;color:#0a1f4d}
+.rd-form .btn{margin-top:6px}
+@media(max-width:1100px){.rd-hero-grid{grid-template-columns:1fr}.rd-cuatro{grid-template-columns:1fr 1fr}}
+@media(max-width:980px){.rd-2,.rd-calc,.rd-fin-grid{grid-template-columns:1fr}.rd-pasos ol{grid-template-columns:1fr 1fr}.rd-cuatro .rd-plan.rec{order:-1}}
+@media(max-width:620px){.rd-demo-grid,.rd-pasos ol,.rd-cuatro{grid-template-columns:1fr}.rd-an-arte{min-height:150px}}
+.command-shell.rd-demo .wa-body{height:440px}
+@media(max-width:700px){.rd-demo .rd-an-arte{min-height:300px;background-position:center 28%}}
