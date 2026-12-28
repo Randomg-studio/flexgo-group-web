@@ -194,7 +194,7 @@ window.FLEXGO_SERVICIOS = [
   { id: 'redes', nombre: 'Redes y campañas', href: 'redes-y-campanas.html', tarjeta: true,
     icono: '<circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 10.5 6.8-4m-6.8 7 6.8 4"/>',
     menu: { desc: 'Planes mensuales con atención por WhatsApp' },
-    eco: { nombre: 'Redes y campañas', desc: 'Planes mensuales desde S/ 800', href: 'redes-y-campanas.html' } },
+    eco: { nombre: 'Redes y campañas', desc: 'Planes mensuales desde S/ 700', href: 'redes-y-campanas.html' } },
   { id: 'asesoria', nombre: 'Asesoría', href: 'index.html#servicios', tarjeta: true,
     icono: '<path d="M9 18h6m-5 3h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3Z"/>',
     ecoIcono: '<path d="M4 14v-2a8 8 0 0 1 16 0v2"/><rect x="3" y="13" width="4" height="6" rx="2"/><rect x="17" y="13" width="4" height="6" rx="2"/>',

@@ -58,3 +58,14 @@ main .rd-fin{background:linear-gradient(135deg,#07163b,#1246b8);color:#fff;text-
 .rd-plan .btn,.rd-fin .btn{white-space:normal;text-align:center}
 @media(max-width:980px){.rd-hero-grid,.rd-dos,.rd-planes,.rd-3{grid-template-columns:1fr}.rd-4,.rd-datos dl{grid-template-columns:1fr 1fr}.rd-plan.rec{order:-1}}
 @media(max-width:620px){.rd-4,.rd-datos dl{grid-template-columns:1fr}}
+.rd-presencia{display:grid;grid-template-columns:1fr .9fr 1.2fr;gap:26px;margin-top:34px;padding:30px 28px;border:1px solid #c2d7f2;border-radius:24px;background:#edf5ff}
+.rd-presencia h3{margin-top:14px;font-size:24px}
+.rd-presencia h4{font-size:15px}
+.rd-presencia p{font-size:14.5px;color:#455b82}
+.rd-presencia .rd-precio{margin:10px 0;color:#0a1f4d}
+.rd-pr-cab .btn{margin-top:18px;white-space:normal;text-align:center}
+.rd-presencia .rd-lista{margin:12px 0 0;border-top-color:#c2d7f2}
+.rd-presencia .rd-pr-pie{grid-column:1/-1;padding-top:16px;border-top:1px solid #c2d7f2;font-size:13.5px}
+.rd-sub{margin-top:44px;font-size:clamp(20px,2.2vw,26px)}
+.rd-sub+.rd-planes{margin-top:18px}
+@media(max-width:980px){.rd-presencia{grid-template-columns:1fr;padding:26px 22px}}
