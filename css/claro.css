@@ -124,3 +124,19 @@ body:has(.claro) .barra .barra-in{background:#071f48f7}
   .cl-piezas{gap:10px;padding:14px}
   .pz{padding:13px}
 }
+
+/* Redes y campañas: planes y recorrido */
+.rc-ruta{grid-template-columns:1fr}
+.rc-ruta ol{display:grid;gap:14px;margin:0;padding:0;list-style:none}
+.cl-mapa.rc-ruta li{display:block;padding:15px 18px}
+.cl-mapa.rc-ruta li::after{display:none}
+.cl-planes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:42px;align-items:stretch}
+.cl-plan{display:flex;flex-direction:column}
+.cl-plan.rec{border:2px solid var(--azul);box-shadow:0 22px 54px #0a63c933}
+.cl-marca{align-self:flex-start;margin:0 0 12px!important;padding:4px 12px;border-radius:999px;background:var(--azul);color:#fff!important;font-size:12px!important;font-weight:600}
+.cl-precio{color:var(--noche)!important}
+.cl-precio b{font-size:38px;font-weight:600}
+.cl-plan .cl-lista{margin-bottom:26px}
+.cl-plan .cl-btn{margin-top:auto}
+.cl-chico{font-size:14px!important;margin-top:26px}
+@media (max-width:980px){.cl-planes{grid-template-columns:1fr}.cl-plan.rec{order:-1}}

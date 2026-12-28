@@ -26,6 +26,7 @@
     mercadito: ['?mercadito', '?wow', '/wow/', 'wow-market'],
     eleva: ['eleva.html', 'eleva.flexgogroup.com'],
     webs: ['paginas-web.html'],
+    redes: ['redes-y-campanas.html'],
   };
   const NOMBRES = {
     logrin: /Logrin/, kivo: /\bKivo\b/, creago: /CreaGo/, elio: /\bElio\b/, normago: /NormaGo/,
