@@ -125,3 +125,62 @@ body:has(.claro) .barra .barra-in{background:#071f48f7}
   .pz{padding:13px}
 }
 
+
+/* Creación multimedia: «Tu marca» y «Tu promoción» cambian juntas de familia de colores (salud, comida, naturaleza, belleza).
+   Si se pide reducir movimiento, quedan quietas en la primera. */
+@property --p1{syntax:'<color>';inherits:true;initial-value:#071f48}
+@property --p2{syntax:'<color>';inherits:true;initial-value:#0a63c9}
+@property --p3{syntax:'<color>';inherits:true;initial-value:#12c7e8}
+@property --p4{syntax:'<color>';inherits:true;initial-value:#dbeafe}
+.cl-piezas{--p1:#071f48;--p2:#0a63c9;--p3:#12c7e8;--p4:#dbeafe}
+.pz-marca b,.pz-flyer b{color:var(--p1)}
+.pz-cabeza{display:flex;align-items:center;justify-content:space-between;gap:6px;flex-wrap:wrap}
+.pz-rubro{display:grid;font-size:11px;font-weight:600;color:var(--p2)}
+.pz-rubro i{grid-area:1/1;justify-self:end;font-style:normal;white-space:nowrap;opacity:0}
+.pz-rubro i:first-child{opacity:1}
+.pz-colores i:nth-child(1){background:var(--p1)}
+.pz-colores i:nth-child(2){background:var(--p2)}
+.pz-colores i:nth-child(3){background:var(--p3)}
+.pz-colores i:nth-child(4){background:var(--p4);box-shadow:inset 0 0 0 1px #0000001f}
+.pz-letras{display:flex;align-items:baseline;gap:9px;line-height:1;white-space:nowrap}
+.pz-letras .pz-letra{color:var(--p2)}
+.pz-letra-c{font-size:19px;font-weight:300;color:var(--p3)}
+.pz-foto{background:linear-gradient(120deg,var(--p4),var(--p3),var(--p2),var(--p1),var(--p4));background-size:300% 100%}
+.pz-flyer .pz-linea{background:var(--p4)}
+.pz-boton{background:var(--p2)}
+@media(max-width:700px){.pz-rubro i{justify-self:start}.pz-letras{gap:6px}.pz-letras .pz-letra{font-size:34px}.pz-letra-c{font-size:16px}}
+@media(prefers-reduced-motion:no-preference){
+  .cl-piezas{animation:pz-paleta 16s ease-in-out infinite}
+  .pz-rubro i,.pz-rubro i:first-child{animation:pz-nombre 16s ease-in-out infinite}
+  .pz-rubro i:nth-child(2){animation-delay:-12s}
+  .pz-rubro i:nth-child(3){animation-delay:-8s}
+  .pz-rubro i:nth-child(4){animation-delay:-4s}
+  .pz-marca{animation:pz-flota 5s ease-in-out infinite}
+  .pz-flyer{animation:pz-flota 5s ease-in-out -2.5s infinite}
+  .pz-colores i{animation:pz-ola 2.4s ease-in-out infinite}
+  .pz-colores i:nth-child(2){animation-delay:.18s}
+  .pz-colores i:nth-child(3){animation-delay:.36s}
+  .pz-colores i:nth-child(4){animation-delay:.54s}
+  .pz-letras span{display:inline-block;animation:pz-letra 3.2s ease-in-out infinite}
+  .pz-letras span:nth-child(2){animation-delay:.25s}
+  .pz-letras span:nth-child(3){animation-delay:.5s}
+  .pz-foto{position:relative;overflow:hidden;animation:pz-color 7s linear infinite}
+  .pz-foto::after{content:"";position:absolute;top:0;bottom:0;left:-45%;width:35%;background:linear-gradient(100deg,transparent,#ffffffcc,transparent);animation:pz-brillo 2.8s ease-in-out infinite}
+  .pz-flyer b{animation:pz-titulo 2.8s ease-in-out infinite;transform-origin:left center}
+  .pz-flyer .pz-linea{transform-origin:left center;animation:pz-escribe 2.8s ease-in-out infinite}
+  .pz-boton{animation:pz-late 1.6s ease-out infinite}
+}
+@keyframes pz-paleta{0%,20%{--p1:#071f48;--p2:#0a63c9;--p3:#12c7e8;--p4:#dbeafe}25%,45%{--p1:#4a2511;--p2:#b84d08;--p3:#f5a524;--p4:#fdeccb}50%,70%{--p1:#0f3d2a;--p2:#1d7a46;--p3:#6cc04a;--p4:#e3f5dc}75%,95%{--p1:#3d0f45;--p2:#b01e72;--p3:#f06ab0;--p4:#fbe1ef}100%{--p1:#071f48;--p2:#0a63c9;--p3:#12c7e8;--p4:#dbeafe}}
+@keyframes pz-nombre{0%,20%{opacity:1}23%,97%{opacity:0}100%{opacity:1}}
+@keyframes pz-flota{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}
+@keyframes pz-ola{0%,60%,100%{transform:translateY(0) scale(1)}25%{transform:translateY(-10px) scale(1.14)}}
+@keyframes pz-letra{0%,60%,100%{transform:translateY(0) scale(1)}25%{transform:translateY(-5px) scale(1.12)}}
+@keyframes pz-color{from{background-position:0 0}to{background-position:150% 0}}
+@keyframes pz-brillo{0%{left:-45%}60%,100%{left:120%}}
+@keyframes pz-titulo{0%,100%{transform:scale(1)}20%{transform:scale(1.09)}40%{transform:scale(1)}}
+@keyframes pz-escribe{0%{transform:scaleX(.15)}45%,85%{transform:scaleX(1)}100%{transform:scaleX(.15)}}
+@keyframes pz-late{0%{box-shadow:0 0 0 0 var(--p3)}70%,100%{box-shadow:0 0 0 12px transparent}}
+
+/* Video de muestra en bucle: vertical completo, sin recortar sus textos */
+.cl-piezas .pz-video{align-self:center;min-height:0;padding:0;overflow:hidden;background:var(--noche)}
+.cl-piezas .pz-cine{display:block;width:100%;height:auto;aspect-ratio:9/16;object-fit:cover}
