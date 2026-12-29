@@ -30,7 +30,7 @@
     ` ${t
       .toLowerCase()
       .normalize('NFD')
-      .replace(/[̀-ͯ]/g, '')
+      .replace(/[\u0300-\u036f]/g, '')
       .replace(/[^a-z0-9]+/g, ' ')
       .trim()} `;
 
@@ -51,6 +51,12 @@
     });
     return mejor;
   };
+
+  // R-514: el chat no da el precio; primero la asesoría. Solo preguntas dirigidas a nosotros.
+  const PIDE_PRECIO = /\bcu[aá]nto\s+(me\s+)?(cuesta|cuestan|vale|valen|sale|salen|cobran)(?![a-zá-ú])(?!\s+cada)|^\s*¿?\s*(planes y precios|precios?|costos?)\s*\??\s*$|(cu[aá]l(es)?\s+(es|son)\s+(el\s+|los\s+|sus\s+)?|dame\s+(el\s+|los\s+)?|quiero saber\s+(el\s+|los\s+)?)precios?\b/i;
+  const AJENO = /preguntan|mis clientes|\bdebo\b|mi (plan|deuda|cuenta|recibo)/i;
+  const pidePrecio = (t) => PIDE_PRECIO.test(t) && !AJENO.test(t);
+  const ASESORIA = '¡Claro! 😊 Para darte el precio que te corresponde, primero queremos entender lo que necesitas y recomendarte el paquete indicado. Cuéntame qué vendes y qué te gustaría mejorar, y déjanos tu nombre y tu WhatsApp para agendar una asesoría corta.';
 
   // Las direcciones de las respuestas se vuelven enlaces clicables.
   // Seguro: el texto nunca se trata como HTML (solo textContent) y solo se aceptan
@@ -258,12 +264,20 @@
     }
   };
 
+  // R-514: las respuestas fijas salen sin montos (se quita la frase que lleva «S/»).
+  const sinPrecio = (r) => r.split(/(?<=[.!?])\s+/).filter((f) => !/S\/\.?\s?\d/.test(f)).join(' ') || ASESORIA;
   // Sin conexión con Kivo quedan las preguntas frecuentes y, si no hay, WhatsApp.
   const responderSinKivo = (t) => {
+    if (pidePrecio(t)) {
+      pinta(ASESORIA);
+      ofrecerWhatsApp(t, ASESORIA);
+      return;
+    }
     const encontrada = buscar(t);
     if (encontrada) {
-      pinta(sinApagados(encontrada.r));
-      ofrecerWhatsApp(t, sinApagados(encontrada.r));
+      const resp = sinPrecio(sinApagados(encontrada.r));
+      pinta(resp);
+      ofrecerWhatsApp(t, resp);
     } else pintaAsesor(t);
   };
 
@@ -290,6 +304,11 @@
     b.textContent = t.replace(/^¿|\?$/g, '');
     // Los botones responden al instante con la lista de preguntas frecuentes.
     b.addEventListener('click', () => {
+      // R-514: la de precio va al servidor, como si la escribiera (queda en la conversación)
+      if (pidePrecio(t)) {
+        responder(t);
+        return;
+      }
       pinta(t, { yo: true });
       responderSinKivo(t);
     });
