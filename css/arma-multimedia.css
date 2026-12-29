@@ -1,0 +1,14 @@
+/* Arma tu plan: videos, flyers y marca (pago único) */
+.claro-arma .am{padding:72px 24px 0}
+.claro-arma .am-caja{display:grid;grid-template-columns:1.4fr 1fr;gap:24px;max-width:980px;margin:0 auto;padding:28px;border-radius:24px}
+.am-campos{display:grid;gap:16px;align-content:start;min-width:0}
+.am-campos label{display:grid;gap:6px;font-weight:600;font-size:14.5px;color:#071f48}
+.am-campos select{width:100%;min-height:46px;padding:0 12px;border:1px solid #c6d5ec;border-radius:12px;background:#fff;color:#071f48;font:inherit;font-weight:400}
+.am-total{display:flex;flex-direction:column;gap:12px;align-items:flex-start;justify-content:center;padding:24px;border-radius:18px;background:#071f48;color:#fff;min-width:0}
+.am-total p{margin:0;color:#c3d3ee;font-size:14px;line-height:1.55}
+.am-total strong{font-size:44px;line-height:1;font-weight:700}
+.am-total a{display:inline-block;padding:12px 20px;border-radius:999px;background:#fff;color:#071f48;font-weight:600;text-decoration:none}
+.claro-arma .am-ver{margin:14px 0 0;text-align:center}
+.claro-arma .am-ver a,.claro-arma .atp-top .am-salto a{color:#0a63c9;font-weight:600}
+.claro-arma .atp-top .am-salto{margin-top:18px;text-align:center}
+@media(max-width:760px){.claro-arma .am{padding:48px 16px 0}.claro-arma .am-caja{grid-template-columns:1fr;padding:18px}}
