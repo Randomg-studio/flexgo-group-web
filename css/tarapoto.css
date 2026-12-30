@@ -1,0 +1,15 @@
+/* FlexGo en Tarapoto */
+.tp-atajos{padding:26px;border:1px solid var(--linea);border-radius:28px;background:#ffffffe6;box-shadow:0 30px 70px #0a447f1f}
+.tp-atajos p{margin:0 0 14px;font-weight:600;font-size:17px}
+.tp-atajos ul{display:grid;gap:10px;margin:0;padding:0;list-style:none}
+.tp-atajos a{display:flex;align-items:center;gap:14px;padding:13px 16px;border:1px solid var(--linea);border-radius:14px;background:#fff;color:var(--noche);font-weight:600;font-size:15px;text-decoration:none;transition:transform .2s,box-shadow .2s}
+.tp-atajos a:hover{transform:translateY(-2px);box-shadow:0 10px 24px #071f481f}
+.tp-atajos img{width:34px;height:34px;border-radius:9px}
+.tp-atajos b{margin-left:auto;color:var(--azul)}
+.tp-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:42px}
+.tp-card{display:flex;flex-direction:column;align-items:flex-start}
+.tp-logo{width:52px;height:52px;margin-bottom:18px;border-radius:14px}
+.tp-mas{margin-top:auto;padding-top:18px;color:var(--azul);font-weight:600;font-size:14.5px}
+.cl-nota a{color:var(--azul);text-decoration:underline}
+@media(max-width:980px){.tp-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:700px){.tp-grid{grid-template-columns:1fr}.tp-atajos{padding:16px}}

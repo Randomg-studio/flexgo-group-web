@@ -189,3 +189,9 @@ body:has(.claro) .barra .barra-in{background:#071f48f7}
 .cl-desde{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:baseline;margin:14px 0 0;padding-top:14px;border-top:1px solid var(--linea);font-size:15px}
 .cl-desde b{font-size:22px;color:var(--azul)}
 .cl-desde a,.cl-nota a{color:var(--azul);font-weight:600}
+
+/* Preguntas frecuentes */
+.cl-preg{max-width:760px;margin:36px auto 0;display:grid;gap:12px}
+.cl-preg details{padding:18px 22px;border:1px solid var(--linea);border-radius:16px;background:#fff}
+.cl-preg summary{font-weight:600;cursor:pointer}
+.cl-preg p{margin:10px 0 0;color:var(--texto);font-size:15px}
