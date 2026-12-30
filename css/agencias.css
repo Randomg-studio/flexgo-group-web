@@ -1,0 +1,23 @@
+/* Ads Intelligence para agencias */
+.ag-muy{display:inline-block;padding:3px 10px;border-radius:999px;background:#fff4d6;color:#7a5200;font-size:12px;font-weight:600;letter-spacing:.02em;text-transform:none;vertical-align:middle}
+.cl-btn.ag-off{border-color:#c6d5ec;background:#e8eef8;color:#52637f;cursor:default}
+.cl-btn.ag-off:hover{transform:none;box-shadow:none}
+.ag-panel{margin:0;padding:26px;border:1px solid var(--linea);border-radius:28px;background:#ffffffe6;box-shadow:0 30px 70px #0a447f1f}
+.ag-panel>b{display:block;margin-bottom:14px;font-size:16px;font-weight:600}
+.ag-panel dl{display:grid;gap:12px;margin:0}
+.ag-panel dl div{display:grid;grid-template-columns:minmax(0,1fr) 40%;gap:14px;align-items:center;padding:14px 16px;border:1px solid var(--linea);border-radius:14px;background:#fff}
+.ag-panel dt{font-size:14.5px;font-weight:600}
+.ag-panel dd{margin:0;height:9px;border-radius:9px;background:linear-gradient(90deg,var(--azul),var(--cian)) left/var(--w) 100% no-repeat #dbe7f7}
+.ag-panel div:nth-child(1) dd{--w:80%}
+.ag-panel div:nth-child(2) dd{--w:60%}
+.ag-panel div:nth-child(3) dd{--w:40%}
+.ag-panel div:nth-child(4) dd{--w:70%}
+.ag-panel figcaption{margin-top:14px;color:#7284a3;font-size:12.5px;text-align:center}
+.ag-4{grid-template-columns:repeat(4,minmax(0,1fr))}
+.ag-preg{max-width:760px;margin:36px auto 0;display:grid;gap:12px}
+.ag-preg details{padding:18px 22px;border:1px solid var(--linea);border-radius:16px;background:#fff}
+.ag-preg summary{font-weight:600;cursor:pointer}
+.ag-preg p{margin:10px 0 0;color:var(--texto);font-size:15px}
+.ag-marca{margin:22px auto 0;max-width:640px;text-align:center;color:#7284a3;font-size:12.5px}
+@media(max-width:980px){.ag-4{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:700px){.ag-4{grid-template-columns:1fr}.ag-panel{padding:18px}}

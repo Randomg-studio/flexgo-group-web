@@ -143,3 +143,7 @@ main .rd-hero{background:#fff}
 @media(max-width:620px){.rd-demo-grid,.rd-pasos ol,.rd-cuatro{grid-template-columns:1fr}.rd-an-arte{min-height:150px}}
 .command-shell.rd-demo .wa-body{height:440px}
 @media(max-width:700px){.rd-demo .rd-an-arte{min-height:300px;background-position:center 28%}}
+
+/* Enlace para agencias */
+.rd-agencias{margin:0;padding:28px 20px 40px;text-align:center;font-size:15px;background:#fff;color:#071f48}
+.rd-agencias a{color:#0a63c9;font-weight:600}
